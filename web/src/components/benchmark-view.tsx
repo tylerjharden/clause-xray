@@ -30,6 +30,10 @@ const PAIR_ORDER = [
 ] as const;
 
 const NAIVE_KEYS = ["naive_bm25_k20", "naive_bm25_k100"] as const;
+const NAIVE_BUTTON: Record<(typeof NAIVE_KEYS)[number], string> = {
+  naive_bm25_k20: "k=20",
+  naive_bm25_k100: "k=100",
+};
 
 function mean(arm: LiveArm, value: number): string {
   return arm.n === 1 ? String(value) : value.toFixed(1);
@@ -301,7 +305,7 @@ export function BenchmarkView({ live }: { live: LiveBenchmark }) {
             aria-pressed={key === naive}
             onClick={() => setNaive(key)}
           >
-            {key === "naive_bm25_k20" ? "k=20" : "k=100"}
+            {NAIVE_BUTTON[key]}
           </Button>
         ))}
       </div>
