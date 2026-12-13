@@ -33,9 +33,9 @@ flowchart LR
   web --> live[Savant 1.4 when a key is supplied]
 ```
 
-`benchmark/` runs the same engine twice. Full context can see every incorporated clause. Top-k BM25 can see only the retrieved sections. The retrieval document for a section is its number, title, and the first 400 characters. Primary k is 8. k of 5 and 20 are recorded as well.
+`benchmark/` also runs the local rule engine twice on the constructed exhibit. Full context can see every incorporated clause. Top-k BM25 can see only the retrieved sections. The retrieval document for a section is its number, title, and the first 400 characters. Primary k is 8.
 
-`benchmark/cached/savant-1.4.sample.json` matches the cache schema and is labeled `fixture`. Its metrics are null until a real completion replaces it.
+The Army MAPS comparison is separate. `benchmark/cached/` holds three Savant 1.4 completions for W15P7T-26-R-A006 amendment 0013: full FAR plus full DFARS plus the solicitation, BM25 k=20, and BM25 k=100. `comparison_summary.json` records the quote and clause-number checks. `clause-xray benchmark-view` writes `data/maps-live-benchmark.json` from those files. `benchmark/cached/savant-1.4.sample.json` is only a schema sample.
 
 ## Reproduce
 
@@ -51,6 +51,7 @@ clause-xray fetch --date 2026-11-19 --section 3.1004 --out /tmp/s3.xml
 clause-xray fetch --date 2026-11-19 --section 25.1101 --out /tmp/s25.xml
 clause-xray index --xml /tmp/part52.xml --xml /tmp/part252.xml --xml /tmp/s3.xml --xml /tmp/s25.xml
 clause-xray build
+clause-xray benchmark-view
 pytest
 ```
 
@@ -68,7 +69,23 @@ npm start
 
 ## Benchmark
 
-Local readers on the exhibit, five alternating runs. Latency is the scorer plus the engine. It is not a model call. Index text tokens are the stored section text that reader saw, not the 2,205,000 planning load.
+Savant 1.4 on Army MAPS amendment 0013. One streaming call each, temperature 1, HTTP 200, finish reason `stop`. Full context sent the FAR, the DFARS, and the solicitation.
+
+| Run | Prompt tokens | Findings | Conflicts | Deviations | Flowdowns | Silent IBR | Clause numbers | Strict quotes | Finish |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Full context | 2,214,150 | 112 | 10 | 35 rows, 48 clauses | 52 | 15 | 150/153 (98.0%) | 106/153 (69.3%); lenient 85.6% | 322.49 s |
+| BM25 k=20 | 23,506 | 43 | 2, none shared | 12 | 19 | 10 | 57/57 | 46/46 non-null; 11 null | 419.49 s |
+| BM25 k=100 | 96,565 | 47 | 3, none shared | 13 rows, 14 clauses | 19 | 12 | 65/65 | 60/61 (98.4%); 2 null | 479.75 s |
+
+Cached prompt tokens were 2,214,144 of 2,214,150 on the full-context call, 23,424 of 23,506 at k=20, and 96,512 of 96,565 at k=100. Those finish times are warm-cache streaming completions, not a cold load of the corpus. First content arrived at 44.5 s, 327.31 s, and 376.72 s.
+
+Full context cites three numbers that are not in the FAR, DFARS, or MAPS text used for the check: `252.235-8015`, `252.240-1`, and `52.232-7006`. Of its 153 non-null quotes, 106 match strictly, 25 match only after non-alphanumerics are removed (a table line reassembled across a break), 18 were not found, and 4 were found in a different corpus than the one named. RAG k=20 left 11 quotes null and matched every non-null quote strictly.
+
+RAG k=20 reported two conflicts the full-context conflict list does not: `52.244-6` under two deviations, and `52.249-12` personal-services termination against a performance work statement that excludes personal services. RAG k=100 reported three conflicts (`52.204-8`, `52.244-6`, `52.223-23`). None share a clause with the ten full-context conflicts.
+
+### Local rule engine on the constructed exhibit
+
+Five alternating runs. Latency is the scorer plus the engine, not a model call. Index text tokens are the stored section text that reader saw, not the 2,205,000 planning load and not the 2,214,150 live prompt.
 
 | Reader | Conflict recall | Citation accuracy | Class-deviation handling | Index text tokens | Local median | Errors |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -76,11 +93,10 @@ Local readers on the exhibit, five alternating runs. Latency is the scorer plus 
 | BM25 k=5 | 0.00 |  | 1.00 |  |  |  |
 | BM25 k=8 | 0.00 | 1.00 | 1.00 | 23,814 | 102.302 ms | 0 |
 | BM25 k=20 | 0.25 |  | 1.00 |  |  |  |
-| Savant 1.4 |  |  |  |  |  |  |
 
-At k=8 the four conflict tasks miss because the retrieved set omits at least one clause the finding quotes. The marked deviation task, which names the clause, is retrieved. At k=20, conflict recall rises to 0.25. Citation accuracy stays 1.00 because both readers quote only text they were given. Savant 1.4 recall and latency stay blank until `benchmark/cached/savant-1.4.sample.json` is replaced with a completion whose `provenance` is `subq-savant-1.4`.
+At k=8 the four conflict tasks miss because the retrieved set omits at least one clause the finding quotes. The marked deviation task, which names the clause, is retrieved. At k=20, conflict recall rises to 0.25. Citation accuracy stays 1.00 because both readers quote only text they were given.
 
-The measured exhibit is 1,704 tokens (`o200k_base`). The clause store is 43,700 tokens. The baseline index has 1,087 sections. Quote verification on the committed findings: 25 checked, 0 failed.
+The measured exhibit is 1,704 tokens (`o200k_base`). The clause store is 43,700 tokens. The baseline index has 1,087 sections. Quote verification on the committed exhibit findings: 25 checked, 0 failed.
 
 ## License
 

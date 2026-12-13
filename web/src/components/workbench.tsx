@@ -9,8 +9,9 @@ import { Gauge } from "@/components/gauge";
 import { ThemeToggle } from "@/components/theme-toggle";
 import baselineFile from "@/data/baseline_numbers.json";
 import clausesFile from "@/data/clauses.json";
+import liveBenchmark from "@/data/maps-live-benchmark.json";
 import rulesFile from "@/data/rules.json";
-import type { Analysis, ClauseRecord, Finding, Rule } from "@/lib/types";
+import type { Analysis, ClauseRecord, Finding, LiveBenchmark, Rule } from "@/lib/types";
 
 const NAV = [
   ["context", "Context"],
@@ -67,11 +68,7 @@ export function Workbench({
         quotesChecked={view.quotesChecked}
         quotesFailed={view.quotesFailed}
       />
-      <BenchmarkView
-        benchmark={analysis.benchmark}
-        findings={analysis.findings}
-        loadedTokens={analysis.budget.loaded_tokens}
-      />
+      <BenchmarkView live={liveBenchmark as LiveBenchmark} />
       <AnalyzePanel
         exhibit={exhibit}
         clauses={clausesFile.clauses as ClauseRecord[]}

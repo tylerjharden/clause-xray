@@ -241,7 +241,7 @@ def run_benchmark(
             "provenance": "fixture",
             "path": "benchmark/cached/savant-1.4.sample.json",
             "metrics": None,
-            "note": "No cached SubQ Savant 1.4 completion is stored. Latency and recall for that model are unmeasured.",
+            "note": "Local rule engine on the exhibit. The Savant 1.4 MAPS runs are in data/maps-live-benchmark.json.",
         },
     }
 
@@ -253,7 +253,7 @@ def savant_fixture(path: Path) -> None:
         "model": "subq-savant-1.4",
         "temperature": 1,
         "reasoning_effort": "high",
-        "note": "Schema sample. Not a SubQ Savant 1.4 response. Replace this file with a cached completion before reading metrics from it.",
+        "note": "Schema sample for this file's shape. The Army MAPS runs are the other JSON files in this directory.",
         "request": {
             "url": "https://api.subq.ai/v1/chat/completions",
             "model": "subq-savant-1.4",

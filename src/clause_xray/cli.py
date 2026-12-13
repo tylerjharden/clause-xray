@@ -12,6 +12,7 @@ from clause_xray.budget import load_budget
 from clause_xray.ecfr import fetch_xml, full_xml_url
 from clause_xray.engine import analyze
 from clause_xray.exhibit import GOLD, PUBLIC_MAPS_CITATIONS, render_exhibit
+from clause_xray.live_benchmark import write_view
 from clause_xray.load import load_solicitation
 from clause_xray.models import finding_dict
 from clause_xray.rules import load_rules
@@ -163,6 +164,8 @@ def main(argv: list[str] | None = None) -> None:
     tokens.add_argument("path", type=Path)
     tokens.add_argument("--encoding", default="o200k_base")
 
+    sub.add_parser("benchmark-view", help="Write data/maps-live-benchmark.json from the cached runs")
+
     live = sub.add_parser("live", help="Send one solicitation file to SubQ Savant 1.4")
     live.add_argument("path", type=Path)
     live.add_argument("--max-tokens", type=int, default=4096)
@@ -184,6 +187,10 @@ def main(argv: list[str] | None = None) -> None:
         return
     if args.command == "build":
         cmd_build(args.repeats)
+        return
+    if args.command == "benchmark-view":
+        path = write_view(ROOT)
+        print(f"wrote {path.relative_to(ROOT)}")
         return
     if args.command == "tokens":
         text = load_solicitation(args.path)

@@ -734,7 +734,7 @@
       "provenance": "fixture",
       "path": "benchmark/cached/savant-1.4.sample.json",
       "metrics": null,
-      "note": "No cached SubQ Savant 1.4 completion is stored. Latency and recall for that model are unmeasured."
+      "note": "Local rule engine on the exhibit. The Savant 1.4 MAPS runs are in data/maps-live-benchmark.json."
     }
   }
 }

@@ -4,6 +4,7 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 
 import analysis from "@/data/analysis.json";
+import live from "@/data/maps-live-benchmark.json";
 import baseline from "@/data/baseline_numbers.json";
 import budgetFile from "@/data/budget.json";
 import clausesFile from "@/data/clauses.json";
@@ -61,6 +62,39 @@ describe("live request", () => {
     const secret = "sk-test-secret-value";
     expect(redact(`401 ${secret} rejected`, secret)).not.toContain(secret);
     expect(JSON.stringify(body)).not.toContain(secret);
+  });
+});
+
+describe("live MAPS benchmark", () => {
+  it("reads the cached Savant 1.4 calls", () => {
+    expect(live.model).toBe("subq-savant-1.4");
+    expect(live.temperature).toBe(1);
+    expect(live.runs.full_context.prompt_tokens).toBe(2_214_150);
+    expect(live.runs.full_context.findings).toBe(112);
+    expect(live.runs.full_context.conflicts).toBe(10);
+    expect(live.runs.full_context.class_deviation_rows).toBe(35);
+    expect(live.runs.full_context.class_deviation_clauses).toBe(48);
+    expect(live.runs.full_context.clauses_verified).toBe(150);
+    expect(live.runs.full_context.quotes_strict).toBe(106);
+    expect(live.runs.rag_k20.prompt_tokens).toBe(23_506);
+    expect(live.runs.rag_k20.findings).toBe(43);
+    expect(live.runs.rag_k20.conflicts).toBe(2);
+    expect(live.runs.rag_k20.quotes_null).toBe(11);
+    expect(live.runs.rag_k100.prompt_tokens).toBe(96_565);
+    expect(live.runs.rag_k100.findings).toBe(47);
+    expect(live.runs.rag_k100.class_deviation_clauses).toBe(14);
+    expect(live.runs.rag_k100.quotes_strict).toBe(60);
+    expect(live.runs.rag_k100.quotes_nonnull).toBe(61);
+    expect(live.coverage["20"].conflicts.shared).toBe(0);
+    expect(live.rag_conflicts["20"].map((item) => item.reg_clause)).toEqual(["52.244-6", "52.249-12"]);
+    expect(live.caveats.map((item) => item.id)).toEqual([
+      "unverified-numbers",
+      "quote-shape",
+      "warm-cache",
+      "rag-only",
+    ]);
+    const view = readFileSync(path.join(process.cwd(), "src/components/benchmark-view.tsx"), "utf8");
+    expect(view).not.toContain("is not in these numbers");
   });
 });
 

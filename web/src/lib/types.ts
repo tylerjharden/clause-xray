@@ -128,6 +128,79 @@ export type BenchmarkMethod = {
   errors: number;
 };
 
+export type LiveRun = {
+  id: string;
+  label: string;
+  k: number | null;
+  model: string;
+  temperature: number;
+  stream: boolean;
+  http_status: number;
+  finish_reason: string;
+  prompt_tokens: number;
+  completion_tokens: number;
+  reasoning_tokens: number;
+  cached_tokens: number;
+  latency_s: number;
+  ttfb_content_s: number;
+  findings: number;
+  conflicts: number;
+  class_deviation_rows: number;
+  class_deviation_clauses: number;
+  flowdowns: number;
+  silent_ibr: number;
+  clauses_cited: number;
+  clauses_verified: number;
+  citation_rate: number;
+  quotes_nonnull: number;
+  quotes_null: number;
+  quotes_strict: number;
+  quotes_lenient: number;
+  quotes_not_found: number;
+  quotes_wrong_source: number;
+  quote_strict_rate: number;
+  quote_lenient_rate: number;
+  unverified_clause_numbers: string[];
+};
+
+export type LiveConflict = {
+  id: string;
+  reg_clause: string;
+  maps_clauses: string[];
+  why: string;
+  reg_quote_null: boolean;
+  maps_quote_null: boolean;
+  quotes?: { maps_quote: string; reg_quote: string };
+  rag_matched?: boolean;
+};
+
+export type LiveCoverage = {
+  full: number;
+  rag: number;
+  shared: number;
+  only_full: number;
+  only_rag: number;
+};
+
+export type LiveBenchmark = {
+  schema_version: number;
+  solicitation: string;
+  amendment: string;
+  model: string;
+  temperature: number;
+  window_tokens: number;
+  sources: string[];
+  runs: {
+    full_context: LiveRun;
+    rag_k20: LiveRun;
+    rag_k100: LiveRun;
+  };
+  full_conflicts: LiveConflict[];
+  rag_conflicts: Record<string, LiveConflict[]>;
+  coverage: Record<string, Record<string, LiveCoverage>>;
+  caveats: { id: string; text: string }[];
+};
+
 export type Benchmark = {
   encoding: string;
   primary_k: number;

@@ -23,6 +23,7 @@ const files = [
   "rules.json",
   "budget.json",
   "baseline_numbers.json",
+  "maps-live-benchmark.json",
 ];
 for (const name of files) {
   copyFileSync(resolve(source, name), resolve(dest, name));
