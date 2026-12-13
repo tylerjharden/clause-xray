@@ -1,0 +1,1196 @@
+{
+ "method": {
+  "clause_number_verification": "A cited number counts as verified if it is a section heading in the on-disk FAR or DFARS eCFR text, or appears anywhere in the MAPS solicitation text. Numbers are parsed with regex \\d{1,3}\\.\\d{3}(-\\d+)?; non-numeric refs (e.g. 'SF 33 Block 9') are not counted.",
+  "quote_verification": "Each non-null quote is checked as a substring of the declared source file after unicode/quote/dash normalization, whitespace collapse and lowercasing ('strict_normalized'); 'lenient' ignores all non-alphanumerics (handles PDF line-break/hyphen artifacts); 'segments' = quote split on ellipses with every segment >=3 words found; 'wrong_source' = found only in a different corpus than declared; 'no' = not found anywhere. The headline rate is strict_normalized; the _incl_lenient rate is also reported.",
+  "corpus_files": {
+   "FAR": "/workspace/turing-stage/subq-contextmaxxing/corpus/far-full-ecfr-2026-12-10.txt",
+   "DFARS": "/workspace/turing-stage/subq-contextmaxxing/corpus/dfars-full-ecfr-2026-12-10.txt",
+   "MAPS": "/workspace/clause-xray-demo/Solicitation_Amendment_-_W15P7T26RA0060013.txt"
+  }
+ },
+ "runs": {
+  "full_context": {
+   "run": "full_context",
+   "usage": {
+    "prompt_tokens": 2214150,
+    "completion_tokens": 22832,
+    "reasoning_tokens": 1736,
+    "cached_tokens": 2214144,
+    "total_tokens": 2236982
+   },
+   "latency_s": 322.49,
+   "http_status": 200,
+   "finish_reason": "stop",
+   "categories": {
+    "cross_clause_conflicts": {
+     "findings": 10,
+     "clause_numbers_cited": 18,
+     "clause_numbers_verified": 18,
+     "quotes_nonnull": 20,
+     "quotes_null": 0,
+     "quote_status_counts": {
+      "no": 2,
+      "strict": 16,
+      "wrong_source": 2
+     },
+     "quote_match_rate_strict_normalized": 0.8,
+     "quote_match_rate_incl_lenient_and_segments": 0.8
+    },
+    "class_deviations_non_ecfr": {
+     "findings": 35,
+     "clause_numbers_cited": 68,
+     "clause_numbers_verified": 67,
+     "quotes_nonnull": 66,
+     "quotes_null": 4,
+     "quote_status_counts": {
+      "lenient": 12,
+      "strict": 42,
+      "no": 12,
+      "null": 4
+     },
+     "quote_match_rate_strict_normalized": 0.6364,
+     "quote_match_rate_incl_lenient_and_segments": 0.8182
+    },
+    "flowdown_matrix": {
+     "findings": 52,
+     "clause_numbers_cited": 52,
+     "clause_numbers_verified": 51,
+     "quotes_nonnull": 52,
+     "quotes_null": 0,
+     "quote_status_counts": {
+      "strict": 42,
+      "lenient": 8,
+      "no": 1,
+      "wrong_source": 1
+     },
+     "quote_match_rate_strict_normalized": 0.8077,
+     "quote_match_rate_incl_lenient_and_segments": 0.9615
+    },
+    "silent_ibr_traps": {
+     "findings": 15,
+     "clause_numbers_cited": 15,
+     "clause_numbers_verified": 14,
+     "quotes_nonnull": 15,
+     "quotes_null": 0,
+     "quote_status_counts": {
+      "strict": 6,
+      "no": 3,
+      "lenient": 5,
+      "wrong_source": 1
+     },
+     "quote_match_rate_strict_normalized": 0.4,
+     "quote_match_rate_incl_lenient_and_segments": 0.7333
+    }
+   },
+   "totals": {
+    "findings": 112,
+    "clause_numbers_cited": 153,
+    "clause_numbers_verified": 150,
+    "verified_citation_rate": 0.9804,
+    "quotes_nonnull": 153,
+    "quotes_null": 4,
+    "quote_status_counts": {
+     "no": 18,
+     "strict": 106,
+     "wrong_source": 4,
+     "lenient": 25,
+     "null": 4
+    },
+    "verified_quote_match_rate_strict_normalized": 0.6928,
+    "verified_quote_match_rate_incl_lenient_and_segments": 0.8562,
+    "quote_wrong_source_count": 4,
+    "quote_not_found_count": 18
+   },
+   "unverified_clause_numbers": [
+    {
+     "category": "class_deviations_non_ecfr",
+     "index": 27,
+     "number": "252.235-8015"
+    },
+    {
+     "category": "flowdown_matrix",
+     "index": 46,
+     "number": "252.240-1"
+    },
+    {
+     "category": "silent_ibr_traps",
+     "index": 1,
+     "number": "52.232-7006"
+    }
+   ],
+   "unverified_or_misattributed_quotes": [
+    {
+     "category": "cross_clause_conflicts",
+     "index": 0,
+     "field": "maps_quote",
+     "status": "no",
+     "declared_source": "MAPS",
+     "found_in": null,
+     "quote_head": "only to be received by the 5th business day after receipt of the special notification"
+    },
+    {
+     "category": "cross_clause_conflicts",
+     "index": 2,
+     "field": "maps_quote",
+     "status": "wrong_source",
+     "declared_source": "MAPS",
+     "found_in": "DFARS",
+     "quote_head": "Australia Austria Belgium Canada Czech Republic Denmark Egypt Estonia Finland France Germany Greece Israel Italy Japan Latvia Lithuania Luxembourg Netherlands N"
+    },
+    {
+     "category": "cross_clause_conflicts",
+     "index": 4,
+     "field": "maps_quote",
+     "status": "no",
+     "declared_source": "MAPS",
+     "found_in": null,
+     "quote_head": "252.204-7004, Antiterrorism Awareness Training for Contractors, is a Level I AT awareness training requirement."
+    },
+    {
+     "category": "cross_clause_conflicts",
+     "index": 8,
+     "field": "maps_quote",
+     "status": "wrong_source",
+     "declared_source": "MAPS",
+     "found_in": "DFARS",
+     "quote_head": "Preference for Certain Domestic Commodities (APR 2022)"
+    },
+    {
+     "category": "class_deviations_non_ecfr",
+     "index": 2,
+     "field": "maps_quote",
+     "status": "no",
+     "declared_source": "MAPS",
+     "found_in": null,
+     "quote_head": "52.215-1 Instructions to Offerors-Competitive Acquisition. (Deviation 2026-O0038) (Alternate I)"
+    },
+    {
+     "category": "class_deviations_non_ecfr",
+     "index": 9,
+     "field": "ecfr_quote",
+     "status": "no",
+     "declared_source": "ECFR",
+     "found_in": null,
+     "quote_head": "(b)(2) Insert the provision at 52.212-3, Offeror Representations and CertificationsâCommercial Products and Commercial Services, in solicitations for the acqu"
+    },
+    {
+     "category": "class_deviations_non_ecfr",
+     "index": 10,
+     "field": "ecfr_quote",
+     "status": "no",
+     "declared_source": "ECFR",
+     "found_in": null,
+     "quote_head": "(iv) 52.203-11, Certification and Disclosure Regarding Payments to Influence Certain Federal Transactions. This provision applies to solicitations expected to e"
+    },
+    {
+     "category": "class_deviations_non_ecfr",
+     "index": 14,
+     "field": "maps_quote",
+     "status": "no",
+     "declared_source": "MAPS",
+     "found_in": null,
+     "quote_head": "252.204-7012 Safeguarding Covered Defense Information and Cyber Incident Reporting. (DEVIATION 2024-O0013 REVISION 1)"
+    },
+    {
+     "category": "class_deviations_non_ecfr",
+     "index": 15,
+     "field": "maps_quote",
+     "status": "no",
+     "declared_source": "MAPS",
+     "found_in": null,
+     "quote_head": "252.225-7972 Prohibition on the Procurement of Foreign-Made Unmanned Aircraft Systems. (DEVIATION 2024-O0014)"
+    },
+    {
+     "category": "class_deviations_non_ecfr",
+     "index": 16,
+     "field": "ecfr_quote",
+     "status": "no",
+     "declared_source": "ECFR",
+     "found_in": null,
+     "quote_head": "252.215-7015 Program Should-Cost Review (NOV 2019)"
+    },
+    {
+     "category": "class_deviations_non_ecfr",
+     "index": 20,
+     "field": "ecfr_quote",
+     "status": "no",
+     "declared_source": "ECFR",
+     "found_in": null,
+     "quote_head": "252.227-7015 Technical DataâCommercial Products and Commercial Services (JAN 2025)"
+    },
+    {
+     "category": "class_deviations_non_ecfr",
+     "index": 23,
+     "field": "maps_quote",
+     "status": "no",
+     "declared_source": "MAPS",
+     "found_in": null,
+     "quote_head": "252.204-7012 Safeguarding Covered Defense Information and Cyber Incident Reporting. (DEVIATION 2024-O0013 REVISION 1)"
+    },
+    {
+     "category": "class_deviations_non_ecfr",
+     "index": 28,
+     "field": "ecfr_quote",
+     "status": "no",
+     "declared_source": "ECFR",
+     "found_in": null,
+     "quote_head": "Contractor Purchasing System Administration (Jan 2025)"
+    },
+    {
+     "category": "class_deviations_non_ecfr",
+     "index": 30,
+     "field": "ecfr_quote",
+     "status": "no",
+     "declared_source": "ECFR",
+     "found_in": null,
+     "quote_head": "Warranty of Data (MAR 2014)"
+    },
+    {
+     "category": "class_deviations_non_ecfr",
+     "index": 33,
+     "field": "maps_quote",
+     "status": "no",
+     "declared_source": "MAPS",
+     "found_in": null,
+     "quote_head": "252.242-7998 Contractor Business Systems. (DEVIATION 2026-O0050)"
+    },
+    {
+     "category": "class_deviations_non_ecfr",
+     "index": 34,
+     "field": "maps_quote",
+     "status": "no",
+     "declared_source": "MAPS",
+     "found_in": null,
+     "quote_head": "252.242-7999 Accounting System Administration. (DEVIATION 2026-O0050)"
+    },
+    {
+     "category": "flowdown_matrix",
+     "index": 21,
+     "field": "quote",
+     "status": "no",
+     "declared_source": "FAR",
+     "found_in": null,
+     "quote_head": "Insert the clause at 52.223-12, Maintenance, Service, Repair, or Disposal of Refrigeration Equipment and Air Conditioners, in solicitations and contracts that i"
+    },
+    {
+     "category": "flowdown_matrix",
+     "index": 28,
+     "field": "quote",
+     "status": "wrong_source",
+     "declared_source": "DFARS",
+     "found_in": "MAPS",
+     "quote_head": "Insert the substance of this clause, including this paragraph (f) and excluding paragraph (e)(1), in subcontracts and other contractual instruments, including t"
+    },
+    {
+     "category": "silent_ibr_traps",
+     "index": 2,
+     "field": "quote",
+     "status": "no",
+     "declared_source": "DFARS",
+     "found_in": null,
+     "quote_head": "(c)(1) When the Contractor discovers a cyber incident that affects a covered contractor information system or the covered defense information residing therein, "
+    },
+    {
+     "category": "silent_ibr_traps",
+     "index": 6,
+     "field": "quote",
+     "status": "no",
+     "declared_source": "FAR",
+     "found_in": null,
+     "quote_head": "(c)(2) The Contractor shall furnish these bill of lading copies (i) within 20 working days of the date of loading for shipments originating in the United States"
+    },
+    {
+     "category": "silent_ibr_traps",
+     "index": 9,
+     "field": "quote",
+     "status": "no",
+     "declared_source": "FAR",
+     "found_in": null,
+     "quote_head": "(c)(1)(i) Unless provided otherwise in paragraph (d) of this clause, the Contractor may, without prior approval of the Contracting Officer, assert copyright in "
+    },
+    {
+     "category": "silent_ibr_traps",
+     "index": 12,
+     "field": "quote",
+     "status": "wrong_source",
+     "declared_source": "FAR",
+     "found_in": "MAPS",
+     "quote_head": "(b) Notice. The primary purpose of this clause is to obtain prompt reporting of Government conduct that the Contractor considers to constitute a change to this "
+    }
+   ]
+  },
+  "rag_k20": {
+   "run": "rag_k20",
+   "usage": {
+    "prompt_tokens": 23506,
+    "completion_tokens": 29073,
+    "reasoning_tokens": 22647,
+    "cached_tokens": 23424,
+    "total_tokens": 52579
+   },
+   "latency_s": 419.49,
+   "http_status": 200,
+   "finish_reason": "stop",
+   "categories": {
+    "cross_clause_conflicts": {
+     "findings": 2,
+     "clause_numbers_cited": 4,
+     "clause_numbers_verified": 4,
+     "quotes_nonnull": 3,
+     "quotes_null": 1,
+     "quote_status_counts": {
+      "strict": 3,
+      "null": 1
+     },
+     "quote_match_rate_strict_normalized": 1.0,
+     "quote_match_rate_incl_lenient_and_segments": 1.0
+    },
+    "class_deviations_non_ecfr": {
+     "findings": 12,
+     "clause_numbers_cited": 24,
+     "clause_numbers_verified": 24,
+     "quotes_nonnull": 14,
+     "quotes_null": 10,
+     "quote_status_counts": {
+      "strict": 14,
+      "null": 10
+     },
+     "quote_match_rate_strict_normalized": 1.0,
+     "quote_match_rate_incl_lenient_and_segments": 1.0
+    },
+    "flowdown_matrix": {
+     "findings": 19,
+     "clause_numbers_cited": 19,
+     "clause_numbers_verified": 19,
+     "quotes_nonnull": 19,
+     "quotes_null": 0,
+     "quote_status_counts": {
+      "strict": 19
+     },
+     "quote_match_rate_strict_normalized": 1.0,
+     "quote_match_rate_incl_lenient_and_segments": 1.0
+    },
+    "silent_ibr_traps": {
+     "findings": 10,
+     "clause_numbers_cited": 10,
+     "clause_numbers_verified": 10,
+     "quotes_nonnull": 10,
+     "quotes_null": 0,
+     "quote_status_counts": {
+      "strict": 10
+     },
+     "quote_match_rate_strict_normalized": 1.0,
+     "quote_match_rate_incl_lenient_and_segments": 1.0
+    }
+   },
+   "totals": {
+    "findings": 43,
+    "clause_numbers_cited": 57,
+    "clause_numbers_verified": 57,
+    "verified_citation_rate": 1.0,
+    "quotes_nonnull": 46,
+    "quotes_null": 11,
+    "quote_status_counts": {
+     "strict": 46,
+     "null": 11
+    },
+    "verified_quote_match_rate_strict_normalized": 1.0,
+    "verified_quote_match_rate_incl_lenient_and_segments": 1.0,
+    "quote_wrong_source_count": 0,
+    "quote_not_found_count": 0
+   },
+   "unverified_clause_numbers": [],
+   "unverified_or_misattributed_quotes": []
+  },
+  "rag_k100": {
+   "run": "rag_k100",
+   "usage": {
+    "prompt_tokens": 96565,
+    "completion_tokens": 42208,
+    "reasoning_tokens": 33704,
+    "cached_tokens": 96512,
+    "total_tokens": 138773
+   },
+   "latency_s": 479.75,
+   "http_status": 200,
+   "finish_reason": "stop",
+   "categories": {
+    "cross_clause_conflicts": {
+     "findings": 3,
+     "clause_numbers_cited": 8,
+     "clause_numbers_verified": 8,
+     "quotes_nonnull": 6,
+     "quotes_null": 0,
+     "quote_status_counts": {
+      "strict": 6
+     },
+     "quote_match_rate_strict_normalized": 1.0,
+     "quote_match_rate_incl_lenient_and_segments": 1.0
+    },
+    "class_deviations_non_ecfr": {
+     "findings": 13,
+     "clause_numbers_cited": 26,
+     "clause_numbers_verified": 26,
+     "quotes_nonnull": 24,
+     "quotes_null": 2,
+     "quote_status_counts": {
+      "strict": 24,
+      "null": 2
+     },
+     "quote_match_rate_strict_normalized": 1.0,
+     "quote_match_rate_incl_lenient_and_segments": 1.0
+    },
+    "flowdown_matrix": {
+     "findings": 19,
+     "clause_numbers_cited": 19,
+     "clause_numbers_verified": 19,
+     "quotes_nonnull": 19,
+     "quotes_null": 0,
+     "quote_status_counts": {
+      "strict": 18,
+      "no": 1
+     },
+     "quote_match_rate_strict_normalized": 0.9474,
+     "quote_match_rate_incl_lenient_and_segments": 0.9474
+    },
+    "silent_ibr_traps": {
+     "findings": 12,
+     "clause_numbers_cited": 12,
+     "clause_numbers_verified": 12,
+     "quotes_nonnull": 12,
+     "quotes_null": 0,
+     "quote_status_counts": {
+      "strict": 12
+     },
+     "quote_match_rate_strict_normalized": 1.0,
+     "quote_match_rate_incl_lenient_and_segments": 1.0
+    }
+   },
+   "totals": {
+    "findings": 47,
+    "clause_numbers_cited": 65,
+    "clause_numbers_verified": 65,
+    "verified_citation_rate": 1.0,
+    "quotes_nonnull": 61,
+    "quotes_null": 2,
+    "quote_status_counts": {
+     "strict": 60,
+     "null": 2,
+     "no": 1
+    },
+    "verified_quote_match_rate_strict_normalized": 0.9836,
+    "verified_quote_match_rate_incl_lenient_and_segments": 0.9836,
+    "quote_wrong_source_count": 0,
+    "quote_not_found_count": 1
+   },
+   "unverified_clause_numbers": [],
+   "unverified_or_misattributed_quotes": [
+    {
+     "category": "flowdown_matrix",
+     "index": 15,
+     "field": "quote",
+     "status": "no",
+     "declared_source": "DFARS",
+     "found_in": null,
+     "quote_head": "(e) Subcontracts. The Contractor shall insert the substance of this clause, including this paragraph (e), in all subcontracts and other contractual instruments,"
+    }
+   ]
+  }
+ },
+ "full_vs_rag": {
+  "rag_k20": {
+   "full_conflicts": 10,
+   "rag_conflicts": 2,
+   "full_conflicts_not_in_rag": 10,
+   "full_conflicts_not_in_rag_with_all_quotes_verified": 6,
+   "rows": [
+    {
+     "full_index": 0,
+     "id": "C1",
+     "reg_clause": "52.215-1(c)(3)",
+     "maps_clauses": [
+      "SF 33 Block 9",
+      "L.1 para 1",
+      "L.2.3.2.5 C"
+     ],
+     "quotes_verified": {
+      "maps_quote": "no",
+      "reg_quote": "strict"
+     },
+     "rag_has_same_clause_conflict": false,
+     "rag_match_indexes": [],
+     "all_quotes_verified": false
+    },
+    {
+     "full_index": 1,
+     "id": "C2",
+     "reg_clause": "52.219-14",
+     "maps_clauses": [
+      "52.219-14 (Deviation 2026-O0038)",
+      "52.219-14 (DEVIATION 2021-O0008)"
+     ],
+     "quotes_verified": {
+      "maps_quote": "strict",
+      "reg_quote": "strict"
+     },
+     "rag_has_same_clause_conflict": false,
+     "rag_match_indexes": [],
+     "all_quotes_verified": true
+    },
+    {
+     "full_index": 2,
+     "id": "C3",
+     "reg_clause": "225.872-1",
+     "maps_clauses": [
+      "252.225-7001",
+      "252.225-7002"
+     ],
+     "quotes_verified": {
+      "maps_quote": "wrong_source",
+      "reg_quote": "strict"
+     },
+     "rag_has_same_clause_conflict": false,
+     "rag_match_indexes": [],
+     "all_quotes_verified": false
+    },
+    {
+     "full_index": 3,
+     "id": "C4",
+     "reg_clause": "232.501-1",
+     "maps_clauses": [
+      "252.232-7004"
+     ],
+     "quotes_verified": {
+      "maps_quote": "strict",
+      "reg_quote": "strict"
+     },
+     "rag_has_same_clause_conflict": false,
+     "rag_match_indexes": [],
+     "all_quotes_verified": true
+    },
+    {
+     "full_index": 4,
+     "id": "C5",
+     "reg_clause": "204.7203",
+     "maps_clauses": [
+      "252.204-7004",
+      "52.204-9"
+     ],
+     "quotes_verified": {
+      "maps_quote": "no",
+      "reg_quote": "strict"
+     },
+     "rag_has_same_clause_conflict": false,
+     "rag_match_indexes": [],
+     "all_quotes_verified": false
+    },
+    {
+     "full_index": 5,
+     "id": "C6",
+     "reg_clause": "15.305(a)(2)(iii)",
+     "maps_clauses": [
+      "L.2.3.2.5 A (JV past performance)"
+     ],
+     "quotes_verified": {
+      "maps_quote": "strict",
+      "reg_quote": "strict"
+     },
+     "rag_has_same_clause_conflict": false,
+     "rag_match_indexes": [],
+     "all_quotes_verified": true
+    },
+    {
+     "full_index": 6,
+     "id": "C7",
+     "reg_clause": "52.215-1(d)",
+     "maps_clauses": [
+      "L.2.3.4 (proposal validity)",
+      "SF 33 Block 12"
+     ],
+     "quotes_verified": {
+      "maps_quote": "strict",
+      "reg_quote": "strict"
+     },
+     "rag_has_same_clause_conflict": false,
+     "rag_match_indexes": [],
+     "all_quotes_verified": true
+    },
+    {
+     "full_index": 7,
+     "id": "C8",
+     "reg_clause": "15.101-2",
+     "maps_clauses": [
+      "Section M.1",
+      "52.215-1"
+     ],
+     "quotes_verified": {
+      "maps_quote": "strict",
+      "reg_quote": "strict"
+     },
+     "rag_has_same_clause_conflict": false,
+     "rag_match_indexes": [],
+     "all_quotes_verified": true
+    },
+    {
+     "full_index": 8,
+     "id": "C9",
+     "reg_clause": "252.225-7012",
+     "maps_clauses": [
+      "252.225-7012"
+     ],
+     "quotes_verified": {
+      "maps_quote": "wrong_source",
+      "reg_quote": "strict"
+     },
+     "rag_has_same_clause_conflict": false,
+     "rag_match_indexes": [],
+     "all_quotes_verified": false
+    },
+    {
+     "full_index": 9,
+     "id": "C10",
+     "reg_clause": "204.7503",
+     "maps_clauses": [
+      "252.204-7021"
+     ],
+     "quotes_verified": {
+      "maps_quote": "strict",
+      "reg_quote": "strict"
+     },
+     "rag_has_same_clause_conflict": false,
+     "rag_match_indexes": [],
+     "all_quotes_verified": true
+    }
+   ],
+   "clause_coverage_by_category": {
+    "cross_clause_conflicts": {
+     "full_unique_clauses": 13,
+     "rag_unique_clauses": 2,
+     "only_full": 13,
+     "only_rag": 2,
+     "both": 0,
+     "only_full_sample": [
+      "15.101-2",
+      "15.305",
+      "225.872-1",
+      "232.501-1",
+      "252.204-7004",
+      "252.204-7021",
+      "252.225-7001",
+      "252.225-7002",
+      "252.225-7012",
+      "252.232-7004",
+      "52.204-9",
+      "52.215-1",
+      "52.219-14"
+     ]
+    },
+    "class_deviations_non_ecfr": {
+     "full_unique_clauses": 48,
+     "rag_unique_clauses": 12,
+     "only_full": 48,
+     "only_rag": 12,
+     "both": 0,
+     "only_full_sample": [
+      "252.204-7012",
+      "252.204-7020",
+      "252.204-7025",
+      "252.215-7015",
+      "252.215-7995",
+      "252.215-7998",
+      "252.219-7003",
+      "252.219-7004",
+      "252.219-7996",
+      "252.219-7997",
+      "252.225-7043",
+      "252.225-7963",
+      "252.225-7972",
+      "252.227-7015",
+      "252.227-7990"
+     ]
+    },
+    "flowdown_matrix": {
+     "full_unique_clauses": 52,
+     "rag_unique_clauses": 18,
+     "only_full": 40,
+     "only_rag": 6,
+     "both": 12,
+     "only_full_sample": [
+      "252.203-7000",
+      "252.204-7014",
+      "252.204-7018",
+      "252.225-7039",
+      "252.225-7040",
+      "252.225-7052",
+      "252.225-7054",
+      "252.225-7056",
+      "252.225-7058",
+      "252.225-7060",
+      "252.225-7061",
+      "252.225-7063",
+      "252.225-7064",
+      "252.226-7001",
+      "252.227-7013"
+     ]
+    },
+    "silent_ibr_traps": {
+     "full_unique_clauses": 15,
+     "rag_unique_clauses": 10,
+     "only_full": 12,
+     "only_rag": 7,
+     "both": 3,
+     "only_full_sample": [
+      "252.204-7000",
+      "252.204-7021",
+      "252.225-7041",
+      "252.232-7003",
+      "52.216-19",
+      "52.217-8",
+      "52.222-50",
+      "52.223-2",
+      "52.232-7006",
+      "52.233-1",
+      "52.243-7",
+      "52.247-64"
+     ]
+    }
+   },
+   "side_by_side_examples_full_only_verified": [
+    {
+     "full_context_finding": {
+      "id": "C2",
+      "maps_clauses": [
+       "52.219-14 (Deviation 2026-O0038)",
+       "52.219-14 (DEVIATION 2021-O0008)"
+      ],
+      "reg_clause": "52.219-14",
+      "maps_quote": "The following services may be excluded from the 50 percent limitation:",
+      "reg_quote": "Services (except construction), it will not pay more than 50 percent of the amount paid by the Government for contract performance to subcontractors that are not similarly situated entities. Any work that a similarly situated entity further subcontracts will count towards the prime contractor's 50 percent subcontract amount that cannot be exceeded.",
+      "why_conflict": "MAPS incorporates the same clause number (52.219-14) twice with conflicting text: the 2026-O0038 version (mirroring the eCFR) and the older 2021-O0008 deviation, which permits excluding 'other direct costs' and certain work performed outside the United States from the 50 percent computation. The two versions impose different compliance measures on the same task orders, and no priority is stated between them.",
+      "resolution_precedence": "Neither clause is a 'specifically negotiated' term; however, FAR 1.108 (FAR 52.215-8 and 52.107) does not resolve a duplicate clause. The later-dated deviation (2026-O0038, effective 2026-02) should control over the earlier (2021-O0008, dated 2023-02 text), per FAR 1.108(d)(3) (changes may be applied to existing contracts by modification) and the general rule that the most recent FAR change governs; the contracting officer must confirm which version applies at the task order level."
+     },
+     "rag_result": "no conflict reported for these clauses; RAG conflicts were on: ['52.244-6', '52.249-12']"
+    },
+    {
+     "full_context_finding": {
+      "id": "C4",
+      "maps_clauses": [
+       "252.232-7004"
+      ],
+      "reg_clause": "232.501-1",
+      "maps_quote": "DoD Progress Payment Rates (DEVIATION 2020-O0010)",
+      "reg_quote": "The customary progress payment rates for DoD contracts, including contracts that contain foreign military sales (FMS) requirements, are 80 percent for large business concerns and 90 percent for small business concerns.",
+      "why_conflict": "MAPS lists 252.232-7004 as an eCFR clause yet annotates it with 'DEVIATION 2020-O0010', meaning the incorporated text is a deviation from the DFARS baseline. The eCFR clause (OCT 2014) sets 90 percent only for small business; the deviation version is what is actually in the contract, so a reader of the eCFR alone would misstate the applicable progress payment rates.",
+      "resolution_precedence": "The contract controls: 52.252-2 (Clauses Incorporated by Reference) imports the deviated version, and FAR 1.108(b)/DFARS 201.402 require the deviation to be documented. The eCFR figure of 80/90 applies only to the extent the deviation is not granted; the contract file must contain the deviation approval."
+     },
+     "rag_result": "no conflict reported for these clauses; RAG conflicts were on: ['52.244-6', '52.249-12']"
+    },
+    {
+     "full_context_finding": {
+      "id": "C6",
+      "maps_clauses": [
+       "L.2.3.2.5 A (JV past performance)"
+      ],
+      "reg_clause": "15.305(a)(2)(iii)",
+      "maps_quote": "However, SBTA First-Tier Subcontractors may not utilize past performance of their parent, subsidiary, division or affiliate as QPs.",
+      "reg_quote": "The evaluation should take into account past performance information regarding predecessor companies, key personnel who have relevant experience, or subcontractors that will perform major or critical aspects of the requirement when such information is relevant to the instant acquisition.",
+      "why_conflict": "FAR 15.305(a)(2)(iii) expressly permits consideration of subcontractors' past performance for major or critical aspects, and FAR 15.305(a)(2)(vi) permits joint venture members' performance; MAPS bars SBTA first-tier subcontractors from using parent/affiliate past performance even where the affiliate is the actual performing entity, which is more restrictive than the FAR guidance and could exclude the most relevant experience.",
+      "resolution_precedence": "The solicitation controls the evaluation methodology (FAR 15.304(b) and 15.101), so MAPS' restriction governs its own evaluation; but as inconsistent with FAR guidance it should be treated as an agency-specific evaluation rule, which the contracting officer may enforce only to the extent stated in the solicitation (see FAR 1.102(d))."
+     },
+     "rag_result": "no conflict reported for these clauses; RAG conflicts were on: ['52.244-6', '52.249-12']"
+    },
+    {
+     "full_context_finding": {
+      "id": "C7",
+      "maps_clauses": [
+       "L.2.3.4 (proposal validity)",
+       "SF 33 Block 12"
+      ],
+      "reg_clause": "52.215-1(d)",
+      "maps_quote": "The entire proposal shall remain valid for a minimum of 360 calendar days from receipt by the Government. Proposals offering a shorter period will not be considered for award.",
+      "reg_quote": "Offer expiration date. Proposals in response to this solicitation will be valid for the number of days specified on the solicitation cover sheet (unless a different period is proposed by the offeror).",
+      "why_conflict": "SF 33 Block 12 defaults to 60 calendar days, while Section L.2.3.4 requires 360 calendar days and rejects shorter offers; the two documents contain inconsistent acceptance periods for the same proposals, and 52.215-1 does not appear in the MAPS clause list to reconcile them.",
+      "resolution_precedence": "Section L is a solicitation instruction (52.215-8 order of precedence, paragraph (b) 'representations and other instructions' precedes the SF 33 form at (g)); therefore the 360-day requirement controls. The SF 33 default 60-day period is nonresponsive under MAPS and should be struck."
+     },
+     "rag_result": "no conflict reported for these clauses; RAG conflicts were on: ['52.244-6', '52.249-12']"
+    },
+    {
+     "full_context_finding": {
+      "id": "C8",
+      "maps_clauses": [
+       "Section M.1",
+       "52.215-1"
+      ],
+      "reg_clause": "15.101-2",
+      "maps_quote": "The highest technically rated proposal will be selected for award if it offers a fair and reasonable price.",
+      "reg_quote": "The lowest price technically acceptable source selection process is appropriate when best value is expected to result from selection of the technically acceptable proposal with the lowest evaluated price.",
+      "why_conflict": "MAPS M.1 describes a 'highest technically rated' (best-value tradeoff-like) selection, but the FAR 52.215-1 alternate (Alternate II, not listed) and FAR 15.101-2 require, for LPTA, that award be made on lowest evaluated price of acceptable proposals. MAPS' approach uses price only as a reasonableness screen, not as an evaluation factor in the ranking, which is consistent with neither the LPTA nor the tradeoff process (which requires documented tradeoffs under 15.101-1(c)).",
+      "resolution_precedence": "The solicitation's stated method controls the evaluation (FAR 15.304(c)(1) requires price to be evaluated in every source selection subject to the DoD exception at 10 U.S.C. 3206(c) for multiple-award contracts where the Government intends to award to all qualifying offerors). Because MAPS evaluates price for reasonableness only, it relies on the 10 U.S.C. 3206(c) exception; if that exception does not apply, MAPS' evaluation would be inconsistent with FAR 15.304."
+     },
+     "rag_result": "no conflict reported for these clauses; RAG conflicts were on: ['52.244-6', '52.249-12']"
+    },
+    {
+     "full_context_finding": {
+      "id": "C10",
+      "maps_clauses": [
+       "252.204-7021"
+      ],
+      "reg_clause": "204.7503",
+      "maps_quote": "CMMC Level 2 (Self) for all information systems used in performance of the contract, task order, or delivery order that process, store, or transmit FCI or CUI",
+      "reg_quote": "Contracting officers shall check SPRS and not award a contract, task order, or delivery order to an offeror that does not have a current CMMC status posted in SPRS at the CMMC level (see 32 CFR 170.15 through 170.18) required by the solicitation, or higher, for each CMMC UID provided by the offeror.",
+      "why_conflict": "MAPS requires CMMC Level 2 (Self) yet its Section M.2 allows a 'Conditional' status (per 204.7502(b)(2) conditional levels are awardable for only 180 days), while H.5.2 off-ramp states a contractor who 'does not receive the required CMMC assessment within the required timeframes may be off-ramped'. The interplay means an awardee at Conditional level can be off-ramped from the IDIQ entirely for failure to close out a plan of action and milestones, a remedy beyond the eCFR clause's payment-withholding scheme.",
+      "resolution_precedence": "DFARS 204.7502/204.7503 control eligibility; the off-ramp is a contract-specific remedy authorized under H.5.2 and 52.249-2 convenience termination, which is permissible so long as the CMMC level requirement itself conforms to 32 CFR part 170."
+     },
+     "rag_result": "no conflict reported for these clauses; RAG conflicts were on: ['52.244-6', '52.249-12']"
+    }
+   ]
+  },
+  "rag_k100": {
+   "full_conflicts": 10,
+   "rag_conflicts": 3,
+   "full_conflicts_not_in_rag": 10,
+   "full_conflicts_not_in_rag_with_all_quotes_verified": 6,
+   "rows": [
+    {
+     "full_index": 0,
+     "id": "C1",
+     "reg_clause": "52.215-1(c)(3)",
+     "maps_clauses": [
+      "SF 33 Block 9",
+      "L.1 para 1",
+      "L.2.3.2.5 C"
+     ],
+     "quotes_verified": {
+      "maps_quote": "no",
+      "reg_quote": "strict"
+     },
+     "rag_has_same_clause_conflict": false,
+     "rag_match_indexes": [],
+     "all_quotes_verified": false
+    },
+    {
+     "full_index": 1,
+     "id": "C2",
+     "reg_clause": "52.219-14",
+     "maps_clauses": [
+      "52.219-14 (Deviation 2026-O0038)",
+      "52.219-14 (DEVIATION 2021-O0008)"
+     ],
+     "quotes_verified": {
+      "maps_quote": "strict",
+      "reg_quote": "strict"
+     },
+     "rag_has_same_clause_conflict": false,
+     "rag_match_indexes": [],
+     "all_quotes_verified": true
+    },
+    {
+     "full_index": 2,
+     "id": "C3",
+     "reg_clause": "225.872-1",
+     "maps_clauses": [
+      "252.225-7001",
+      "252.225-7002"
+     ],
+     "quotes_verified": {
+      "maps_quote": "wrong_source",
+      "reg_quote": "strict"
+     },
+     "rag_has_same_clause_conflict": false,
+     "rag_match_indexes": [],
+     "all_quotes_verified": false
+    },
+    {
+     "full_index": 3,
+     "id": "C4",
+     "reg_clause": "232.501-1",
+     "maps_clauses": [
+      "252.232-7004"
+     ],
+     "quotes_verified": {
+      "maps_quote": "strict",
+      "reg_quote": "strict"
+     },
+     "rag_has_same_clause_conflict": false,
+     "rag_match_indexes": [],
+     "all_quotes_verified": true
+    },
+    {
+     "full_index": 4,
+     "id": "C5",
+     "reg_clause": "204.7203",
+     "maps_clauses": [
+      "252.204-7004",
+      "52.204-9"
+     ],
+     "quotes_verified": {
+      "maps_quote": "no",
+      "reg_quote": "strict"
+     },
+     "rag_has_same_clause_conflict": false,
+     "rag_match_indexes": [],
+     "all_quotes_verified": false
+    },
+    {
+     "full_index": 5,
+     "id": "C6",
+     "reg_clause": "15.305(a)(2)(iii)",
+     "maps_clauses": [
+      "L.2.3.2.5 A (JV past performance)"
+     ],
+     "quotes_verified": {
+      "maps_quote": "strict",
+      "reg_quote": "strict"
+     },
+     "rag_has_same_clause_conflict": false,
+     "rag_match_indexes": [],
+     "all_quotes_verified": true
+    },
+    {
+     "full_index": 6,
+     "id": "C7",
+     "reg_clause": "52.215-1(d)",
+     "maps_clauses": [
+      "L.2.3.4 (proposal validity)",
+      "SF 33 Block 12"
+     ],
+     "quotes_verified": {
+      "maps_quote": "strict",
+      "reg_quote": "strict"
+     },
+     "rag_has_same_clause_conflict": false,
+     "rag_match_indexes": [],
+     "all_quotes_verified": true
+    },
+    {
+     "full_index": 7,
+     "id": "C8",
+     "reg_clause": "15.101-2",
+     "maps_clauses": [
+      "Section M.1",
+      "52.215-1"
+     ],
+     "quotes_verified": {
+      "maps_quote": "strict",
+      "reg_quote": "strict"
+     },
+     "rag_has_same_clause_conflict": false,
+     "rag_match_indexes": [],
+     "all_quotes_verified": true
+    },
+    {
+     "full_index": 8,
+     "id": "C9",
+     "reg_clause": "252.225-7012",
+     "maps_clauses": [
+      "252.225-7012"
+     ],
+     "quotes_verified": {
+      "maps_quote": "wrong_source",
+      "reg_quote": "strict"
+     },
+     "rag_has_same_clause_conflict": false,
+     "rag_match_indexes": [],
+     "all_quotes_verified": false
+    },
+    {
+     "full_index": 9,
+     "id": "C10",
+     "reg_clause": "204.7503",
+     "maps_clauses": [
+      "252.204-7021"
+     ],
+     "quotes_verified": {
+      "maps_quote": "strict",
+      "reg_quote": "strict"
+     },
+     "rag_has_same_clause_conflict": false,
+     "rag_match_indexes": [],
+     "all_quotes_verified": true
+    }
+   ],
+   "clause_coverage_by_category": {
+    "cross_clause_conflicts": {
+     "full_unique_clauses": 13,
+     "rag_unique_clauses": 5,
+     "only_full": 13,
+     "only_rag": 5,
+     "both": 0,
+     "only_full_sample": [
+      "15.101-2",
+      "15.305",
+      "225.872-1",
+      "232.501-1",
+      "252.204-7004",
+      "252.204-7021",
+      "252.225-7001",
+      "252.225-7002",
+      "252.225-7012",
+      "252.232-7004",
+      "52.204-9",
+      "52.215-1",
+      "52.219-14"
+     ]
+    },
+    "class_deviations_non_ecfr": {
+     "full_unique_clauses": 48,
+     "rag_unique_clauses": 14,
+     "only_full": 40,
+     "only_rag": 6,
+     "both": 8,
+     "only_full_sample": [
+      "252.204-7025",
+      "252.215-7015",
+      "252.215-7995",
+      "252.215-7998",
+      "252.219-7003",
+      "252.219-7004",
+      "252.219-7996",
+      "252.219-7997",
+      "252.225-7043",
+      "252.225-7963",
+      "252.225-7972",
+      "252.227-7015",
+      "252.227-7990",
+      "252.232-7004",
+      "252.234-7002"
+     ]
+    },
+    "flowdown_matrix": {
+     "full_unique_clauses": 52,
+     "rag_unique_clauses": 19,
+     "only_full": 39,
+     "only_rag": 6,
+     "both": 13,
+     "only_full_sample": [
+      "252.203-7000",
+      "252.225-7039",
+      "252.225-7040",
+      "252.225-7052",
+      "252.225-7054",
+      "252.225-7056",
+      "252.225-7058",
+      "252.225-7060",
+      "252.225-7061",
+      "252.225-7063",
+      "252.225-7064",
+      "252.226-7001",
+      "252.227-7013",
+      "252.227-7014",
+      "252.227-7018"
+     ]
+    },
+    "silent_ibr_traps": {
+     "full_unique_clauses": 15,
+     "rag_unique_clauses": 12,
+     "only_full": 12,
+     "only_rag": 9,
+     "both": 3,
+     "only_full_sample": [
+      "252.204-7021",
+      "252.225-7041",
+      "252.232-7003",
+      "52.216-19",
+      "52.217-8",
+      "52.223-2",
+      "52.227-14",
+      "52.232-7006",
+      "52.233-1",
+      "52.243-7",
+      "52.245-1",
+      "52.247-64"
+     ]
+    }
+   },
+   "side_by_side_examples_full_only_verified": [
+    {
+     "full_context_finding": {
+      "id": "C2",
+      "maps_clauses": [
+       "52.219-14 (Deviation 2026-O0038)",
+       "52.219-14 (DEVIATION 2021-O0008)"
+      ],
+      "reg_clause": "52.219-14",
+      "maps_quote": "The following services may be excluded from the 50 percent limitation:",
+      "reg_quote": "Services (except construction), it will not pay more than 50 percent of the amount paid by the Government for contract performance to subcontractors that are not similarly situated entities. Any work that a similarly situated entity further subcontracts will count towards the prime contractor's 50 percent subcontract amount that cannot be exceeded.",
+      "why_conflict": "MAPS incorporates the same clause number (52.219-14) twice with conflicting text: the 2026-O0038 version (mirroring the eCFR) and the older 2021-O0008 deviation, which permits excluding 'other direct costs' and certain work performed outside the United States from the 50 percent computation. The two versions impose different compliance measures on the same task orders, and no priority is stated between them.",
+      "resolution_precedence": "Neither clause is a 'specifically negotiated' term; however, FAR 1.108 (FAR 52.215-8 and 52.107) does not resolve a duplicate clause. The later-dated deviation (2026-O0038, effective 2026-02) should control over the earlier (2021-O0008, dated 2023-02 text), per FAR 1.108(d)(3) (changes may be applied to existing contracts by modification) and the general rule that the most recent FAR change governs; the contracting officer must confirm which version applies at the task order level."
+     },
+     "rag_result": "no conflict reported for these clauses; RAG conflicts were on: ['52.204-8', '52.244-6', '52.223-23']"
+    },
+    {
+     "full_context_finding": {
+      "id": "C4",
+      "maps_clauses": [
+       "252.232-7004"
+      ],
+      "reg_clause": "232.501-1",
+      "maps_quote": "DoD Progress Payment Rates (DEVIATION 2020-O0010)",
+      "reg_quote": "The customary progress payment rates for DoD contracts, including contracts that contain foreign military sales (FMS) requirements, are 80 percent for large business concerns and 90 percent for small business concerns.",
+      "why_conflict": "MAPS lists 252.232-7004 as an eCFR clause yet annotates it with 'DEVIATION 2020-O0010', meaning the incorporated text is a deviation from the DFARS baseline. The eCFR clause (OCT 2014) sets 90 percent only for small business; the deviation version is what is actually in the contract, so a reader of the eCFR alone would misstate the applicable progress payment rates.",
+      "resolution_precedence": "The contract controls: 52.252-2 (Clauses Incorporated by Reference) imports the deviated version, and FAR 1.108(b)/DFARS 201.402 require the deviation to be documented. The eCFR figure of 80/90 applies only to the extent the deviation is not granted; the contract file must contain the deviation approval."
+     },
+     "rag_result": "no conflict reported for these clauses; RAG conflicts were on: ['52.204-8', '52.244-6', '52.223-23']"
+    },
+    {
+     "full_context_finding": {
+      "id": "C6",
+      "maps_clauses": [
+       "L.2.3.2.5 A (JV past performance)"
+      ],
+      "reg_clause": "15.305(a)(2)(iii)",
+      "maps_quote": "However, SBTA First-Tier Subcontractors may not utilize past performance of their parent, subsidiary, division or affiliate as QPs.",
+      "reg_quote": "The evaluation should take into account past performance information regarding predecessor companies, key personnel who have relevant experience, or subcontractors that will perform major or critical aspects of the requirement when such information is relevant to the instant acquisition.",
+      "why_conflict": "FAR 15.305(a)(2)(iii) expressly permits consideration of subcontractors' past performance for major or critical aspects, and FAR 15.305(a)(2)(vi) permits joint venture members' performance; MAPS bars SBTA first-tier subcontractors from using parent/affiliate past performance even where the affiliate is the actual performing entity, which is more restrictive than the FAR guidance and could exclude the most relevant experience.",
+      "resolution_precedence": "The solicitation controls the evaluation methodology (FAR 15.304(b) and 15.101), so MAPS' restriction governs its own evaluation; but as inconsistent with FAR guidance it should be treated as an agency-specific evaluation rule, which the contracting officer may enforce only to the extent stated in the solicitation (see FAR 1.102(d))."
+     },
+     "rag_result": "no conflict reported for these clauses; RAG conflicts were on: ['52.204-8', '52.244-6', '52.223-23']"
+    },
+    {
+     "full_context_finding": {
+      "id": "C7",
+      "maps_clauses": [
+       "L.2.3.4 (proposal validity)",
+       "SF 33 Block 12"
+      ],
+      "reg_clause": "52.215-1(d)",
+      "maps_quote": "The entire proposal shall remain valid for a minimum of 360 calendar days from receipt by the Government. Proposals offering a shorter period will not be considered for award.",
+      "reg_quote": "Offer expiration date. Proposals in response to this solicitation will be valid for the number of days specified on the solicitation cover sheet (unless a different period is proposed by the offeror).",
+      "why_conflict": "SF 33 Block 12 defaults to 60 calendar days, while Section L.2.3.4 requires 360 calendar days and rejects shorter offers; the two documents contain inconsistent acceptance periods for the same proposals, and 52.215-1 does not appear in the MAPS clause list to reconcile them.",
+      "resolution_precedence": "Section L is a solicitation instruction (52.215-8 order of precedence, paragraph (b) 'representations and other instructions' precedes the SF 33 form at (g)); therefore the 360-day requirement controls. The SF 33 default 60-day period is nonresponsive under MAPS and should be struck."
+     },
+     "rag_result": "no conflict reported for these clauses; RAG conflicts were on: ['52.204-8', '52.244-6', '52.223-23']"
+    },
+    {
+     "full_context_finding": {
+      "id": "C8",
+      "maps_clauses": [
+       "Section M.1",
+       "52.215-1"
+      ],
+      "reg_clause": "15.101-2",
+      "maps_quote": "The highest technically rated proposal will be selected for award if it offers a fair and reasonable price.",
+      "reg_quote": "The lowest price technically acceptable source selection process is appropriate when best value is expected to result from selection of the technically acceptable proposal with the lowest evaluated price.",
+      "why_conflict": "MAPS M.1 describes a 'highest technically rated' (best-value tradeoff-like) selection, but the FAR 52.215-1 alternate (Alternate II, not listed) and FAR 15.101-2 require, for LPTA, that award be made on lowest evaluated price of acceptable proposals. MAPS' approach uses price only as a reasonableness screen, not as an evaluation factor in the ranking, which is consistent with neither the LPTA nor the tradeoff process (which requires documented tradeoffs under 15.101-1(c)).",
+      "resolution_precedence": "The solicitation's stated method controls the evaluation (FAR 15.304(c)(1) requires price to be evaluated in every source selection subject to the DoD exception at 10 U.S.C. 3206(c) for multiple-award contracts where the Government intends to award to all qualifying offerors). Because MAPS evaluates price for reasonableness only, it relies on the 10 U.S.C. 3206(c) exception; if that exception does not apply, MAPS' evaluation would be inconsistent with FAR 15.304."
+     },
+     "rag_result": "no conflict reported for these clauses; RAG conflicts were on: ['52.204-8', '52.244-6', '52.223-23']"
+    },
+    {
+     "full_context_finding": {
+      "id": "C10",
+      "maps_clauses": [
+       "252.204-7021"
+      ],
+      "reg_clause": "204.7503",
+      "maps_quote": "CMMC Level 2 (Self) for all information systems used in performance of the contract, task order, or delivery order that process, store, or transmit FCI or CUI",
+      "reg_quote": "Contracting officers shall check SPRS and not award a contract, task order, or delivery order to an offeror that does not have a current CMMC status posted in SPRS at the CMMC level (see 32 CFR 170.15 through 170.18) required by the solicitation, or higher, for each CMMC UID provided by the offeror.",
+      "why_conflict": "MAPS requires CMMC Level 2 (Self) yet its Section M.2 allows a 'Conditional' status (per 204.7502(b)(2) conditional levels are awardable for only 180 days), while H.5.2 off-ramp states a contractor who 'does not receive the required CMMC assessment within the required timeframes may be off-ramped'. The interplay means an awardee at Conditional level can be off-ramped from the IDIQ entirely for failure to close out a plan of action and milestones, a remedy beyond the eCFR clause's payment-withholding scheme.",
+      "resolution_precedence": "DFARS 204.7502/204.7503 control eligibility; the off-ramp is a contract-specific remedy authorized under H.5.2 and 52.249-2 convenience termination, which is permissible so long as the CMMC level requirement itself conforms to 32 CFR part 170."
+     },
+     "rag_result": "no conflict reported for these clauses; RAG conflicts were on: ['52.204-8', '52.244-6', '52.223-23']"
+    }
+   ]
+  }
+ }
+}
