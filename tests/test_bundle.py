@@ -80,53 +80,125 @@ def test_live_maps_benchmark_matches_the_cached_runs() -> None:
     committed = (ROOT / "data" / "maps-live-benchmark.json").read_text(encoding="utf-8")
     assert dumps(payload) == committed
     assert "/workspace/" not in committed
-    full = payload["runs"]["full_context"]
-    assert full["model"] == "subq-savant-1.4"
-    assert full["temperature"] == 1
-    assert full["prompt_tokens"] == 2_214_150
-    assert full["cached_tokens"] == 2_214_144
-    assert full["http_status"] == 200
-    assert full["finish_reason"] == "stop"
-    assert full["findings"] == 112
-    assert full["conflicts"] == 10
-    assert full["class_deviation_rows"] == 35
-    assert full["class_deviation_clauses"] == 48
-    assert full["flowdowns"] == 52
-    assert full["silent_ibr"] == 15
-    assert (full["clauses_verified"], full["clauses_cited"]) == (150, 153)
-    assert (full["quotes_strict"], full["quotes_nonnull"]) == (106, 153)
-    assert full["quote_strict_rate"] == 0.6928
-    assert full["quote_lenient_rate"] == 0.8562
-    assert full["unverified_clause_numbers"] == ["252.235-8015", "252.240-1", "52.232-7006"]
-    k20 = payload["runs"]["rag_k20"]
-    assert k20["prompt_tokens"] == 23_506
-    assert k20["findings"] == 43
-    assert k20["conflicts"] == 2
-    assert k20["class_deviation_rows"] == 12
-    assert k20["flowdowns"] == 19
-    assert k20["silent_ibr"] == 10
-    assert (k20["clauses_verified"], k20["clauses_cited"]) == (57, 57)
-    assert (k20["quotes_strict"], k20["quotes_nonnull"], k20["quotes_null"]) == (46, 46, 11)
-    k100 = payload["runs"]["rag_k100"]
-    assert k100["prompt_tokens"] == 96_565
-    assert k100["findings"] == 47
-    assert k100["conflicts"] == 3
-    assert k100["class_deviation_rows"] == 13
-    assert k100["class_deviation_clauses"] == 14
-    assert (k100["clauses_verified"], k100["clauses_cited"]) == (65, 65)
-    assert (k100["quotes_strict"], k100["quotes_nonnull"]) == (60, 61)
-    assert k100["quote_strict_rate"] == 0.9836
-    assert [item["reg_clause"] for item in payload["rag_conflicts"]["20"]] == ["52.244-6", "52.249-12"]
-    assert [item["reg_clause"] for item in payload["rag_conflicts"]["100"]] == [
+    assert payload["schema_version"] == 2
+    assert payload["model"] == "subq-savant-1.4"
+    assert payload["temperature"] == 1
+    arms = {arm["id"]: arm for arm in payload["arms"]}
+    assert list(arms) == [
+        "full_context",
+        "fair_rag",
+        "original_full_context",
+        "naive_bm25_k20",
+        "naive_bm25_k100",
+    ]
+    assert arms["naive_bm25_k20"]["label"] == "Naive BM25 baseline (k=20, n=1)"
+    assert arms["naive_bm25_k100"]["label"] == "Naive BM25 baseline (k=100, n=1)"
+    assert [arm["n"] for arm in arms.values()] == [3, 3, 1, 1, 1]
+    for arm in arms.values():
+        for run in arm["runs"]:
+            assert run["finish_reason"] == "stop"
+
+    full = arms["full_context"]["mean"]
+    assert full["prompt_tokens"] == 2_214_239
+    assert full["true_conflicts"] == 3
+    assert full["notes"] == 9.3333
+    assert arms["full_context"]["conflicts_plus_notes"] == [11, 13]
+    assert full["class_deviations"] == 16.3333
+    assert full["flowdowns"] == 22
+    assert full["silent_ibr_traps"] == 15
+    assert full["clause_verification_rate"] == 1
+    assert full["quote_match_rate_strict"] == 0.8842
+    assert full["quote_match_rate_lenient"] == 0.9021
+    assert full["latency_s"] == 760.2533
+
+    rag = arms["fair_rag"]["mean"]
+    assert rag["prompt_tokens"] == 523_660
+    assert rag["true_conflicts"] == 7
+    assert rag["notes"] == 8
+    assert rag["class_deviations"] == 14
+    assert rag["flowdowns"] == 26.6667
+    assert rag["silent_ibr_traps"] == 14
+    assert rag["clause_verification_rate"] == 1
+    assert rag["quote_match_rate_strict"] == 0.969
+    assert rag["quote_match_rate_lenient"] == 0.9762
+    assert rag["latency_s"] == 677.24
+
+    original = arms["original_full_context"]["mean"]
+    assert original["prompt_tokens"] == 2_214_150
+    assert original["true_conflicts"] == 9
+    assert original["notes"] == 1
+    assert original["class_deviations"] == 35
+    assert original["flowdowns"] == 52
+    assert original["silent_ibr_traps"] == 15
+    assert original["clause_verification_rate"] == 0.9804
+    assert original["quote_match_rate_strict"] == 0.6954
+    assert original["quote_match_rate_lenient"] == 0.8609
+    assert original["latency_s"] == 322.49
+
+    k20 = arms["naive_bm25_k20"]["mean"]
+    assert (k20["prompt_tokens"], k20["true_conflicts"], k20["notes"]) == (23_506, 2, 0)
+    assert (k20["class_deviations"], k20["flowdowns"], k20["silent_ibr_traps"]) == (12, 19, 10)
+    assert (k20["quote_match_rate_strict"], k20["latency_s"]) == (1, 419.49)
+    k100 = arms["naive_bm25_k100"]["mean"]
+    assert (k100["prompt_tokens"], k100["true_conflicts"], k100["notes"]) == (96_565, 3, 0)
+    assert (k100["class_deviations"], k100["flowdowns"], k100["silent_ibr_traps"]) == (13, 19, 12)
+    assert (k100["quote_match_rate_strict"], k100["latency_s"]) == (0.9836, 479.75)
+
+    lists = payload["conflict_lists"]
+    assert len(lists["original_full_context"]["conflicts"]) == 9
+    assert [item["id"] for item in lists["original_full_context"]["notes"]] == ["C9"]
+    assert "C9" not in [item["id"] for item in lists["original_full_context"]["conflicts"]]
+    assert [item["reg_clause"] for item in lists["naive_bm25_k20"]["conflicts"]] == [
+        "52.244-6",
+        "52.249-12",
+    ]
+    assert [item["reg_clause"] for item in lists["naive_bm25_k100"]["conflicts"]] == [
         "52.204-8",
         "52.244-6",
         "52.223-23",
     ]
-    assert all(item["rag_matched"] is False for item in payload["full_conflicts"])
-    assert payload["coverage"]["20"]["conflicts"]["shared"] == 0
-    assert payload["coverage"]["100"]["conflicts"]["shared"] == 0
+    constraints = " ".join(payload["naive_bm25_constraints"])
+    assert "4 static category keyword queries" in constraints
+    assert "12,000-character" in constraints
+
+    by_clause = payload["overlap"]["by_clause_number"]
+    by_class = payload["overlap"]["by_finding_class"]
+    clause = by_clause["cross_arm"]["fair_rag__vs__full_context"]
+    klass = by_class["cross_arm"]["fair_rag__vs__full_context"]
+    assert (clause["jaccard_union"], clause["jaccard_consensus"]) == (0.3534, 0.4559)
+    assert clause["recall_of_fair_rag_consensus_by_full_context_union"] == 0.7727
+    assert clause["recall_of_full_context_consensus_by_fair_rag_union"] == 0.6364
+    assert (klass["jaccard_union"], klass["jaccard_consensus"]) == (0.5455, 0.4894)
+    assert klass["recall_of_fair_rag_consensus_by_full_context_union"] == 0.8529
+    assert klass["recall_of_full_context_consensus_by_fair_rag_union"] == 0.8333
+    assert by_clause["within_arm_stability"] == {"full_context": 0.4302, "fair_rag": 0.3825}
+    assert by_class["within_arm_stability"]["full_context"] == 0.5305
+    assert by_class["within_arm_stability"]["fair_rag"] == 0.392
+    pairs = by_class["cross_arm"]
+    assert pairs["fair_rag__vs__naive_bm25_k20"]["recall_of_naive_bm25_k20_consensus_by_fair_rag_union"] == 0.7778
+    assert pairs["fair_rag__vs__naive_bm25_k100"]["recall_of_naive_bm25_k100_consensus_by_fair_rag_union"] == 0.92
+    assert (
+        pairs["full_context__vs__naive_bm25_k100"]["recall_of_full_context_consensus_by_naive_bm25_k100_union"]
+        == 0.4722
+    )
+
+    assert sorted(payload["retrieval_misses"]) == ["15.101-2", "15.305", "204.7503", "225.872-1", "232.501-1"]
+    assert payload["fair_rag_retrieval"]["sections_in_context"] == 503
+    walk = payload["crosswalk"]["full_context_vs_fair_rag"]
+    assert len(walk) == 7
+    assert sorted(row["reg_clause"][0] for row in walk if not row["found_same_clause"]) == ["16.504", "49.502"]
+    assert [row["reg_clause"][0] for row in walk if not row["found_same_part"]] == ["16.504"]
     caveat_ids = [item["id"] for item in payload["caveats"]]
-    assert caveat_ids == ["unverified-numbers", "quote-shape", "warm-cache", "rag-only"]
+    assert caveat_ids == [
+        "prompt-confound",
+        "naive-constraints",
+        "retrieval-misses",
+        "same-clause-misses",
+        "execution-notes",
+        "unverified-numbers",
+        "quote-shape",
+        "warm-cache",
+    ]
     web = ROOT / "web" / "src" / "data" / "maps-live-benchmark.json"
     assert web.read_text(encoding="utf-8") == committed
 

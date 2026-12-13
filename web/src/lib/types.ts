@@ -129,29 +129,26 @@ export type BenchmarkMethod = {
 };
 
 export type LiveRun = {
-  id: string;
-  label: string;
-  k: number | null;
-  model: string;
-  temperature: number;
-  stream: boolean;
-  http_status: number;
+  run: number;
+  file: string;
+  max_tokens: number;
   finish_reason: string;
   prompt_tokens: number;
   completion_tokens: number;
   reasoning_tokens: number;
   cached_tokens: number;
   latency_s: number;
-  ttfb_content_s: number;
-  findings: number;
-  conflicts: number;
-  class_deviation_rows: number;
-  class_deviation_clauses: number;
+  ttfb_content_s: number | null;
+  true_conflicts: number;
+  notes: number;
+  conflicts_plus_notes: number;
+  class_deviations: number;
   flowdowns: number;
   silent_ibr: number;
+  findings_excluding_notes: number;
   clauses_cited: number;
   clauses_verified: number;
-  citation_rate: number;
+  clause_verification_rate: number;
   quotes_nonnull: number;
   quotes_null: number;
   quotes_strict: number;
@@ -160,7 +157,33 @@ export type LiveRun = {
   quotes_wrong_source: number;
   quote_strict_rate: number;
   quote_lenient_rate: number;
-  unverified_clause_numbers: string[];
+};
+
+export type LiveArmMetric =
+  | "prompt_tokens"
+  | "completion_tokens"
+  | "reasoning_tokens"
+  | "latency_s"
+  | "true_conflicts"
+  | "notes"
+  | "class_deviations"
+  | "flowdowns"
+  | "silent_ibr_traps"
+  | "findings_excluding_notes"
+  | "clause_verification_rate"
+  | "quote_match_rate_strict"
+  | "quote_match_rate_lenient";
+
+export type LiveArm = {
+  id: string;
+  label: string;
+  description: string;
+  prompt_version: "original" | "updated";
+  n: number;
+  mean: Record<LiveArmMetric, number>;
+  range: Record<LiveArmMetric, number[]>;
+  conflicts_plus_notes: number[];
+  runs: LiveRun[];
 };
 
 export type LiveConflict = {
@@ -170,16 +193,50 @@ export type LiveConflict = {
   why: string;
   reg_quote_null: boolean;
   maps_quote_null: boolean;
-  quotes?: { maps_quote: string; reg_quote: string };
-  rag_matched?: boolean;
 };
 
-export type LiveCoverage = {
-  full: number;
-  rag: number;
-  shared: number;
-  only_full: number;
-  only_rag: number;
+export type LiveConflictList = {
+  conflicts: LiveConflict[];
+  notes: LiveConflict[];
+};
+
+export type LiveOverlapPair = {
+  jaccard_union: number;
+  jaccard_consensus: number;
+  mean_pairwise_run_jaccard: number;
+  [recall: string]: number;
+};
+
+export type LiveOverlap = {
+  within_arm_stability: Record<string, number>;
+  cross_arm: Record<string, LiveOverlapPair>;
+  fair_rag_vs_full_context_by_category: Record<string, LiveOverlapPair>;
+};
+
+export type LiveCrosswalkRow = {
+  run: number;
+  id: string;
+  reg_clause: string[];
+  maps_clauses: string[];
+  found_same_clause: boolean;
+  found_same_part: boolean;
+  why_head: string;
+};
+
+export type LiveRetrieval = {
+  chunking: string;
+  pool_sections: Record<string, number>;
+  cited_sections: number;
+  cited_tokens: number;
+  prescription_sections: number;
+  prescription_tokens: number;
+  reranked_sections: number;
+  reranked_tokens: number;
+  candidate_pool_sections: number;
+  pairs_scored: number;
+  reranker: string;
+  reranker_library: string;
+  sections_in_context: number;
 };
 
 export type LiveBenchmark = {
@@ -190,14 +247,20 @@ export type LiveBenchmark = {
   temperature: number;
   window_tokens: number;
   sources: string[];
-  runs: {
-    full_context: LiveRun;
-    rag_k20: LiveRun;
-    rag_k100: LiveRun;
+  method: Record<string, string>;
+  arms: LiveArm[];
+  naive_bm25_constraints: string[];
+  fair_rag_retrieval: LiveRetrieval;
+  overlap: {
+    by_clause_number: LiveOverlap;
+    by_finding_class: LiveOverlap;
   };
-  full_conflicts: LiveConflict[];
-  rag_conflicts: Record<string, LiveConflict[]>;
-  coverage: Record<string, Record<string, LiveCoverage>>;
+  crosswalk: {
+    full_context_vs_fair_rag: LiveCrosswalkRow[];
+    fair_rag_vs_full_context: LiveCrosswalkRow[];
+  };
+  retrieval_misses: string[];
+  conflict_lists: Record<string, LiveConflictList>;
   caveats: { id: string; text: string }[];
 };
 

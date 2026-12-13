@@ -1,419 +1,1869 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "solicitation": "W15P7T-26-R-A006",
   "amendment": "0013",
   "model": "subq-savant-1.4",
   "temperature": 1,
   "window_tokens": 4000000,
   "sources": [
+    "benchmark/cached/full_context_maps_run_1.json",
+    "benchmark/cached/full_context_maps_run_2.json",
+    "benchmark/cached/full_context_maps_run_3.json",
+    "benchmark/cached/fair_rag_maps_run_1.json",
+    "benchmark/cached/fair_rag_maps_run_2.json",
+    "benchmark/cached/fair_rag_maps_run_3.json",
     "benchmark/cached/full_context_maps_run.json",
     "benchmark/cached/rag_baseline_maps_run.json",
     "benchmark/cached/rag_baseline_maps_run_k100.json",
+    "benchmark/cached/fair_rag_retrieval.json",
     "benchmark/cached/comparison_summary.json"
   ],
-  "runs": {
-    "full_context": {
+  "method": {
+    "clause_number_verification": "verified if the number is a section heading in the FAR or DFARS eCFR text, or appears anywhere in the MAPS text; numbers parsed with \\d{1,3}\\.\\d{3,4}(-\\d+)? so paragraph suffixes like (c)(3) are dropped.",
+    "quote_verification": "strict = substring after unicode/quote/dash normalization, whitespace collapse, lowercasing; lenient = strict OR substring after removing all non-alphanumerics OR every ellipsis-separated segment found. Rates exclude null quotes.",
+    "notes_vs_conflicts": "entries in cross_clause_conflicts whose why_conflict matches \\b(no (textual |actual |direct |real |true )?conflict|not (a|an actual) conflict|does not conflict|is not in conflict|no inconsistency|consistent with the (ecfr|far|dfars|baseline))\\b are counted as notes, plus anything in the model's own notes array. Totals and quote rates exclude notes.",
+    "finding_class": "category + regulation part, e.g. cross_clause_conflicts:part_19 for 52.219-14, 19.505 or 252.219-7003. Findings with no clause number count as category:unanchored.",
+    "consensus": "items present in >=2 of 3 runs for n=3 arms; the single run for n=1 arms."
+  },
+  "arms": [
+    {
       "id": "full_context",
-      "label": "Full context",
-      "k": null,
-      "model": "subq-savant-1.4",
-      "temperature": 1,
-      "stream": true,
-      "http_status": 200,
-      "finish_reason": "stop",
-      "prompt_tokens": 2214150,
-      "completion_tokens": 22832,
-      "reasoning_tokens": 1736,
-      "cached_tokens": 2214144,
-      "latency_s": 322.49,
-      "ttfb_content_s": 44.5,
-      "findings": 112,
-      "conflicts": 10,
-      "class_deviation_rows": 35,
-      "class_deviation_clauses": 48,
-      "flowdowns": 52,
-      "silent_ibr": 15,
-      "clauses_cited": 153,
-      "clauses_verified": 150,
-      "citation_rate": 0.9804,
-      "quotes_nonnull": 153,
-      "quotes_null": 4,
-      "quotes_strict": 106,
-      "quotes_lenient": 25,
-      "quotes_not_found": 18,
-      "quotes_wrong_source": 4,
-      "quote_strict_rate": 0.6928,
-      "quote_lenient_rate": 0.8562,
-      "unverified_clause_numbers": [
-        "252.235-8015",
-        "252.240-1",
-        "52.232-7006"
+      "label": "Full Context (n=3, updated prompt)",
+      "description": "Complete FAR, complete DFARS, and the complete MAPS solicitation.",
+      "prompt_version": "updated",
+      "n": 3,
+      "mean": {
+        "prompt_tokens": 2214239,
+        "completion_tokens": 45368.6667,
+        "reasoning_tokens": 36143.3333,
+        "latency_s": 760.2533,
+        "true_conflicts": 3,
+        "notes": 9.3333,
+        "class_deviations": 16.3333,
+        "flowdowns": 22,
+        "silent_ibr_traps": 15,
+        "findings_excluding_notes": 56.3333,
+        "clause_verification_rate": 1.0,
+        "quote_match_rate_strict": 0.8842,
+        "quote_match_rate_lenient": 0.9021
+      },
+      "range": {
+        "prompt_tokens": [
+          2214239,
+          2214239
+        ],
+        "completion_tokens": [
+          42831,
+          47485
+        ],
+        "reasoning_tokens": [
+          33951,
+          38536
+        ],
+        "latency_s": [
+          752.06,
+          765.88
+        ],
+        "true_conflicts": [
+          1,
+          5
+        ],
+        "notes": [
+          8,
+          10
+        ],
+        "class_deviations": [
+          15,
+          18
+        ],
+        "flowdowns": [
+          16,
+          30
+        ],
+        "silent_ibr_traps": [
+          15,
+          15
+        ],
+        "findings_excluding_notes": [
+          52,
+          63
+        ],
+        "clause_verification_rate": [
+          1.0,
+          1.0
+        ],
+        "quote_match_rate_strict": [
+          0.7632,
+          0.9726
+        ],
+        "quote_match_rate_lenient": [
+          0.7895,
+          0.9863
+        ]
+      },
+      "conflicts_plus_notes": [
+        11,
+        13
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "file": "full_context_maps_run_1.json",
+          "max_tokens": 64000,
+          "finish_reason": "stop",
+          "prompt_tokens": 2214239,
+          "completion_tokens": 42831,
+          "reasoning_tokens": 33951,
+          "cached_tokens": 0,
+          "latency_s": 762.82,
+          "ttfb_content_s": 639.95,
+          "true_conflicts": 5,
+          "notes": 8,
+          "conflicts_plus_notes": 13,
+          "class_deviations": 16,
+          "flowdowns": 16,
+          "silent_ibr": 15,
+          "findings_excluding_notes": 52,
+          "clauses_cited": 74,
+          "clauses_verified": 74,
+          "clause_verification_rate": 1.0,
+          "quotes_nonnull": 72,
+          "quotes_null": 1,
+          "quotes_strict": 66,
+          "quotes_lenient": 1,
+          "quotes_not_found": 1,
+          "quotes_wrong_source": 4,
+          "quote_strict_rate": 0.9167,
+          "quote_lenient_rate": 0.9306
+        },
+        {
+          "run": 2,
+          "file": "full_context_maps_run_2.json",
+          "max_tokens": 64000,
+          "finish_reason": "stop",
+          "prompt_tokens": 2214239,
+          "completion_tokens": 47485,
+          "reasoning_tokens": 38536,
+          "cached_tokens": 0,
+          "latency_s": 765.88,
+          "ttfb_content_s": 660.68,
+          "true_conflicts": 1,
+          "notes": 10,
+          "conflicts_plus_notes": 11,
+          "class_deviations": 18,
+          "flowdowns": 20,
+          "silent_ibr": 15,
+          "findings_excluding_notes": 54,
+          "clauses_cited": 73,
+          "clauses_verified": 73,
+          "clause_verification_rate": 1.0,
+          "quotes_nonnull": 73,
+          "quotes_null": 0,
+          "quotes_strict": 71,
+          "quotes_lenient": 1,
+          "quotes_not_found": 1,
+          "quotes_wrong_source": 0,
+          "quote_strict_rate": 0.9726,
+          "quote_lenient_rate": 0.9863
+        },
+        {
+          "run": 3,
+          "file": "full_context_maps_run_3.json",
+          "max_tokens": 64000,
+          "finish_reason": "stop",
+          "prompt_tokens": 2214239,
+          "completion_tokens": 45790,
+          "reasoning_tokens": 35943,
+          "cached_tokens": 0,
+          "latency_s": 752.06,
+          "ttfb_content_s": 634.95,
+          "true_conflicts": 3,
+          "notes": 10,
+          "conflicts_plus_notes": 13,
+          "class_deviations": 15,
+          "flowdowns": 30,
+          "silent_ibr": 15,
+          "findings_excluding_notes": 63,
+          "clauses_cited": 83,
+          "clauses_verified": 83,
+          "clause_verification_rate": 1.0,
+          "quotes_nonnull": 76,
+          "quotes_null": 5,
+          "quotes_strict": 58,
+          "quotes_lenient": 2,
+          "quotes_not_found": 1,
+          "quotes_wrong_source": 15,
+          "quote_strict_rate": 0.7632,
+          "quote_lenient_rate": 0.7895
+        }
       ]
     },
-    "rag_k20": {
-      "id": "rag_k20",
-      "label": "BM25 k=20",
-      "k": 20,
-      "model": "subq-savant-1.4",
-      "temperature": 1,
-      "stream": true,
-      "http_status": 200,
-      "finish_reason": "stop",
-      "prompt_tokens": 23506,
-      "completion_tokens": 29073,
-      "reasoning_tokens": 22647,
-      "cached_tokens": 23424,
-      "latency_s": 419.49,
-      "ttfb_content_s": 327.31,
-      "findings": 43,
-      "conflicts": 2,
-      "class_deviation_rows": 12,
-      "class_deviation_clauses": 12,
-      "flowdowns": 19,
-      "silent_ibr": 10,
-      "clauses_cited": 57,
-      "clauses_verified": 57,
-      "citation_rate": 1.0,
-      "quotes_nonnull": 46,
-      "quotes_null": 11,
-      "quotes_strict": 46,
-      "quotes_lenient": 0,
-      "quotes_not_found": 0,
-      "quotes_wrong_source": 0,
-      "quote_strict_rate": 1.0,
-      "quote_lenient_rate": 1.0,
-      "unverified_clause_numbers": []
-    },
-    "rag_k100": {
-      "id": "rag_k100",
-      "label": "BM25 k=100",
-      "k": 100,
-      "model": "subq-savant-1.4",
-      "temperature": 1,
-      "stream": true,
-      "http_status": 200,
-      "finish_reason": "stop",
-      "prompt_tokens": 96565,
-      "completion_tokens": 42208,
-      "reasoning_tokens": 33704,
-      "cached_tokens": 96512,
-      "latency_s": 479.75,
-      "ttfb_content_s": 376.72,
-      "findings": 47,
-      "conflicts": 3,
-      "class_deviation_rows": 13,
-      "class_deviation_clauses": 14,
-      "flowdowns": 19,
-      "silent_ibr": 12,
-      "clauses_cited": 65,
-      "clauses_verified": 65,
-      "citation_rate": 1.0,
-      "quotes_nonnull": 61,
-      "quotes_null": 2,
-      "quotes_strict": 60,
-      "quotes_lenient": 0,
-      "quotes_not_found": 1,
-      "quotes_wrong_source": 0,
-      "quote_strict_rate": 0.9836,
-      "quote_lenient_rate": 0.9836,
-      "unverified_clause_numbers": []
-    }
-  },
-  "full_conflicts": [
     {
-      "id": "C1",
-      "reg_clause": "52.215-1(c)(3)",
-      "maps_clauses": [
-        "SF 33 Block 9",
-        "L.1 para 1",
-        "L.2.3.2.5 C"
-      ],
-      "why": "MAPS states three different response times for the same RFP: SF 33 Block 9 shows 11:59 AM local time 14DEC2026; Section L.1 requires submission NLT 1200 Eastern Time on 22 June 2026; and Section L.2.3.2.5 dates CPARS/recency calculations from '22 June 2026'. The eCFR version of 52.215-1 (and the MAPS-listed 52.215-1 omission from Section I) makes the solicitation's stated time the sole control, so an SF 33 date inconsistent with Section L can mislead bidders into a late submission.",
-      "reg_quote_null": false,
-      "maps_quote_null": false,
-      "quotes": {
-        "maps_quote": "no",
-        "reg_quote": "strict"
+      "id": "fair_rag",
+      "label": "Fair RAG + BAAI/bge-reranker-base (n=3, updated prompt)",
+      "description": "The complete MAPS solicitation, every cited FAR and DFARS section, the prescription section each cited clause names, and cross-encoder reranked related sections, cut at clause boundaries.",
+      "prompt_version": "updated",
+      "n": 3,
+      "mean": {
+        "prompt_tokens": 523660,
+        "completion_tokens": 50770.6667,
+        "reasoning_tokens": 41378.3333,
+        "latency_s": 677.24,
+        "true_conflicts": 7,
+        "notes": 8,
+        "class_deviations": 14,
+        "flowdowns": 26.6667,
+        "silent_ibr_traps": 14,
+        "findings_excluding_notes": 61.6667,
+        "clause_verification_rate": 1.0,
+        "quote_match_rate_strict": 0.969,
+        "quote_match_rate_lenient": 0.9762
       },
-      "rag_matched": false
-    },
-    {
-      "id": "C2",
-      "reg_clause": "52.219-14",
-      "maps_clauses": [
-        "52.219-14 (Deviation 2026-O0038)",
-        "52.219-14 (DEVIATION 2021-O0008)"
-      ],
-      "why": "MAPS incorporates the same clause number (52.219-14) twice with conflicting text: the 2026-O0038 version (mirroring the eCFR) and the older 2021-O0008 deviation, which permits excluding 'other direct costs' and certain work performed outside the United States from the 50 percent computation. The two versions impose different compliance measures on the same task orders, and no priority is stated between them.",
-      "reg_quote_null": false,
-      "maps_quote_null": false,
-      "quotes": {
-        "maps_quote": "strict",
-        "reg_quote": "strict"
+      "range": {
+        "prompt_tokens": [
+          523660,
+          523660
+        ],
+        "completion_tokens": [
+          47421,
+          52557
+        ],
+        "reasoning_tokens": [
+          35134,
+          46321
+        ],
+        "latency_s": [
+          610.37,
+          756.21
+        ],
+        "true_conflicts": [
+          5,
+          8
+        ],
+        "notes": [
+          6,
+          10
+        ],
+        "class_deviations": [
+          9,
+          21
+        ],
+        "flowdowns": [
+          20,
+          30
+        ],
+        "silent_ibr_traps": [
+          12,
+          15
+        ],
+        "findings_excluding_notes": [
+          46,
+          74
+        ],
+        "clause_verification_rate": [
+          1.0,
+          1.0
+        ],
+        "quote_match_rate_strict": [
+          0.9529,
+          0.9833
+        ],
+        "quote_match_rate_lenient": [
+          0.9647,
+          0.9833
+        ]
       },
-      "rag_matched": false
-    },
-    {
-      "id": "C3",
-      "reg_clause": "225.872-1",
-      "maps_clauses": [
-        "252.225-7001",
-        "252.225-7002"
+      "conflicts_plus_notes": [
+        11,
+        18
       ],
-      "why": "MAPS 252.225-7001/7002 quote of the 'qualifying country' list includes Austria, but DFARS 225.872-1(a) places Austria in the purchase-by-purchase waiver category (225.872-1(b)), not in the full-exemption list; MAPS' 252.225-7001 clause text combines both lists. A contracting officer relying on the MAPS clause would treat Austrian end products as automatically exempt, bypassing the needed determination under 225.872-4.",
-      "reg_quote_null": false,
-      "maps_quote_null": false,
-      "quotes": {
-        "maps_quote": "wrong_source",
-        "reg_quote": "strict"
-      },
-      "rag_matched": false
-    },
-    {
-      "id": "C4",
-      "reg_clause": "232.501-1",
-      "maps_clauses": [
-        "252.232-7004"
-      ],
-      "why": "MAPS lists 252.232-7004 as an eCFR clause yet annotates it with 'DEVIATION 2020-O0010', meaning the incorporated text is a deviation from the DFARS baseline. The eCFR clause (OCT 2014) sets 90 percent only for small business; the deviation version is what is actually in the contract, so a reader of the eCFR alone would misstate the applicable progress payment rates.",
-      "reg_quote_null": false,
-      "maps_quote_null": false,
-      "quotes": {
-        "maps_quote": "strict",
-        "reg_quote": "strict"
-      },
-      "rag_matched": false
-    },
-    {
-      "id": "C5",
-      "reg_clause": "204.7203",
-      "maps_clauses": [
-        "252.204-7004",
-        "52.204-9"
-      ],
-      "why": "MAPS includes 252.204-7004 while the IDIQ's place of performance is not known (Section F.2), meaning routine physical access is not yet established; the eCFR requires the clause only when such access is required, and MAPS also imposes 'AT Level 1 awareness training within 30 calendar days' (Section C 4.2.1) as a condition even where no access is anticipated. This makes AT training an unconditional requirement rather than a contract-specific one.",
-      "reg_quote_null": false,
-      "maps_quote_null": false,
-      "quotes": {
-        "maps_quote": "no",
-        "reg_quote": "strict"
-      },
-      "rag_matched": false
-    },
-    {
-      "id": "C6",
-      "reg_clause": "15.305(a)(2)(iii)",
-      "maps_clauses": [
-        "L.2.3.2.5 A (JV past performance)"
-      ],
-      "why": "FAR 15.305(a)(2)(iii) expressly permits consideration of subcontractors' past performance for major or critical aspects, and FAR 15.305(a)(2)(vi) permits joint venture members' performance; MAPS bars SBTA first-tier subcontractors from using parent/affiliate past performance even where the affiliate is the actual performing entity, which is more restrictive than the FAR guidance and could exclude the most relevant experience.",
-      "reg_quote_null": false,
-      "maps_quote_null": false,
-      "quotes": {
-        "maps_quote": "strict",
-        "reg_quote": "strict"
-      },
-      "rag_matched": false
-    },
-    {
-      "id": "C7",
-      "reg_clause": "52.215-1(d)",
-      "maps_clauses": [
-        "L.2.3.4 (proposal validity)",
-        "SF 33 Block 12"
-      ],
-      "why": "SF 33 Block 12 defaults to 60 calendar days, while Section L.2.3.4 requires 360 calendar days and rejects shorter offers; the two documents contain inconsistent acceptance periods for the same proposals, and 52.215-1 does not appear in the MAPS clause list to reconcile them.",
-      "reg_quote_null": false,
-      "maps_quote_null": false,
-      "quotes": {
-        "maps_quote": "strict",
-        "reg_quote": "strict"
-      },
-      "rag_matched": false
+      "runs": [
+        {
+          "run": 1,
+          "file": "fair_rag_maps_run_1.json",
+          "max_tokens": 64000,
+          "finish_reason": "stop",
+          "prompt_tokens": 523660,
+          "completion_tokens": 52334,
+          "reasoning_tokens": 42680,
+          "cached_tokens": 0,
+          "latency_s": 665.14,
+          "ttfb_content_s": 575.3,
+          "true_conflicts": 8,
+          "notes": 8,
+          "conflicts_plus_notes": 16,
+          "class_deviations": 12,
+          "flowdowns": 30,
+          "silent_ibr": 15,
+          "findings_excluding_notes": 65,
+          "clauses_cited": 89,
+          "clauses_verified": 89,
+          "clause_verification_rate": 1.0,
+          "quotes_nonnull": 85,
+          "quotes_null": 0,
+          "quotes_strict": 81,
+          "quotes_lenient": 1,
+          "quotes_not_found": 0,
+          "quotes_wrong_source": 3,
+          "quote_strict_rate": 0.9529,
+          "quote_lenient_rate": 0.9647
+        },
+        {
+          "run": 2,
+          "file": "fair_rag_maps_run_2.json",
+          "max_tokens": 64000,
+          "finish_reason": "stop",
+          "prompt_tokens": 523660,
+          "completion_tokens": 52557,
+          "reasoning_tokens": 46321,
+          "cached_tokens": 0,
+          "latency_s": 756.21,
+          "ttfb_content_s": 681.94,
+          "true_conflicts": 5,
+          "notes": 6,
+          "conflicts_plus_notes": 11,
+          "class_deviations": 9,
+          "flowdowns": 20,
+          "silent_ibr": 12,
+          "findings_excluding_notes": 46,
+          "clauses_cited": 63,
+          "clauses_verified": 63,
+          "clause_verification_rate": 1.0,
+          "quotes_nonnull": 60,
+          "quotes_null": 0,
+          "quotes_strict": 59,
+          "quotes_lenient": 0,
+          "quotes_not_found": 1,
+          "quotes_wrong_source": 0,
+          "quote_strict_rate": 0.9833,
+          "quote_lenient_rate": 0.9833
+        },
+        {
+          "run": 3,
+          "file": "fair_rag_maps_run_3.json",
+          "max_tokens": 64000,
+          "finish_reason": "stop",
+          "prompt_tokens": 523660,
+          "completion_tokens": 47421,
+          "reasoning_tokens": 35134,
+          "cached_tokens": 40960,
+          "latency_s": 610.37,
+          "ttfb_content_s": 477.04,
+          "true_conflicts": 8,
+          "notes": 10,
+          "conflicts_plus_notes": 18,
+          "class_deviations": 21,
+          "flowdowns": 30,
+          "silent_ibr": 15,
+          "findings_excluding_notes": 74,
+          "clauses_cited": 103,
+          "clauses_verified": 103,
+          "clause_verification_rate": 1.0,
+          "quotes_nonnull": 103,
+          "quotes_null": 0,
+          "quotes_strict": 100,
+          "quotes_lenient": 1,
+          "quotes_not_found": 0,
+          "quotes_wrong_source": 2,
+          "quote_strict_rate": 0.9709,
+          "quote_lenient_rate": 0.9806
+        }
+      ]
     },
     {
-      "id": "C8",
-      "reg_clause": "15.101-2",
-      "maps_clauses": [
-        "Section M.1",
-        "52.215-1"
-      ],
-      "why": "MAPS M.1 describes a 'highest technically rated' (best-value tradeoff-like) selection, but the FAR 52.215-1 alternate (Alternate II, not listed) and FAR 15.101-2 require, for LPTA, that award be made on lowest evaluated price of acceptable proposals. MAPS' approach uses price only as a reasonableness screen, not as an evaluation factor in the ranking, which is consistent with neither the LPTA nor the tradeoff process (which requires documented tradeoffs under 15.101-1(c)).",
-      "reg_quote_null": false,
-      "maps_quote_null": false,
-      "quotes": {
-        "maps_quote": "strict",
-        "reg_quote": "strict"
+      "id": "original_full_context",
+      "label": "Original Full Context (n=1, original prompt)",
+      "description": "The first published full-context call, before the prompt gained a notes array.",
+      "prompt_version": "original",
+      "n": 1,
+      "mean": {
+        "prompt_tokens": 2214150,
+        "completion_tokens": 22832,
+        "reasoning_tokens": 1736,
+        "latency_s": 322.49,
+        "true_conflicts": 9,
+        "notes": 1,
+        "class_deviations": 35,
+        "flowdowns": 52,
+        "silent_ibr_traps": 15,
+        "findings_excluding_notes": 111,
+        "clause_verification_rate": 0.9804,
+        "quote_match_rate_strict": 0.6954,
+        "quote_match_rate_lenient": 0.8609
       },
-      "rag_matched": false
+      "range": {
+        "prompt_tokens": [
+          2214150,
+          2214150
+        ],
+        "completion_tokens": [
+          22832,
+          22832
+        ],
+        "reasoning_tokens": [
+          1736,
+          1736
+        ],
+        "latency_s": [
+          322.49,
+          322.49
+        ],
+        "true_conflicts": [
+          9,
+          9
+        ],
+        "notes": [
+          1,
+          1
+        ],
+        "class_deviations": [
+          35,
+          35
+        ],
+        "flowdowns": [
+          52,
+          52
+        ],
+        "silent_ibr_traps": [
+          15,
+          15
+        ],
+        "findings_excluding_notes": [
+          111,
+          111
+        ],
+        "clause_verification_rate": [
+          0.9804,
+          0.9804
+        ],
+        "quote_match_rate_strict": [
+          0.6954,
+          0.6954
+        ],
+        "quote_match_rate_lenient": [
+          0.8609,
+          0.8609
+        ]
+      },
+      "conflicts_plus_notes": [
+        10,
+        10
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "file": "full_context_maps_run.json",
+          "max_tokens": 32000,
+          "finish_reason": "stop",
+          "prompt_tokens": 2214150,
+          "completion_tokens": 22832,
+          "reasoning_tokens": 1736,
+          "cached_tokens": 2214144,
+          "latency_s": 322.49,
+          "ttfb_content_s": 44.5,
+          "true_conflicts": 9,
+          "notes": 1,
+          "conflicts_plus_notes": 10,
+          "class_deviations": 35,
+          "flowdowns": 52,
+          "silent_ibr": 15,
+          "findings_excluding_notes": 111,
+          "clauses_cited": 153,
+          "clauses_verified": 150,
+          "clause_verification_rate": 0.9804,
+          "quotes_nonnull": 151,
+          "quotes_null": 4,
+          "quotes_strict": 105,
+          "quotes_lenient": 25,
+          "quotes_not_found": 18,
+          "quotes_wrong_source": 3,
+          "quote_strict_rate": 0.6954,
+          "quote_lenient_rate": 0.8609
+        }
+      ]
     },
     {
-      "id": "C9",
-      "reg_clause": "252.225-7012",
-      "maps_clauses": [
-        "252.225-7012"
-      ],
-      "why": "No textual conflict; however, MAPS incorporates the clause at the base level while the eCFR clause (c)(2) restrictions for tents and structural components apply at the task-order level where the item is defined; the base IDIQ does not identify the items, so the applicability of 10 U.S.C. 4862 cannot be assessed at award. This is a scoping ambiguity rather than a textual conflict.",
-      "reg_quote_null": false,
-      "maps_quote_null": false,
-      "quotes": {
-        "maps_quote": "wrong_source",
-        "reg_quote": "strict"
+      "id": "naive_bm25_k20",
+      "label": "Naive BM25 baseline (k=20, n=1)",
+      "description": "The first retrieval baseline, top 5 chunks per query.",
+      "prompt_version": "original",
+      "n": 1,
+      "mean": {
+        "prompt_tokens": 23506,
+        "completion_tokens": 29073,
+        "reasoning_tokens": 22647,
+        "latency_s": 419.49,
+        "true_conflicts": 2,
+        "notes": 0,
+        "class_deviations": 12,
+        "flowdowns": 19,
+        "silent_ibr_traps": 10,
+        "findings_excluding_notes": 43,
+        "clause_verification_rate": 1.0,
+        "quote_match_rate_strict": 1.0,
+        "quote_match_rate_lenient": 1.0
       },
-      "rag_matched": false
+      "range": {
+        "prompt_tokens": [
+          23506,
+          23506
+        ],
+        "completion_tokens": [
+          29073,
+          29073
+        ],
+        "reasoning_tokens": [
+          22647,
+          22647
+        ],
+        "latency_s": [
+          419.49,
+          419.49
+        ],
+        "true_conflicts": [
+          2,
+          2
+        ],
+        "notes": [
+          0,
+          0
+        ],
+        "class_deviations": [
+          12,
+          12
+        ],
+        "flowdowns": [
+          19,
+          19
+        ],
+        "silent_ibr_traps": [
+          10,
+          10
+        ],
+        "findings_excluding_notes": [
+          43,
+          43
+        ],
+        "clause_verification_rate": [
+          1.0,
+          1.0
+        ],
+        "quote_match_rate_strict": [
+          1.0,
+          1.0
+        ],
+        "quote_match_rate_lenient": [
+          1.0,
+          1.0
+        ]
+      },
+      "conflicts_plus_notes": [
+        2,
+        2
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "file": "rag_baseline_maps_run.json",
+          "max_tokens": 32000,
+          "finish_reason": "stop",
+          "prompt_tokens": 23506,
+          "completion_tokens": 29073,
+          "reasoning_tokens": 22647,
+          "cached_tokens": 23424,
+          "latency_s": 419.49,
+          "ttfb_content_s": 327.31,
+          "true_conflicts": 2,
+          "notes": 0,
+          "conflicts_plus_notes": 2,
+          "class_deviations": 12,
+          "flowdowns": 19,
+          "silent_ibr": 10,
+          "findings_excluding_notes": 43,
+          "clauses_cited": 57,
+          "clauses_verified": 57,
+          "clause_verification_rate": 1.0,
+          "quotes_nonnull": 46,
+          "quotes_null": 11,
+          "quotes_strict": 46,
+          "quotes_lenient": 0,
+          "quotes_not_found": 0,
+          "quotes_wrong_source": 0,
+          "quote_strict_rate": 1.0,
+          "quote_lenient_rate": 1.0
+        }
+      ]
     },
     {
-      "id": "C10",
-      "reg_clause": "204.7503",
-      "maps_clauses": [
-        "252.204-7021"
-      ],
-      "why": "MAPS requires CMMC Level 2 (Self) yet its Section M.2 allows a 'Conditional' status (per 204.7502(b)(2) conditional levels are awardable for only 180 days), while H.5.2 off-ramp states a contractor who 'does not receive the required CMMC assessment within the required timeframes may be off-ramped'. The interplay means an awardee at Conditional level can be off-ramped from the IDIQ entirely for failure to close out a plan of action and milestones, a remedy beyond the eCFR clause's payment-withholding scheme.",
-      "reg_quote_null": false,
-      "maps_quote_null": false,
-      "quotes": {
-        "maps_quote": "strict",
-        "reg_quote": "strict"
+      "id": "naive_bm25_k100",
+      "label": "Naive BM25 baseline (k=100, n=1)",
+      "description": "The first retrieval baseline, top 25 chunks per query.",
+      "prompt_version": "original",
+      "n": 1,
+      "mean": {
+        "prompt_tokens": 96565,
+        "completion_tokens": 42208,
+        "reasoning_tokens": 33704,
+        "latency_s": 479.75,
+        "true_conflicts": 3,
+        "notes": 0,
+        "class_deviations": 13,
+        "flowdowns": 19,
+        "silent_ibr_traps": 12,
+        "findings_excluding_notes": 47,
+        "clause_verification_rate": 1.0,
+        "quote_match_rate_strict": 0.9836,
+        "quote_match_rate_lenient": 0.9836
       },
-      "rag_matched": false
+      "range": {
+        "prompt_tokens": [
+          96565,
+          96565
+        ],
+        "completion_tokens": [
+          42208,
+          42208
+        ],
+        "reasoning_tokens": [
+          33704,
+          33704
+        ],
+        "latency_s": [
+          479.75,
+          479.75
+        ],
+        "true_conflicts": [
+          3,
+          3
+        ],
+        "notes": [
+          0,
+          0
+        ],
+        "class_deviations": [
+          13,
+          13
+        ],
+        "flowdowns": [
+          19,
+          19
+        ],
+        "silent_ibr_traps": [
+          12,
+          12
+        ],
+        "findings_excluding_notes": [
+          47,
+          47
+        ],
+        "clause_verification_rate": [
+          1.0,
+          1.0
+        ],
+        "quote_match_rate_strict": [
+          0.9836,
+          0.9836
+        ],
+        "quote_match_rate_lenient": [
+          0.9836,
+          0.9836
+        ]
+      },
+      "conflicts_plus_notes": [
+        3,
+        3
+      ],
+      "runs": [
+        {
+          "run": 1,
+          "file": "rag_baseline_maps_run_k100.json",
+          "max_tokens": 96000,
+          "finish_reason": "stop",
+          "prompt_tokens": 96565,
+          "completion_tokens": 42208,
+          "reasoning_tokens": 33704,
+          "cached_tokens": 96512,
+          "latency_s": 479.75,
+          "ttfb_content_s": 376.72,
+          "true_conflicts": 3,
+          "notes": 0,
+          "conflicts_plus_notes": 3,
+          "class_deviations": 13,
+          "flowdowns": 19,
+          "silent_ibr": 12,
+          "findings_excluding_notes": 47,
+          "clauses_cited": 65,
+          "clauses_verified": 65,
+          "clause_verification_rate": 1.0,
+          "quotes_nonnull": 61,
+          "quotes_null": 2,
+          "quotes_strict": 60,
+          "quotes_lenient": 0,
+          "quotes_not_found": 1,
+          "quotes_wrong_source": 0,
+          "quote_strict_rate": 0.9836,
+          "quote_lenient_rate": 0.9836
+        }
+      ]
     }
   ],
-  "rag_conflicts": {
-    "20": [
+  "naive_bm25_constraints": [
+    "4 static category keyword queries (conflicts, class deviations, flowdown, IBR traps)",
+    "solicitation supplied only as a 12,000-character header slice (Section L starts near char 299,000 and Section M near char 424,000, so neither was in context)",
+    "~1,000-token fixed line-aligned chunks over a pooled FAR+DFARS+MAPS index (2,709 chunks), not clause boundaries",
+    "custom BM25 (k1=1.5, b=0.75), no reranker, no per-clause retrieval",
+    "k=20 is top-5 per query; k=100 is top-25 per query (k=20 is a prefix of k=100)",
+    "n=1 run per k; max_tokens 32,000 at k=20 and 96,000 at k=100"
+  ],
+  "fair_rag_retrieval": {
+    "chunking": "clause/section boundary: one chunk per eCFR section heading (N.NNN or N.NNN-N) in FAR and DFARS",
+    "pool_sections": {
+      "FAR": 3374,
+      "DFARS": 1880
+    },
+    "cited_sections": 288,
+    "cited_tokens": 296195,
+    "prescription_sections": 155,
+    "prescription_tokens": 66437,
+    "reranked_sections": 60,
+    "reranked_tokens": 51445,
+    "candidate_pool_sections": 907,
+    "pairs_scored": 4856,
+    "reranker": "BAAI/bge-reranker-base",
+    "reranker_library": "fastembed TextCrossEncoder (ONNX, CPU)",
+    "sections_in_context": 503
+  },
+  "overlap": {
+    "by_clause_number": {
+      "within_arm_stability": {
+        "full_context": 0.4302,
+        "fair_rag": 0.3825
+      },
+      "cross_arm": {
+        "fair_rag__vs__full_context": {
+          "jaccard_union": 0.3534,
+          "jaccard_consensus": 0.4559,
+          "mean_pairwise_run_jaccard": 0.3104,
+          "recall_of_fair_rag_consensus_by_full_context_union": 0.7727,
+          "recall_of_full_context_consensus_by_fair_rag_union": 0.6364
+        },
+        "fair_rag__vs__original_full_context": {
+          "jaccard_union": 0.2883,
+          "jaccard_consensus": 0.2148,
+          "mean_pairwise_run_jaccard": 0.2156,
+          "recall_of_fair_rag_consensus_by_original_full_context_union": 0.6591,
+          "recall_of_original_full_context_consensus_by_fair_rag_union": 0.3917
+        },
+        "fair_rag__vs__naive_bm25_k20": {
+          "jaccard_union": 0.233,
+          "jaccard_consensus": 0.3279,
+          "mean_pairwise_run_jaccard": 0.2809,
+          "recall_of_fair_rag_consensus_by_naive_bm25_k20_union": 0.4545,
+          "recall_of_naive_bm25_k20_consensus_by_fair_rag_union": 0.6486
+        },
+        "fair_rag__vs__naive_bm25_k100": {
+          "jaccard_union": 0.2842,
+          "jaccard_consensus": 0.4074,
+          "mean_pairwise_run_jaccard": 0.3262,
+          "recall_of_fair_rag_consensus_by_naive_bm25_k100_union": 0.5,
+          "recall_of_naive_bm25_k100_consensus_by_fair_rag_union": 0.8438
+        },
+        "full_context__vs__original_full_context": {
+          "jaccard_union": 0.3636,
+          "jaccard_consensus": 0.2963,
+          "mean_pairwise_run_jaccard": 0.2696,
+          "recall_of_full_context_consensus_by_original_full_context_union": 0.7273,
+          "recall_of_original_full_context_consensus_by_full_context_union": 0.4667
+        },
+        "full_context__vs__naive_bm25_k20": {
+          "jaccard_union": 0.1759,
+          "jaccard_consensus": 0.2432,
+          "mean_pairwise_run_jaccard": 0.2075,
+          "recall_of_full_context_consensus_by_naive_bm25_k20_union": 0.3273,
+          "recall_of_naive_bm25_k20_consensus_by_full_context_union": 0.5135
+        },
+        "full_context__vs__naive_bm25_k100": {
+          "jaccard_union": 0.2079,
+          "jaccard_consensus": 0.2794,
+          "mean_pairwise_run_jaccard": 0.2542,
+          "recall_of_full_context_consensus_by_naive_bm25_k100_union": 0.3455,
+          "recall_of_naive_bm25_k100_consensus_by_full_context_union": 0.6562
+        }
+      },
+      "fair_rag_vs_full_context_by_category": {
+        "cross_clause_conflicts": {
+          "jaccard_union": 0.2083,
+          "jaccard_consensus": 0.2857,
+          "mean_pairwise_run_jaccard": 0.1656,
+          "recall_of_fair_rag_consensus_by_full_context_union": 0.5714,
+          "recall_of_full_context_consensus_by_fair_rag_union": 1.0
+        },
+        "class_deviations_non_ecfr": {
+          "jaccard_union": 0.3148,
+          "jaccard_consensus": 0.2581,
+          "mean_pairwise_run_jaccard": 0.2138,
+          "recall_of_fair_rag_consensus_by_full_context_union": 0.9091,
+          "recall_of_full_context_consensus_by_fair_rag_union": 0.4643
+        },
+        "flowdown_matrix": {
+          "jaccard_union": 0.4483,
+          "jaccard_consensus": 0.5556,
+          "mean_pairwise_run_jaccard": 0.3861,
+          "recall_of_fair_rag_consensus_by_full_context_union": 0.8571,
+          "recall_of_full_context_consensus_by_fair_rag_union": 0.8095
+        },
+        "silent_ibr_traps": {
+          "jaccard_union": 0.3333,
+          "jaccard_consensus": 0.5,
+          "mean_pairwise_run_jaccard": 0.2806,
+          "recall_of_fair_rag_consensus_by_full_context_union": 1.0,
+          "recall_of_full_context_consensus_by_fair_rag_union": 0.7778
+        }
+      },
+      "set_sizes": {
+        "full_context": {
+          "cross_clause_conflicts": {
+            "per_run": [
+              9,
+              1,
+              6
+            ],
+            "union": 13,
+            "consensus": 2
+          },
+          "class_deviations_non_ecfr": {
+            "per_run": [
+              22,
+              33,
+              22
+            ],
+            "union": 39,
+            "consensus": 28
+          },
+          "flowdown_matrix": {
+            "per_run": [
+              16,
+              20,
+              30
+            ],
+            "union": 34,
+            "consensus": 21
+          },
+          "silent_ibr_traps": {
+            "per_run": [
+              15,
+              15,
+              15
+            ],
+            "union": 32,
+            "consensus": 9
+          },
+          "all": {
+            "per_run": [
+              47,
+              59,
+              62
+            ],
+            "union": 90,
+            "consensus": 55
+          }
+        },
+        "fair_rag": {
+          "cross_clause_conflicts": {
+            "per_run": [
+              10,
+              7,
+              8
+            ],
+            "union": 16,
+            "consensus": 7
+          },
+          "class_deviations_non_ecfr": {
+            "per_run": [
+              13,
+              11,
+              22
+            ],
+            "union": 32,
+            "consensus": 11
+          },
+          "flowdown_matrix": {
+            "per_run": [
+              30,
+              20,
+              30
+            ],
+            "union": 50,
+            "consensus": 21
+          },
+          "silent_ibr_traps": {
+            "per_run": [
+              15,
+              12,
+              15
+            ],
+            "union": 28,
+            "consensus": 9
+          },
+          "all": {
+            "per_run": [
+              58,
+              39,
+              57
+            ],
+            "union": 90,
+            "consensus": 44
+          }
+        },
+        "original_full_context": {
+          "cross_clause_conflicts": {
+            "per_run": [
+              14
+            ],
+            "union": 14,
+            "consensus": 14
+          },
+          "class_deviations_non_ecfr": {
+            "per_run": [
+              48
+            ],
+            "union": 48,
+            "consensus": 48
+          },
+          "flowdown_matrix": {
+            "per_run": [
+              52
+            ],
+            "union": 52,
+            "consensus": 52
+          },
+          "silent_ibr_traps": {
+            "per_run": [
+              15
+            ],
+            "union": 15,
+            "consensus": 15
+          },
+          "all": {
+            "per_run": [
+              120
+            ],
+            "union": 120,
+            "consensus": 120
+          }
+        },
+        "naive_bm25_k20": {
+          "cross_clause_conflicts": {
+            "per_run": [
+              2
+            ],
+            "union": 2,
+            "consensus": 2
+          },
+          "class_deviations_non_ecfr": {
+            "per_run": [
+              12
+            ],
+            "union": 12,
+            "consensus": 12
+          },
+          "flowdown_matrix": {
+            "per_run": [
+              18
+            ],
+            "union": 18,
+            "consensus": 18
+          },
+          "silent_ibr_traps": {
+            "per_run": [
+              10
+            ],
+            "union": 10,
+            "consensus": 10
+          },
+          "all": {
+            "per_run": [
+              37
+            ],
+            "union": 37,
+            "consensus": 37
+          }
+        },
+        "naive_bm25_k100": {
+          "cross_clause_conflicts": {
+            "per_run": [
+              5
+            ],
+            "union": 5,
+            "consensus": 5
+          },
+          "class_deviations_non_ecfr": {
+            "per_run": [
+              14
+            ],
+            "union": 14,
+            "consensus": 14
+          },
+          "flowdown_matrix": {
+            "per_run": [
+              19
+            ],
+            "union": 19,
+            "consensus": 19
+          },
+          "silent_ibr_traps": {
+            "per_run": [
+              12
+            ],
+            "union": 12,
+            "consensus": 12
+          },
+          "all": {
+            "per_run": [
+              32
+            ],
+            "union": 32,
+            "consensus": 32
+          }
+        }
+      }
+    },
+    "by_finding_class": {
+      "within_arm_stability": {
+        "full_context": 0.5305,
+        "fair_rag": 0.392
+      },
+      "cross_arm": {
+        "fair_rag__vs__full_context": {
+          "jaccard_union": 0.5455,
+          "jaccard_consensus": 0.4894,
+          "mean_pairwise_run_jaccard": 0.4145,
+          "recall_of_fair_rag_consensus_by_full_context_union": 0.8529,
+          "recall_of_full_context_consensus_by_fair_rag_union": 0.8333
+        },
+        "fair_rag__vs__original_full_context": {
+          "jaccard_union": 0.45,
+          "jaccard_consensus": 0.431,
+          "mean_pairwise_run_jaccard": 0.3954,
+          "recall_of_fair_rag_consensus_by_original_full_context_union": 0.7353,
+          "recall_of_original_full_context_consensus_by_fair_rag_union": 0.7347
+        },
+        "fair_rag__vs__naive_bm25_k20": {
+          "jaccard_union": 0.2877,
+          "jaccard_consensus": 0.2708,
+          "mean_pairwise_run_jaccard": 0.2711,
+          "recall_of_fair_rag_consensus_by_naive_bm25_k20_union": 0.3824,
+          "recall_of_naive_bm25_k20_consensus_by_fair_rag_union": 0.7778
+        },
+        "fair_rag__vs__naive_bm25_k100": {
+          "jaccard_union": 0.3333,
+          "jaccard_consensus": 0.3721,
+          "mean_pairwise_run_jaccard": 0.3487,
+          "recall_of_fair_rag_consensus_by_naive_bm25_k100_union": 0.4706,
+          "recall_of_naive_bm25_k100_consensus_by_fair_rag_union": 0.92
+        },
+        "full_context__vs__original_full_context": {
+          "jaccard_union": 0.4853,
+          "jaccard_consensus": 0.4912,
+          "mean_pairwise_run_jaccard": 0.4431,
+          "recall_of_full_context_consensus_by_original_full_context_union": 0.7778,
+          "recall_of_original_full_context_consensus_by_full_context_union": 0.6735
+        },
+        "full_context__vs__naive_bm25_k20": {
+          "jaccard_union": 0.339,
+          "jaccard_consensus": 0.4,
+          "mean_pairwise_run_jaccard": 0.3518,
+          "recall_of_full_context_consensus_by_naive_bm25_k20_union": 0.5,
+          "recall_of_naive_bm25_k20_consensus_by_full_context_union": 0.7407
+        },
+        "full_context__vs__naive_bm25_k100": {
+          "jaccard_union": 0.4,
+          "jaccard_consensus": 0.3864,
+          "mean_pairwise_run_jaccard": 0.3882,
+          "recall_of_full_context_consensus_by_naive_bm25_k100_union": 0.4722,
+          "recall_of_naive_bm25_k100_consensus_by_full_context_union": 0.88
+        }
+      },
+      "fair_rag_vs_full_context_by_category": {
+        "cross_clause_conflicts": {
+          "jaccard_union": 0.3333,
+          "jaccard_consensus": 0.2857,
+          "mean_pairwise_run_jaccard": 0.2415,
+          "recall_of_fair_rag_consensus_by_full_context_union": 0.6667,
+          "recall_of_full_context_consensus_by_fair_rag_union": 1.0
+        },
+        "class_deviations_non_ecfr": {
+          "jaccard_union": 0.6,
+          "jaccard_consensus": 0.4667,
+          "mean_pairwise_run_jaccard": 0.4276,
+          "recall_of_fair_rag_consensus_by_full_context_union": 0.8889,
+          "recall_of_full_context_consensus_by_fair_rag_union": 0.7692
+        },
+        "flowdown_matrix": {
+          "jaccard_union": 0.619,
+          "jaccard_consensus": 0.5,
+          "mean_pairwise_run_jaccard": 0.4914,
+          "recall_of_fair_rag_consensus_by_full_context_union": 0.8182,
+          "recall_of_full_context_consensus_by_fair_rag_union": 0.9
+        },
+        "silent_ibr_traps": {
+          "jaccard_union": 0.5714,
+          "jaccard_consensus": 0.6364,
+          "mean_pairwise_run_jaccard": 0.4386,
+          "recall_of_fair_rag_consensus_by_full_context_union": 1.0,
+          "recall_of_full_context_consensus_by_fair_rag_union": 0.8
+        }
+      },
+      "set_sizes": {
+        "full_context": {
+          "cross_clause_conflicts": {
+            "per_run": [
+              6,
+              1,
+              4
+            ],
+            "union": 7,
+            "consensus": 3
+          },
+          "class_deviations_non_ecfr": {
+            "per_run": [
+              12,
+              11,
+              11
+            ],
+            "union": 15,
+            "consensus": 13
+          },
+          "flowdown_matrix": {
+            "per_run": [
+              9,
+              9,
+              13
+            ],
+            "union": 14,
+            "consensus": 10
+          },
+          "silent_ibr_traps": {
+            "per_run": [
+              11,
+              9,
+              11
+            ],
+            "union": 16,
+            "consensus": 10
+          },
+          "all": {
+            "per_run": [
+              38,
+              30,
+              39
+            ],
+            "union": 52,
+            "consensus": 36
+          }
+        },
+        "fair_rag": {
+          "cross_clause_conflicts": {
+            "per_run": [
+              9,
+              5,
+              7
+            ],
+            "union": 13,
+            "consensus": 6
+          },
+          "class_deviations_non_ecfr": {
+            "per_run": [
+              10,
+              9,
+              11
+            ],
+            "union": 17,
+            "consensus": 9
+          },
+          "flowdown_matrix": {
+            "per_run": [
+              13,
+              10,
+              13
+            ],
+            "union": 20,
+            "consensus": 11
+          },
+          "silent_ibr_traps": {
+            "per_run": [
+              9,
+              9,
+              11
+            ],
+            "union": 17,
+            "consensus": 8
+          },
+          "all": {
+            "per_run": [
+              41,
+              33,
+              42
+            ],
+            "union": 67,
+            "consensus": 34
+          }
+        },
+        "original_full_context": {
+          "cross_clause_conflicts": {
+            "per_run": [
+              5
+            ],
+            "union": 5,
+            "consensus": 5
+          },
+          "class_deviations_non_ecfr": {
+            "per_run": [
+              18
+            ],
+            "union": 18,
+            "consensus": 18
+          },
+          "flowdown_matrix": {
+            "per_run": [
+              14
+            ],
+            "union": 14,
+            "consensus": 14
+          },
+          "silent_ibr_traps": {
+            "per_run": [
+              12
+            ],
+            "union": 12,
+            "consensus": 12
+          },
+          "all": {
+            "per_run": [
+              49
+            ],
+            "union": 49,
+            "consensus": 49
+          }
+        },
+        "naive_bm25_k20": {
+          "cross_clause_conflicts": {
+            "per_run": [
+              2
+            ],
+            "union": 2,
+            "consensus": 2
+          },
+          "class_deviations_non_ecfr": {
+            "per_run": [
+              9
+            ],
+            "union": 9,
+            "consensus": 9
+          },
+          "flowdown_matrix": {
+            "per_run": [
+              6
+            ],
+            "union": 6,
+            "consensus": 6
+          },
+          "silent_ibr_traps": {
+            "per_run": [
+              10
+            ],
+            "union": 10,
+            "consensus": 10
+          },
+          "all": {
+            "per_run": [
+              27
+            ],
+            "union": 27,
+            "consensus": 27
+          }
+        },
+        "naive_bm25_k100": {
+          "cross_clause_conflicts": {
+            "per_run": [
+              4
+            ],
+            "union": 4,
+            "consensus": 4
+          },
+          "class_deviations_non_ecfr": {
+            "per_run": [
+              7
+            ],
+            "union": 7,
+            "consensus": 7
+          },
+          "flowdown_matrix": {
+            "per_run": [
+              7
+            ],
+            "union": 7,
+            "consensus": 7
+          },
+          "silent_ibr_traps": {
+            "per_run": [
+              7
+            ],
+            "union": 7,
+            "consensus": 7
+          },
+          "all": {
+            "per_run": [
+              25
+            ],
+            "union": 25,
+            "consensus": 25
+          }
+        }
+      }
+    }
+  },
+  "crosswalk": {
+    "full_context_vs_fair_rag": [
       {
+        "run": 1,
         "id": "C1",
-        "reg_clause": "52.244-6",
-        "maps_clauses": [
-          "52.244-6"
+        "reg_clause": [
+          "3.808"
         ],
-        "why": "The same FAR clause is incorporated twice under two different class deviations with two different dates (2025-O0003, variation date 2025-03, and 2026-O0038, shown at 2026-04). Each version of 52.244-6 defines a different set of clauses that must be flowed down to commercial subcontracts, so a subcontractor could be given a flowdown list that omits mandatory items (e.g., 52.204-21, 52.219-8, 52.222-54) depending on which entry the subcontract drafter reads. The solicitation gives no rule for choosing between the two entries.",
-        "reg_quote_null": false,
-        "maps_quote_null": false
+        "maps_clauses": [
+          "52.203-11",
+          "52.204-8"
+        ],
+        "found_same_clause": true,
+        "found_same_part": true,
+        "why_head": "The MAPS annual representations provision applies the lobbying certification at $150,000, while FAR 3.808(a) and the FAR baseline at 52.204-8(c)(1)(ii) prescribe $200,000. The lowe"
       },
       {
+        "run": 1,
         "id": "C2",
-        "reg_clause": "52.249-12",
+        "reg_clause": [
+          "52.219-14"
+        ],
+        "maps_clauses": [
+          "52.219-14"
+        ],
+        "found_same_clause": true,
+        "found_same_part": true,
+        "why_head": "MAPS incorporates 52.219-14 twice: once in the clause table under Deviation 2026-O0038 and again in full text under Deviation 2021-O0008. The two versions differ materially, includ"
+      },
+      {
+        "run": 1,
+        "id": "C3",
+        "reg_clause": [
+          "49.505"
+        ],
         "maps_clauses": [
           "52.249-12"
         ],
-        "why": "The PWS expressly states that personal services are outside scope (\"2. Personal Services as defined in RFO 2.101\"), yet Section I incorporates by reference the FAR termination clause written specifically for personal services contracts. If a task order were characterized as personal services, 52.249-12 would govern termination, contradicting the scope limitation; if it is not personal services, incorporating 52.249-12 is surplusage that can still be argued to apply on termination.",
-        "reg_quote_null": true,
-        "maps_quote_null": false
+        "found_same_clause": true,
+        "found_same_part": true,
+        "why_head": "MAPS Section C expressly excludes personal services, but MAPS Section I incorporates 52.249-12, Termination (Personal Services), which FAR 49.505(a) prescribes only for personal-se"
+      },
+      {
+        "run": 1,
+        "id": "C4",
+        "reg_clause": [
+          "16.504"
+        ],
+        "maps_clauses": [
+          "52.216-22"
+        ],
+        "found_same_clause": false,
+        "found_same_part": false,
+        "why_head": "MAPS states a $100.00 minimum guarantee for a contract with a $50 billion ceiling. That is facially nominal and does not satisfy FAR 16.504(a)(2)'s requirement that the minimum qua"
+      },
+      {
+        "run": 1,
+        "id": "C5",
+        "reg_clause": [
+          "52.244-6"
+        ],
+        "maps_clauses": [
+          "52.244-6"
+        ],
+        "found_same_clause": true,
+        "found_same_part": true,
+        "why_head": "MAPS incorporates three different versions of 52.244-6: the Jan 2025 version inside the 52.213-4 full text, a version under Deviation 2025-O0003, and a version under Deviation 2026"
+      },
+      {
+        "run": 3,
+        "id": "C2",
+        "reg_clause": [
+          "49.502"
+        ],
+        "maps_clauses": [
+          "52.249-2",
+          "52.249-4"
+        ],
+        "found_same_clause": false,
+        "found_same_part": true,
+        "why_head": "MAPS includes both 52.249-2 and 52.249-4. Those clauses provide materially different convenience-termination remedies: 52.249-4 limits the Government to payment for services render"
+      },
+      {
+        "run": 3,
+        "id": "C3",
+        "reg_clause": [
+          "52.244-6"
+        ],
+        "maps_clauses": [
+          "52.213-4",
+          "52.244-6"
+        ],
+        "found_same_clause": true,
+        "found_same_part": true,
+        "why_head": "The same clause appears in three different editions: the Jan 2025 edition embedded in the full text of 52.213-4, the Feb 2026 edition under Deviation 2025-O0003, and the Apr 2026 e"
       }
     ],
-    "100": [
+    "fair_rag_vs_full_context": [
       {
+        "run": 1,
         "id": "C1",
-        "reg_clause": "52.204-8",
+        "reg_clause": [
+          "52.219-14"
+        ],
+        "maps_clauses": [
+          "52.219-14"
+        ],
+        "found_same_clause": true,
+        "found_same_part": true,
+        "why_head": "MAPS incorporates two different versions of 52.219-14. The 2021-O0008 text excludes certain other direct costs and certain work performed outside the United States from the 50 perc"
+      },
+      {
+        "run": 1,
+        "id": "C2",
+        "reg_clause": [
+          "52.204-8"
+        ],
         "maps_clauses": [
           "52.204-7",
           "52.204-8"
         ],
-        "why": "MAPS lists 52.204-7 in Section K, so 52.204-8(b)(1) makes paragraph (d) applicable. The checked box at (b)(2)(ii) is only available when 52.204-7 is not included. The checked box therefore contradicts the condition in (b)(1).",
-        "reg_quote_null": false,
-        "maps_quote_null": false
+        "found_same_clause": true,
+        "found_same_part": true,
+        "why_head": "Section K includes 52.204-7, so 52.204-8(b)(1) makes paragraph (d) apply; the checked box states the opposite. Within 52.204-8, the condition in (b)(1) is keyed to inclusion of 52."
       },
       {
+        "run": 1,
+        "id": "C3",
+        "reg_clause": [
+          "52.204-8"
+        ],
+        "maps_clauses": [
+          "52.204-8"
+        ],
+        "found_same_clause": true,
+        "found_same_part": true,
+        "why_head": "MAPS lowers the 52.203-11 certification threshold from the FAR 3.808/52.204-8 baseline of $200,000 to $150,000. The statutory/regulatory threshold at 31 U.S.C. 1352 and FAR 3.808 c"
+      },
+      {
+        "run": 1,
+        "id": "C4",
+        "reg_clause": [
+          "52.212-3"
+        ],
+        "maps_clauses": [
+          "52.212-3"
+        ],
+        "found_same_clause": false,
+        "found_same_part": false,
+        "why_head": "The MAPS 52.212-3 text uses a $150,000 lobbying-certification threshold; the FAR 52.212-3 baseline uses $200,000. FAR 52.212-3 and 31 U.S.C. 1352 establish the $200,000 threshold; "
+      },
+      {
+        "run": 1,
+        "id": "C5",
+        "reg_clause": [
+          "52.227-14"
+        ],
+        "maps_clauses": [
+          "52.227-14"
+        ],
+        "found_same_clause": false,
+        "found_same_part": false,
+        "why_head": "MAPS lists both the basic 52.227-14 and Alternate IV. The basic clause gives the Government unlimited rights in data first produced under 52.227-14(b)(1)(i); Alternate IV lets the "
+      },
+      {
+        "run": 1,
+        "id": "C6",
+        "reg_clause": [
+          "52.222-50"
+        ],
+        "maps_clauses": [
+          "52.213-4",
+          "52.222-50"
+        ],
+        "found_same_clause": true,
+        "found_same_part": true,
+        "why_head": "52.213-4 incorporates the November 2021 version of 52.222-50, while Section I separately incorporates 52.222-50 under Deviation 2026-O0038 effective February 2026. The specific Sec"
+      },
+      {
+        "run": 1,
+        "id": "C7",
+        "reg_clause": [
+          "52.244-6"
+        ],
+        "maps_clauses": [
+          "52.213-4",
+          "52.244-6"
+        ],
+        "found_same_clause": true,
+        "found_same_part": true,
+        "why_head": "52.213-4 references the January 2025 52.244-6, while Section I lists two deviated versions of 52.244-6 (Deviation 2025-O0003 and Deviation 2026-O0038). The later Section I deviatio"
+      },
+      {
+        "run": 1,
+        "id": "C8",
+        "reg_clause": [
+          "2.101"
+        ],
+        "maps_clauses": [
+          "52.249-12"
+        ],
+        "found_same_clause": true,
+        "found_same_part": true,
+        "why_head": "Section C states that personal services are not within scope, but Section I incorporates the personal-services termination clause at 52.249-12. FAR 52.215-8 gives the Schedule, inc"
+      },
+      {
+        "run": 2,
+        "id": "C4",
+        "reg_clause": [
+          "52.223-23"
+        ],
+        "maps_clauses": [
+          "52.213-4",
+          "52.223-23"
+        ],
+        "found_same_clause": true,
+        "found_same_part": true,
+        "why_head": "The 52.213-4 compilation lists 52.223-23 as the March 2025 deviation version, while Section I lists 52.223-23 under Deviation 2025-O0004 dated 2026-02. The eCFR baseline is May 202"
+      },
+      {
+        "run": 2,
+        "id": "C5",
+        "reg_clause": [
+          "52.219-28"
+        ],
+        "maps_clauses": [
+          "52.219-28"
+        ],
+        "found_same_clause": false,
+        "found_same_part": true,
+        "why_head": "MAPS includes both the basic 52.219-28 deviation and Alternate I. Alternate I substitutes paragraph (g)(1), but the basic MAPS clause already contains a different (g)(1) representa"
+      },
+      {
+        "run": 3,
         "id": "C2",
-        "reg_clause": "52.244-6",
+        "reg_clause": [
+          "52.244-6"
+        ],
         "maps_clauses": [
           "52.244-6"
         ],
-        "why": "MAPS incorporates the same FAR clause twice under two different deviations and effective dates: DEVIATION 2025-O0003 effective 2026-02 and Deviation 2026-O0038 effective 2026-04. The eCFR baseline supplied is the OCT 2025 clause. It is ambiguous which version governs subcontract flowdown obligations.",
-        "reg_quote_null": false,
-        "maps_quote_null": false
+        "found_same_clause": true,
+        "found_same_part": true,
+        "why_head": "MAPS lists 52.244-6 twice in Section I: once with 'DEVIATION 2025-O0003' effective 2026-02, and again with 'Deviation 2026-O0038' effective 2026-04. Two different deviation version"
       },
       {
+        "run": 3,
         "id": "C3",
-        "reg_clause": "52.223-23",
-        "maps_clauses": [
-          "52.223-23",
-          "52.213-4"
+        "reg_clause": [
+          "52.232-33"
         ],
-        "why": "MAPS 52.213-4 incorporates 52.223-23 as MAR 2025 under DEVIATION 2025-O0004, while Section I lists the same clause under DEVIATION 2025-O0004 with an effective date of 2026-02. The eCFR baseline is MAY 2024. The operative version and date are ambiguous.",
-        "reg_quote_null": false,
-        "maps_quote_null": false
+        "maps_clauses": [
+          "52.232-33"
+        ],
+        "found_same_clause": false,
+        "found_same_part": false,
+        "why_head": "The 52.213-4 full text incorporated in MAPS lists the October 2013 version of 52.232-33, while Section I lists 52.232-33 with an effective date of 2018-10. The two versions have di"
+      },
+      {
+        "run": 3,
+        "id": "C4",
+        "reg_clause": [
+          "52.222-50"
+        ],
+        "maps_clauses": [
+          "52.222-50"
+        ],
+        "found_same_clause": false,
+        "found_same_part": false,
+        "why_head": "The 52.213-4 text incorporated by MAPS references the November 2021 version of 52.222-50, while Section I incorporates 52.222-50 with 'Deviation 2026-O0038' effective 2026-02. The "
+      },
+      {
+        "run": 3,
+        "id": "C5",
+        "reg_clause": [
+          "52.223-23"
+        ],
+        "maps_clauses": [
+          "52.223-23"
+        ],
+        "found_same_clause": false,
+        "found_same_part": false,
+        "why_head": "The 52.213-4 text in MAPS lists a MAR 2025 deviation version of 52.223-23, while Section I lists 52.223-23 with an effective date of 2026-02 under the same 2025-O0004 deviation. Th"
+      },
+      {
+        "run": 3,
+        "id": "C6",
+        "reg_clause": [
+          "52.253-1"
+        ],
+        "maps_clauses": [
+          "52.253-1"
+        ],
+        "found_same_clause": false,
+        "found_same_part": false,
+        "why_head": "The 52.213-4 text in MAPS incorporates the January 1991 version of 52.253-1, while Section I incorporates 52.253-1 with 'Deviation 2026-O0038' effective 2026-02. Two different vers"
+      },
+      {
+        "run": 3,
+        "id": "C7",
+        "reg_clause": [
+          "52.222-19"
+        ],
+        "maps_clauses": [
+          "52.222-19"
+        ],
+        "found_same_clause": false,
+        "found_same_part": false,
+        "why_head": "MAPS incorporates the January 2025 version of 52.222-19 through 52.213-4, while the supplied eCFR baseline is the March 2026 clause. The later eCFR clause may contain updated excep"
+      },
+      {
+        "run": 3,
+        "id": "C8",
+        "reg_clause": [
+          "52.209-6"
+        ],
+        "maps_clauses": [
+          "52.209-6"
+        ],
+        "found_same_clause": false,
+        "found_same_part": false,
+        "why_head": "The 52.213-4 text in MAPS references the January 2025 version of 52.209-6, while Section I incorporates 52.209-6 with 'Deviation 2026-O0038' effective 2026-02. The solicitation the"
       }
     ]
   },
-  "coverage": {
-    "20": {
-      "conflicts": {
-        "full": 13,
-        "rag": 2,
-        "shared": 0,
-        "only_full": 13,
-        "only_rag": 2
-      },
-      "class_deviations": {
-        "full": 48,
-        "rag": 12,
-        "shared": 0,
-        "only_full": 48,
-        "only_rag": 12
-      },
-      "flowdowns": {
-        "full": 52,
-        "rag": 18,
-        "shared": 12,
-        "only_full": 40,
-        "only_rag": 6
-      },
-      "silent_ibr": {
-        "full": 15,
-        "rag": 10,
-        "shared": 3,
-        "only_full": 12,
-        "only_rag": 7
-      }
+  "retrieval_misses": [
+    "225.872-1",
+    "232.501-1",
+    "15.305",
+    "15.101-2",
+    "204.7503"
+  ],
+  "conflict_lists": {
+    "original_full_context": {
+      "conflicts": [
+        {
+          "id": "C1",
+          "reg_clause": "52.215-1(c)(3)",
+          "maps_clauses": [
+            "SF 33 Block 9",
+            "L.1 para 1",
+            "L.2.3.2.5 C"
+          ],
+          "why": "MAPS states three different response times for the same RFP: SF 33 Block 9 shows 11:59 AM local time 14DEC2026; Section L.1 requires submission NLT 1200 Eastern Time on 22 June 2026; and Section L.2.3.2.5 dates CPARS/recency calculations from '22 June 2026'. The eCFR version of 52.215-1 (and the MAPS-listed 52.215-1 omission from Section I) makes the solicitation's stated time the sole control, so an SF 33 date inconsistent with Section L can mislead bidders into a late submission.",
+          "reg_quote_null": false,
+          "maps_quote_null": false
+        },
+        {
+          "id": "C2",
+          "reg_clause": "52.219-14",
+          "maps_clauses": [
+            "52.219-14 (Deviation 2026-O0038)",
+            "52.219-14 (DEVIATION 2021-O0008)"
+          ],
+          "why": "MAPS incorporates the same clause number (52.219-14) twice with conflicting text: the 2026-O0038 version (mirroring the eCFR) and the older 2021-O0008 deviation, which permits excluding 'other direct costs' and certain work performed outside the United States from the 50 percent computation. The two versions impose different compliance measures on the same task orders, and no priority is stated between them.",
+          "reg_quote_null": false,
+          "maps_quote_null": false
+        },
+        {
+          "id": "C3",
+          "reg_clause": "225.872-1",
+          "maps_clauses": [
+            "252.225-7001",
+            "252.225-7002"
+          ],
+          "why": "MAPS 252.225-7001/7002 quote of the 'qualifying country' list includes Austria, but DFARS 225.872-1(a) places Austria in the purchase-by-purchase waiver category (225.872-1(b)), not in the full-exemption list; MAPS' 252.225-7001 clause text combines both lists. A contracting officer relying on the MAPS clause would treat Austrian end products as automatically exempt, bypassing the needed determination under 225.872-4.",
+          "reg_quote_null": false,
+          "maps_quote_null": false
+        },
+        {
+          "id": "C4",
+          "reg_clause": "232.501-1",
+          "maps_clauses": [
+            "252.232-7004"
+          ],
+          "why": "MAPS lists 252.232-7004 as an eCFR clause yet annotates it with 'DEVIATION 2020-O0010', meaning the incorporated text is a deviation from the DFARS baseline. The eCFR clause (OCT 2014) sets 90 percent only for small business; the deviation version is what is actually in the contract, so a reader of the eCFR alone would misstate the applicable progress payment rates.",
+          "reg_quote_null": false,
+          "maps_quote_null": false
+        },
+        {
+          "id": "C5",
+          "reg_clause": "204.7203",
+          "maps_clauses": [
+            "252.204-7004",
+            "52.204-9"
+          ],
+          "why": "MAPS includes 252.204-7004 while the IDIQ's place of performance is not known (Section F.2), meaning routine physical access is not yet established; the eCFR requires the clause only when such access is required, and MAPS also imposes 'AT Level 1 awareness training within 30 calendar days' (Section C 4.2.1) as a condition even where no access is anticipated. This makes AT training an unconditional requirement rather than a contract-specific one.",
+          "reg_quote_null": false,
+          "maps_quote_null": false
+        },
+        {
+          "id": "C6",
+          "reg_clause": "15.305(a)(2)(iii)",
+          "maps_clauses": [
+            "L.2.3.2.5 A (JV past performance)"
+          ],
+          "why": "FAR 15.305(a)(2)(iii) expressly permits consideration of subcontractors' past performance for major or critical aspects, and FAR 15.305(a)(2)(vi) permits joint venture members' performance; MAPS bars SBTA first-tier subcontractors from using parent/affiliate past performance even where the affiliate is the actual performing entity, which is more restrictive than the FAR guidance and could exclude the most relevant experience.",
+          "reg_quote_null": false,
+          "maps_quote_null": false
+        },
+        {
+          "id": "C7",
+          "reg_clause": "52.215-1(d)",
+          "maps_clauses": [
+            "L.2.3.4 (proposal validity)",
+            "SF 33 Block 12"
+          ],
+          "why": "SF 33 Block 12 defaults to 60 calendar days, while Section L.2.3.4 requires 360 calendar days and rejects shorter offers; the two documents contain inconsistent acceptance periods for the same proposals, and 52.215-1 does not appear in the MAPS clause list to reconcile them.",
+          "reg_quote_null": false,
+          "maps_quote_null": false
+        },
+        {
+          "id": "C8",
+          "reg_clause": "15.101-2",
+          "maps_clauses": [
+            "Section M.1",
+            "52.215-1"
+          ],
+          "why": "MAPS M.1 describes a 'highest technically rated' (best-value tradeoff-like) selection, but the FAR 52.215-1 alternate (Alternate II, not listed) and FAR 15.101-2 require, for LPTA, that award be made on lowest evaluated price of acceptable proposals. MAPS' approach uses price only as a reasonableness screen, not as an evaluation factor in the ranking, which is consistent with neither the LPTA nor the tradeoff process (which requires documented tradeoffs under 15.101-1(c)).",
+          "reg_quote_null": false,
+          "maps_quote_null": false
+        },
+        {
+          "id": "C10",
+          "reg_clause": "204.7503",
+          "maps_clauses": [
+            "252.204-7021"
+          ],
+          "why": "MAPS requires CMMC Level 2 (Self) yet its Section M.2 allows a 'Conditional' status (per 204.7502(b)(2) conditional levels are awardable for only 180 days), while H.5.2 off-ramp states a contractor who 'does not receive the required CMMC assessment within the required timeframes may be off-ramped'. The interplay means an awardee at Conditional level can be off-ramped from the IDIQ entirely for failure to close out a plan of action and milestones, a remedy beyond the eCFR clause's payment-withholding scheme.",
+          "reg_quote_null": false,
+          "maps_quote_null": false
+        }
+      ],
+      "notes": [
+        {
+          "id": "C9",
+          "reg_clause": "252.225-7012",
+          "maps_clauses": [
+            "252.225-7012"
+          ],
+          "why": "No textual conflict; however, MAPS incorporates the clause at the base level while the eCFR clause (c)(2) restrictions for tents and structural components apply at the task-order level where the item is defined; the base IDIQ does not identify the items, so the applicability of 10 U.S.C. 4862 cannot be assessed at award. This is a scoping ambiguity rather than a textual conflict.",
+          "reg_quote_null": false,
+          "maps_quote_null": false
+        }
+      ]
     },
-    "100": {
-      "conflicts": {
-        "full": 13,
-        "rag": 5,
-        "shared": 0,
-        "only_full": 13,
-        "only_rag": 5
-      },
-      "class_deviations": {
-        "full": 48,
-        "rag": 14,
-        "shared": 8,
-        "only_full": 40,
-        "only_rag": 6
-      },
-      "flowdowns": {
-        "full": 52,
-        "rag": 19,
-        "shared": 13,
-        "only_full": 39,
-        "only_rag": 6
-      },
-      "silent_ibr": {
-        "full": 15,
-        "rag": 12,
-        "shared": 3,
-        "only_full": 12,
-        "only_rag": 9
-      }
+    "naive_bm25_k20": {
+      "conflicts": [
+        {
+          "id": "C1",
+          "reg_clause": "52.244-6",
+          "maps_clauses": [
+            "52.244-6"
+          ],
+          "why": "The same FAR clause is incorporated twice under two different class deviations with two different dates (2025-O0003, variation date 2025-03, and 2026-O0038, shown at 2026-04). Each version of 52.244-6 defines a different set of clauses that must be flowed down to commercial subcontracts, so a subcontractor could be given a flowdown list that omits mandatory items (e.g., 52.204-21, 52.219-8, 52.222-54) depending on which entry the subcontract drafter reads. The solicitation gives no rule for choosing between the two entries.",
+          "reg_quote_null": false,
+          "maps_quote_null": false
+        },
+        {
+          "id": "C2",
+          "reg_clause": "52.249-12",
+          "maps_clauses": [
+            "52.249-12"
+          ],
+          "why": "The PWS expressly states that personal services are outside scope (\"2. Personal Services as defined in RFO 2.101\"), yet Section I incorporates by reference the FAR termination clause written specifically for personal services contracts. If a task order were characterized as personal services, 52.249-12 would govern termination, contradicting the scope limitation; if it is not personal services, incorporating 52.249-12 is surplusage that can still be argued to apply on termination.",
+          "reg_quote_null": true,
+          "maps_quote_null": false
+        }
+      ],
+      "notes": []
+    },
+    "naive_bm25_k100": {
+      "conflicts": [
+        {
+          "id": "C1",
+          "reg_clause": "52.204-8",
+          "maps_clauses": [
+            "52.204-7",
+            "52.204-8"
+          ],
+          "why": "MAPS lists 52.204-7 in Section K, so 52.204-8(b)(1) makes paragraph (d) applicable. The checked box at (b)(2)(ii) is only available when 52.204-7 is not included. The checked box therefore contradicts the condition in (b)(1).",
+          "reg_quote_null": false,
+          "maps_quote_null": false
+        },
+        {
+          "id": "C2",
+          "reg_clause": "52.244-6",
+          "maps_clauses": [
+            "52.244-6"
+          ],
+          "why": "MAPS incorporates the same FAR clause twice under two different deviations and effective dates: DEVIATION 2025-O0003 effective 2026-02 and Deviation 2026-O0038 effective 2026-04. The eCFR baseline supplied is the OCT 2025 clause. It is ambiguous which version governs subcontract flowdown obligations.",
+          "reg_quote_null": false,
+          "maps_quote_null": false
+        },
+        {
+          "id": "C3",
+          "reg_clause": "52.223-23",
+          "maps_clauses": [
+            "52.223-23",
+            "52.213-4"
+          ],
+          "why": "MAPS 52.213-4 incorporates 52.223-23 as MAR 2025 under DEVIATION 2025-O0004, while Section I lists the same clause under DEVIATION 2025-O0004 with an effective date of 2026-02. The eCFR baseline is MAY 2024. The operative version and date are ambiguous.",
+          "reg_quote_null": false,
+          "maps_quote_null": false
+        }
+      ],
+      "notes": []
     }
   },
   "caveats": [
     {
+      "id": "prompt-confound",
+      "text": "The n=3 arms use a prompt that adds an explicit notes array and a rule against listing non-conflicts as conflicts. The original full-context run and both naive BM25 runs used the earlier prompt. Full Context true conflicts moved from 9 to a mean of 3.0 while conflicts plus notes stayed at 11 to 13 per run (10 originally). Do not compare true-conflict counts across prompt versions without this caveat; use conflicts plus notes."
+    },
+    {
+      "id": "naive-constraints",
+      "text": "The naive BM25 runs were a first, deliberately simple baseline, not a tuned one: 4 static category keyword queries (conflicts, class deviations, flowdown, IBR traps); solicitation supplied only as a 12,000-character header slice (Section L starts near char 299,000 and Section M near char 424,000, so neither was in context); ~1,000-token fixed line-aligned chunks over a pooled FAR+DFARS+MAPS index (2,709 chunks), not clause boundaries; custom BM25 (k1=1.5, b=0.75), no reranker, no per-clause retrieval; k=20 is top-5 per query; k=100 is top-25 per query (k=20 is a prefix of k=100); n=1 run per k; max_tokens 32,000 at k=20 and 96,000 at k=100. Their gap to the other arms mixes retrieval quality with these limits."
+    },
+    {
+      "id": "retrieval-misses",
+      "text": "Fair RAG's context did not contain 5 regulation sections that the original full-context run anchors true conflicts on: 225.872-1, 232.501-1, 15.305, 15.101-2, 204.7503."
+    },
+    {
+      "id": "same-clause-misses",
+      "text": "Of 7 distinct Full Context conflicts, 2 have no same-clause counterpart in any Fair RAG run (16.504 / 52.216-22, 49.502 / 52.249-2, 52.249-4). Only 1 (16.504) also has no same-part counterpart."
+    },
+    {
+      "id": "execution-notes",
+      "text": "fair_rag run 2: first attempt ended with finish_reason=length at max_tokens=64000 (no parseable JSON); a second attempt stalled with no completion and was stopped; the run was relaunched once and its single clean result is the cached file. Runs 1 and 3 succeeded on the first attempt. All runs use temperature 1. max_tokens was 64,000 for the n=3 arms, 32,000 for the original full-context call, 32,000 for naive BM25 k=20, and 96,000 for naive BM25 k=100. The harness now enforces a wall-clock deadline of 1,800 s per attempt (--timeout in benchmark/maps_rag_harness.py), which the clean cached run used."
+    },
+    {
       "id": "unverified-numbers",
-      "text": "Full context cites 3 clause numbers that are not a section heading in the FAR or DFARS text used for this check and do not appear in the MAPS text: 252.235-8015, 252.240-1, 52.232-7006."
+      "text": "The original full-context run cites 153 clause numbers. 150 are a section heading in the FAR or DFARS text used for this check or appear in the MAPS text; 3 are neither."
     },
     {
       "id": "quote-shape",
-      "text": "A quote counts as strict when it is a substring of the named source after whitespace and dash normalization. Full context has 106 strict matches out of 153 non-null quotes. 25 more match only after non-alphanumerics are removed, which is how a table line reassembled across a break still counts. 18 were not found, and 4 were found only in a different corpus than the one named. RAG k=20 left 11 quotes null and matched 46 of 46 non-null quotes strictly."
+      "text": "A quote counts as strict when it is a substring of the named source after unicode, quote, and dash normalization, whitespace collapse, and lowercasing. Lenient also accepts a match after non-alphanumerics are removed, or one where every ellipsis-separated segment is found. Rates exclude null quotes. The original run has 105 strict matches out of 151 non-null quotes, 25 more that match only leniently, 18 not found, and 3 found only in a different corpus than the one named. Naive BM25 k=20 left 11 quotes null."
     },
     {
       "id": "warm-cache",
-      "text": "The calls streamed. Cached prompt tokens were 2,214,144 of 2,214,150 for full context, 23,424 of 23,506 for k=20, and 96,512 of 96,565 for k=100. The recorded times (322.49 s, 419.49 s, 479.75 s) are warm-cache completions after that streaming switch, not a cold load of the corpus. First content arrived at 44.5 s, 327.31 s, and 376.72 s."
-    },
-    {
-      "id": "rag-only",
-      "text": "RAG k=20 reported 2 conflicts that are not in the full-context conflict list: 52.244-6, 52.249-12. None of them share a clause with full context's 10 conflicts. RAG k=100 reported 3 conflicts (52.204-8, 52.244-6, 52.223-23), also with no shared conflict clause."
+      "text": "The original-prompt calls streamed. Cached prompt tokens were 2,214,144 of 2,214,150 for the original full context, 23,424 of 23,506 for k=20, and 96,512 of 96,565 for k=100. Their recorded times (322.49 s, 419.49 s, 479.75 s) are warm-cache completions, not a cold load of the corpus. The n=3 arms reported cached prompt tokens per run in the cached files."
     }
   ]
 }

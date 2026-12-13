@@ -1,0 +1,2 @@
+# False positive: a JSX conditional that compares a loop variable to a string literal (fixed in the next commit).
+8ce19d35f3134307e399d29e9e0c45782a5c644d:web/src/components/benchmark-view.tsx:generic-api-key:304

@@ -37,7 +37,7 @@ flowchart LR
 
 `benchmark/` also runs the local rule engine twice on the constructed exhibit. Full context can see every incorporated clause. Top-k BM25 can see only the retrieved sections. The retrieval document for a section is its number, title, and the first 400 characters. Primary k is 8.
 
-The Army MAPS comparison is separate. `benchmark/cached/` holds three Savant 1.4 completions for W15P7T-26-R-A006 amendment 0013: full FAR plus full DFARS plus the solicitation, BM25 k=20, and BM25 k=100. `comparison_summary.json` records the quote and clause-number checks. `clause-xray benchmark-view` writes `data/maps-live-benchmark.json` from those files. `benchmark/cached/savant-1.4.sample.json` is only a schema sample.
+The Army MAPS comparison is separate. `benchmark/cached/` holds the Savant 1.4 completions for W15P7T-26-R-A006 amendment 0013 for five arms: Full Context (n=3), Fair RAG with a cross-encoder reranker (n=3), the original Full Context call (n=1), and two naive BM25 baseline calls (k=20 and k=100, n=1 each). `benchmark/maps_rag_harness.py` builds the Fair RAG context and makes the calls, `benchmark/maps_scorer.py` checks every finding and writes `comparison_summary.json`, and `clause-xray benchmark-view` writes `data/maps-live-benchmark.json` from those files. `benchmark/cached/savant-1.4.sample.json` is only a schema sample.
 
 ## Reproduce
 
@@ -71,19 +71,67 @@ npm start
 
 ## Benchmark
 
-Savant 1.4 on Army MAPS amendment 0013. One streaming call each, temperature 1, HTTP 200, finish reason `stop`. Full context sent the FAR, the DFARS, and the solicitation.
+Savant 1.4 on Army MAPS amendment 0013, temperature 1, every call streamed and finished with HTTP 200 and finish reason `stop`. Counts exclude notes: a conflict entry that says there is no conflict is a note, and so is anything the model put in its own notes array.
 
-| Run | Prompt tokens | Findings | Conflicts | Deviations | Flowdowns | Silent IBR | Clause numbers | Strict quotes | Finish |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Full context | 2,214,150 | 112 | 10 | 35 rows, 48 clauses | 52 | 15 | 150/153 (98.0%) | 106/153 (69.3%); lenient 85.6% | 322.49 s |
-| BM25 k=20 | 23,506 | 43 | 2, none shared | 12 | 19 | 10 | 57/57 | 46/46 non-null; 11 null | 419.49 s |
-| BM25 k=100 | 96,565 | 47 | 3, none shared | 13 rows, 14 clauses | 19 | 12 | 65/65 | 60/61 (98.4%); 2 null | 479.75 s |
+| Arm | n | Prompt tokens | True conflicts | Notes | Class deviations | Flowdowns | Silent IBR | Clause numbers verified | Strict / lenient quotes | Latency |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Full Context (updated prompt) | 3 | 2,214,239 | 3.0 | 9.3 | 16.3 | 22.0 | 15.0 | 100% | 88.4% / 90.2% | 760.25 s |
+| Fair RAG + BAAI/bge-reranker-base (updated prompt) | 3 | 523,660 | 7.0 | 8.0 | 14.0 | 26.7 | 14.0 | 100% | 96.9% / 97.6% | 677.24 s |
+| Original Full Context (original prompt) | 1 | 2,214,150 | 9 | 1 | 35 | 52 | 15 | 98.0% | 69.5% / 86.1% | 322.49 s |
+| Naive BM25 baseline (k=20) | 1 | 23,506 | 2 | 0 | 12 | 19 | 10 | 100% | 100% / 100% | 419.49 s |
+| Naive BM25 baseline (k=100) | 1 | 96,565 | 3 | 0 | 13 | 19 | 12 | 100% | 98.4% / 98.4% | 479.75 s |
 
-Cached prompt tokens were 2,214,144 of 2,214,150 on the full-context call, 23,424 of 23,506 at k=20, and 96,512 of 96,565 at k=100. Those finish times are warm-cache streaming completions, not a cold load of the corpus. First content arrived at 44.5 s, 327.31 s, and 376.72 s.
+n=3 rows are means over three runs. Across the three Full Context runs, true conflicts ranged 1 to 5 and notes 8 to 10, and conflicts plus notes ranged 11 to 13. Fair RAG true conflicts ranged 5 to 8, notes 6 to 10, and conflicts plus notes 11 to 18. In the original run the one note is C9 (252.225-7012, "No textual conflict"), which the scorer moves out of the conflict count, so 9 true conflicts plus 1 note.
 
-Full context cites three numbers that are not in the FAR, DFARS, or MAPS text used for the check: `252.235-8015`, `252.240-1`, and `52.232-7006`. Of its 153 non-null quotes, 106 match strictly, 25 match only after non-alphanumerics are removed (a table line reassembled across a break), 18 were not found, and 4 were found in a different corpus than the one named. RAG k=20 left 11 quotes null and matched every non-null quote strictly.
+### What each arm sent
 
-RAG k=20 reported two conflicts the full-context conflict list does not: `52.244-6` under two deviations, and `52.249-12` personal-services termination against a performance work statement that excludes personal services. RAG k=100 reported three conflicts (`52.204-8`, `52.244-6`, `52.223-23`). None share a clause with the ten full-context conflicts.
+- **Full Context**: the complete FAR, the complete DFARS, and the complete MAPS solicitation.
+- **Fair RAG**: the complete MAPS solicitation plus 503 FAR and DFARS sections cut at clause boundaries: 288 cited sections (296,195 tokens), 155 prescription sections (66,437 tokens), and 60 sections ranked by BAAI/bge-reranker-base through fastembed (51,445 tokens). The pool was 3,374 FAR and 1,880 DFARS sections. BM25 proposed 8 candidates per query, which gave 907 unique candidate sections and 4,856 query and section pairs for the reranker.
+- **Naive BM25 baseline**: the first retrieval baseline, kept as published. Its constraints are 4 static category keyword queries; a 12,000-character slice of the solicitation, so Sections L and M were not in context; roughly 1,000-token fixed line-aligned chunks over a pooled FAR, DFARS, and MAPS index (2,709 chunks) instead of clause boundaries; custom BM25 (k1=1.5, b=0.75) with no reranker and no per-clause retrieval; k=20 is top 5 per query and k=100 is top 25 per query; and n=1 per k, with max_tokens 32,000 at k=20 and 96,000 at k=100.
+
+### Overlap between arms
+
+Overlap is scored by clause number and by finding class (category plus regulation part, so 52.219-14 and 19.505 both fall in part 19). Consensus means a finding present in at least two of three runs, or the single run for n=1 arms.
+
+| Fair RAG vs Full Context (both n=3) | By clause number | By finding class |
+| --- | ---: | ---: |
+| Union Jaccard | 0.353 | 0.545 |
+| Consensus Jaccard | 0.456 | 0.489 |
+| Fair RAG consensus found in the Full Context union | 77% | 85% |
+| Full Context consensus found in the Fair RAG union | 64% | 83% |
+| Run-to-run stability, Full Context (mean pairwise Jaccard) | 0.430 | 0.531 |
+| Run-to-run stability, Fair RAG (mean pairwise Jaccard) | 0.383 | 0.392 |
+
+By finding class, Fair RAG covers 77% of the naive k=20 consensus and 92% of the naive k=100 consensus. The naive k=100 run recovers 47% of the Full Context consensus.
+
+### Caveats
+
+- **Prompt confound.** The n=3 arms use a prompt that adds an explicit notes array and a rule against listing non-conflicts as conflicts. The original Full Context run and both naive BM25 runs used the earlier prompt. Full Context true conflicts moved from 9 to a mean of 3.0 while conflicts plus notes stayed at 11 to 13 per run (10 originally). Do not compare true-conflict counts across prompt versions without this caveat; use conflicts plus notes.
+- **Fair RAG retrieval misses.** Five regulation sections that the original Full Context run anchors true conflicts on were not in Fair RAG's context: 225.872-1, 232.501-1, 204.7503, 15.305, and 15.101-2.
+- **Full Context conflicts with no Fair RAG counterpart.** Of 7 distinct Full Context conflicts, 2 have no same-clause conflict in any Fair RAG run: 16.504 with 52.216-22, and 49.502 with 52.249-2 and 52.249-4. Only 16.504 also has no same-part counterpart.
+- **Fair RAG run 2.** The first attempt ended with `finish_reason=length` at `max_tokens=64000` and no parseable JSON. A second attempt stalled with no completion and was stopped. The harness now enforces a wall-clock deadline of 1,800 s per attempt (`--timeout`), and the clean cached run used it. Runs 1 and 3 succeeded on the first attempt.
+- **Quotes.** Strict means a substring of the named source after unicode, quote, and dash normalization, whitespace collapse, and lowercasing. Lenient also accepts a match after non-alphanumerics are removed, or one where every ellipsis-separated segment is found. Rates exclude null quotes. The original Full Context run has 3 cited clause numbers that are neither a section heading in the FAR or DFARS text nor in the MAPS text.
+- **Warm cache.** The original-prompt calls report cached prompt tokens of 2,214,144 of 2,214,150 (Original Full Context), 23,424 of 23,506 (k=20), and 96,512 of 96,565 (k=100), so their times are warm-cache completions. The n=3 arms report cached tokens per run in the cached files.
+
+### Reproduce the MAPS comparison
+
+The harness needs `requests`, `tiktoken`, `rank-bm25`, and `fastembed`, and `SUBQ_API_KEY` in the environment. `FAR.txt`, `DFARS.txt`, and `MAPS.txt` are plain-text extracts you supply; the MAPS solicitation is not committed here. Each `run` is a real API call.
+
+```bash
+python benchmark/maps_rag_harness.py retrieve --far FAR.txt --dfars DFARS.txt --maps MAPS.txt --out retrieval.json
+python benchmark/maps_rag_harness.py run --arm full --run 1 --far FAR.txt --dfars DFARS.txt --maps MAPS.txt --out-dir runs/
+python benchmark/maps_rag_harness.py run --arm fair_rag --run 1 --retrieval retrieval.json --far FAR.txt --dfars DFARS.txt --maps MAPS.txt --out-dir runs/
+python benchmark/maps_scorer.py --far FAR.txt --dfars DFARS.txt --maps MAPS.txt \
+  --arm full_context=runs/full_context_maps_run_1.json,runs/full_context_maps_run_2.json,runs/full_context_maps_run_3.json \
+  --arm fair_rag=runs/fair_rag_maps_run_1.json,runs/fair_rag_maps_run_2.json,runs/fair_rag_maps_run_3.json \
+  --arm original_full_context=benchmark/cached/full_context_maps_run.json \
+  --arm naive_bm25_k20=benchmark/cached/rag_baseline_maps_run.json \
+  --arm naive_bm25_k100=benchmark/cached/rag_baseline_maps_run_k100.json \
+  --out comparison_summary.json
+clause-xray benchmark-view
+```
+
+Repeat `run` with `--run 2` and `--run 3` for each arm. The cached files in `benchmark/cached/` are the committed results; `benchmark-view` reads them and refuses to write the page data if a count disagrees with the summary.
 
 ### Local rule engine on the constructed exhibit
 
