@@ -1,0 +1,3086 @@
+{
+ "chunking": "clause/section boundary: one chunk per eCFR section heading (N.NNN or N.NNN-N) in FAR and DFARS",
+ "pool_sections": {
+  "FAR": 3374,
+  "DFARS": 1887
+ },
+ "maps_numeric_refs_distinct": 260,
+ "maps_refs_resolved_to_far_dfars_section": 249,
+ "maps_refs_unresolved": [
+  "10.101",
+  "10.102",
+  "121.103",
+  "124.1001",
+  "127.506",
+  "128.402",
+  "15.4031",
+  "252.225-7972",
+  "252.225-7973",
+  "252.239-7098",
+  "9.300"
+ ],
+ "maps_refs_unresolved_note": "numbers in MAPS with no eCFR section (class-deviation clause numbers, paragraph-level or non-regulatory numbers); used only as BM25/rerank queries",
+ "guaranteed_rule": "every cited 52.x/252.x clause, plus any other cited section whose MAPS mention is preceded by FAR/DFARS/subpart/section/part/clause",
+ "guaranteed_count": 243,
+ "guaranteed_tokens": 274125,
+ "prescription_rule": "the section named in each guaranteed clause's 'As prescribed in ...' line, if <= max_section_tokens",
+ "prescription_count": 131,
+ "prescription_tokens": 55681,
+ "prescriptions_skipped_over_token_cap": [],
+ "candidate_generation": {
+  "bm25": "rank_bm25.BM25Okapi over section title+text",
+  "bm25_top_k_per_query": 8,
+  "queries_per_clause": 260,
+  "queries_maps_windows": 132,
+  "query_candidate_pairs": 3136,
+  "candidate_pool_unique_sections": 595
+ },
+ "reranker": {
+  "model": "BAAI/bge-reranker-base",
+  "library": "fastembed TextCrossEncoder (ONNX, CPU)",
+  "pair_input": "query[:800 chars] x section[:1200 chars] (fits the 512-token window)",
+  "score": "max cross-encoder score over all queries that retrieved the section",
+  "pairs_scored": 3136,
+  "seconds": 1212.3
+ },
+ "selection": {
+  "top_k": 60,
+  "extra_token_budget": 80000,
+  "max_section_tokens": 8000,
+  "selected_count": 60,
+  "selected_tokens": 51033
+ },
+ "guaranteed": [
+  {
+   "num": "1.109",
+   "source": "FAR",
+   "title": "Statutory acquisition-related dollar thresholds—adjustment for inflation.",
+   "tokens": 566,
+   "maps_mentions": 4
+  },
+  {
+   "num": "15.207",
+   "source": "FAR",
+   "title": "Handling proposals and information.",
+   "tokens": 290,
+   "maps_mentions": 1
+  },
+  {
+   "num": "15.208",
+   "source": "FAR",
+   "title": "Submission, modification, revision, and withdrawal of proposals.",
+   "tokens": 777,
+   "maps_mentions": 2
+  },
+  {
+   "num": "15.403-1",
+   "source": "FAR",
+   "title": "Prohibition on obtaining certified cost or pricing data (10 U.S.C. chapter 271 and 41 U.S.C. chapter 35).",
+   "tokens": 1707,
+   "maps_mentions": 5
+  },
+  {
+   "num": "15.404-3",
+   "source": "FAR",
+   "title": "Subcontract pricing considerations.",
+   "tokens": 668,
+   "maps_mentions": 2
+  },
+  {
+   "num": "15.406-2",
+   "source": "FAR",
+   "title": "Certificate of current cost or pricing data.",
+   "tokens": 701,
+   "maps_mentions": 2
+  },
+  {
+   "num": "15.408",
+   "source": "FAR",
+   "title": "Solicitation provisions and contract clauses.",
+   "tokens": 5924,
+   "maps_mentions": 35
+  },
+  {
+   "num": "16.203-4",
+   "source": "FAR",
+   "title": "Contract clauses.",
+   "tokens": 1336,
+   "maps_mentions": 1
+  },
+  {
+   "num": "16.503",
+   "source": "FAR",
+   "title": "Requirements contracts.",
+   "tokens": 728,
+   "maps_mentions": 1
+  },
+  {
+   "num": "2.101",
+   "source": "FAR",
+   "title": "Definitions.",
+   "tokens": 20438,
+   "maps_mentions": 8
+  },
+  {
+   "num": "215.404-3",
+   "source": "DFARS",
+   "title": "Subcontract pricing considerations.",
+   "tokens": 46,
+   "maps_mentions": 1
+  },
+  {
+   "num": "22.1301",
+   "source": "FAR",
+   "title": "Definitions.",
+   "tokens": 648,
+   "maps_mentions": 1
+  },
+  {
+   "num": "22.1303",
+   "source": "FAR",
+   "title": "Applicability.",
+   "tokens": 268,
+   "maps_mentions": 1
+  },
+  {
+   "num": "22.1408",
+   "source": "FAR",
+   "title": "Contract clause.",
+   "tokens": 329,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.203-7000",
+   "source": "DFARS",
+   "title": "Requirements Relating to Compensation of Former DoD Officials.",
+   "tokens": 471,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.203-7001",
+   "source": "DFARS",
+   "title": "Prohibition on Persons Convicted of Fraud or Other Defense-Contract-Related Felonies.",
+   "tokens": 891,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.203-7002",
+   "source": "DFARS",
+   "title": "Requirement to Inform Employees of Whistleblower Rights.",
+   "tokens": 179,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.203-7005",
+   "source": "DFARS",
+   "title": "Representation Relating to Compensation of Former DoD Officials.",
+   "tokens": 262,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.204-7000",
+   "source": "DFARS",
+   "title": "Disclosure of information.",
+   "tokens": 435,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.204-7003",
+   "source": "DFARS",
+   "title": "Control of government personnel work product.",
+   "tokens": 104,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.204-7007",
+   "source": "DFARS",
+   "title": "Alternate A, Annual Representations and Certifications.",
+   "tokens": 1064,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.204-7008",
+   "source": "DFARS",
+   "title": "Compliance with safeguarding covered defense information controls.",
+   "tokens": 512,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.204-7012",
+   "source": "DFARS",
+   "title": "Safeguarding Covered Defense Information and Cyber Incident Reporting.",
+   "tokens": 3057,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.204-7015",
+   "source": "DFARS",
+   "title": "Notice of Authorized Disclosure of Information for Litigation Support.",
+   "tokens": 466,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.204-7016",
+   "source": "DFARS",
+   "title": "Covered Defense Telecommunications Equipment or Services—Representation.",
+   "tokens": 206,
+   "maps_mentions": 2
+  },
+  {
+   "num": "252.204-7017",
+   "source": "DFARS",
+   "title": "Prohibition on the Acquisition of Covered Defense Telecommunications Equipment or Services—Representation.",
+   "tokens": 760,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.204-7018",
+   "source": "DFARS",
+   "title": "Prohibition on the Acquisition of Covered Defense Telecommunications Equipment or Services.",
+   "tokens": 1103,
+   "maps_mentions": 2
+  },
+  {
+   "num": "252.204-7019",
+   "source": "DFARS",
+   "title": "Notice of NIST SP 800-171 DoD Assessment Requirements.",
+   "tokens": 1335,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.204-7020",
+   "source": "DFARS",
+   "title": "NIST SP 800-171 DoD Assessment Requirements.",
+   "tokens": 1923,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.205-7000",
+   "source": "DFARS",
+   "title": "Provision of Information to Cooperative Agreement Holders.",
+   "tokens": 281,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.209-7002",
+   "source": "DFARS",
+   "title": "Disclosure of Ownership or Control by a Foreign Government.",
+   "tokens": 688,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.209-7004",
+   "source": "DFARS",
+   "title": "Subcontracting with Firms that are Owned or Controlled by the Government of a Country that is a State Sponsor of Terrorism.",
+   "tokens": 345,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.211-7003",
+   "source": "DFARS",
+   "title": "Item Unique Identification and Valuation.",
+   "tokens": 3218,
+   "maps_mentions": 2
+  },
+  {
+   "num": "252.215-7002",
+   "source": "DFARS",
+   "title": "Cost Estimating System Requirements.",
+   "tokens": 1519,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.215-7009",
+   "source": "DFARS",
+   "title": "Proposal Adequacy Checklist.",
+   "tokens": 2734,
+   "maps_mentions": 2
+  },
+  {
+   "num": "252.215-7013",
+   "source": "DFARS",
+   "title": "Supplies and Services Provided by Nontraditional Defense Contractors.",
+   "tokens": 208,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.216-7008",
+   "source": "DFARS",
+   "title": "Economic price adjustment—wage rates or material prices controlled by a foreign government—representation.",
+   "tokens": 166,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.217-7026",
+   "source": "DFARS",
+   "title": "Identification of Sources of Supply.",
+   "tokens": 384,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.222-7006",
+   "source": "DFARS",
+   "title": "Restrictions on the Use of Mandatory Arbitration Agreements.",
+   "tokens": 544,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.223-7001",
+   "source": "DFARS",
+   "title": "Hazard warning labels.",
+   "tokens": 430,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.225-7000",
+   "source": "DFARS",
+   "title": "Buy American—Balance of Payments Program Certificate.",
+   "tokens": 1475,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.225-7001",
+   "source": "DFARS",
+   "title": "Buy American and Balance of Payments Program.",
+   "tokens": 7349,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.225-7002",
+   "source": "DFARS",
+   "title": "Qualifying Country Sources as Subcontractors.",
+   "tokens": 400,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.225-7007",
+   "source": "DFARS",
+   "title": "Prohibition on Acquisition of Certain Items from Communist Chinese Military Companies.",
+   "tokens": 434,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.225-7012",
+   "source": "DFARS",
+   "title": "Preference for Certain Domestic Commodities.",
+   "tokens": 1280,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.225-7013",
+   "source": "DFARS",
+   "title": "Duty-Free Entry.",
+   "tokens": 2008,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.225-7020",
+   "source": "DFARS",
+   "title": "Trade Agreements Certificate.",
+   "tokens": 750,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.225-7025",
+   "source": "DFARS",
+   "title": "Restriction on acquisition of forgings.",
+   "tokens": 346,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.225-7030",
+   "source": "DFARS",
+   "title": "Restriction on Acquisition of Carbon, Alloy, and Armor Steel Plate.",
+   "tokens": 294,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.225-7031",
+   "source": "DFARS",
+   "title": "Secondary Arab boycott of Israel.",
+   "tokens": 367,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.225-7035",
+   "source": "DFARS",
+   "title": "Buy American—Free Trade Agreements—Balance of Payments Program Certificate.",
+   "tokens": 4391,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.225-7042",
+   "source": "DFARS",
+   "title": "Authorization to perform.",
+   "tokens": 104,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.225-7048",
+   "source": "DFARS",
+   "title": "Export-Controlled Items.",
+   "tokens": 514,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.225-7049",
+   "source": "DFARS",
+   "title": "Prohibition on Acquisition of Certain Foreign Commercial Satellite Services—Representations.",
+   "tokens": 1474,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.225-7050",
+   "source": "DFARS",
+   "title": "Disclosure of Ownership or Control by the Government of a Country that is a State Sponsor of Terrorism.",
+   "tokens": 765,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.225-7052",
+   "source": "DFARS",
+   "title": "Restriction on the Acquisition of Certain Magnets, Tantalum, and Tungsten.",
+   "tokens": 1902,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.225-7055",
+   "source": "DFARS",
+   "title": "Representation Regarding Business Operations with the Maduro Regime.",
+   "tokens": 324,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.225-7056",
+   "source": "DFARS",
+   "title": "Prohibition Regarding Business Operations with the Maduro Regime.",
+   "tokens": 575,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.226-7001",
+   "source": "DFARS",
+   "title": "Utilization of Indian Organizations, Indian-Owned Economic Enterprises, and Native Hawaiian Small Business Concerns.",
+   "tokens": 1128,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.226-7002",
+   "source": "DFARS",
+   "title": "Representation for Demonstration Project for Contractors Employing Persons with Disabilities.",
+   "tokens": 342,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.227-7013",
+   "source": "DFARS",
+   "title": "Rights in Technical Data—Other Than Commercial Products and Commercial Services.",
+   "tokens": 6583,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.227-7014",
+   "source": "DFARS",
+   "title": "Rights in Other Than Commercial Computer Software and Other Than Commercial Computer Software Documentation.",
+   "tokens": 6675,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.227-7015",
+   "source": "DFARS",
+   "title": "Technical Data—Commercial Products and Commercial Services.",
+   "tokens": 2117,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.227-7016",
+   "source": "DFARS",
+   "title": "Rights in Bid or Proposal Information.",
+   "tokens": 929,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.227-7017",
+   "source": "DFARS",
+   "title": "Identification and Assertion of Use, Release, or Disclosure Restrictions.",
+   "tokens": 872,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.227-7019",
+   "source": "DFARS",
+   "title": "Validation of Asserted Restrictions—Computer Software.",
+   "tokens": 2405,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.227-7025",
+   "source": "DFARS",
+   "title": "Limitations on the Use or Disclosure of Government-Furnished Information Marked with Restrictive Legends.",
+   "tokens": 1705,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.227-7027",
+   "source": "DFARS",
+   "title": "Deferred ordering of technical data or computer software.",
+   "tokens": 281,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.227-7028",
+   "source": "DFARS",
+   "title": "Technical data or computer software previously delivered to the government.",
+   "tokens": 266,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.227-7030",
+   "source": "DFARS",
+   "title": "Technical data—withholding of payment.",
+   "tokens": 334,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.227-7037",
+   "source": "DFARS",
+   "title": "Validation of Asserted Restrictions on Technical Data.",
+   "tokens": 3123,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.229-7012",
+   "source": "DFARS",
+   "title": "Tax exemptions (Italy)—representation.",
+   "tokens": 208,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.229-7013",
+   "source": "DFARS",
+   "title": "Tax exemptions (Spain)—representation.",
+   "tokens": 218,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.231-7000",
+   "source": "DFARS",
+   "title": "Supplemental cost principles.",
+   "tokens": 93,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.232-7003",
+   "source": "DFARS",
+   "title": "Electronic Submission of Payment Requests and Receiving Reports.",
+   "tokens": 906,
+   "maps_mentions": 4
+  },
+  {
+   "num": "252.232-7006",
+   "source": "DFARS",
+   "title": "Wide Area WorkFlow Payment Instructions.",
+   "tokens": 1139,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.232-7010",
+   "source": "DFARS",
+   "title": "Levies on Contract Payments.",
+   "tokens": 403,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.232-7015",
+   "source": "DFARS",
+   "title": "Performance-Based Payments—Representation.",
+   "tokens": 143,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.243-7001",
+   "source": "DFARS",
+   "title": "Pricing of contract modifications.",
+   "tokens": 118,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.243-7002",
+   "source": "DFARS",
+   "title": "Requests for Equitable Adjustment.",
+   "tokens": 456,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.244-7000",
+   "source": "DFARS",
+   "title": "Subcontracts for Commercial Products or Commercial Services.",
+   "tokens": 401,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.245-7003",
+   "source": "DFARS",
+   "title": "Contractor Property Management System Administration.",
+   "tokens": 670,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.245-7005",
+   "source": "DFARS",
+   "title": "Management and Reporting of Government Property.",
+   "tokens": 3606,
+   "maps_mentions": 1
+  },
+  {
+   "num": "252.247-7023",
+   "source": "DFARS",
+   "title": "Transportation of Supplies by Sea.",
+   "tokens": 4911,
+   "maps_mentions": 1
+  },
+  {
+   "num": "3.1004",
+   "source": "FAR",
+   "title": "Contract clauses.",
+   "tokens": 401,
+   "maps_mentions": 1
+  },
+  {
+   "num": "31.205-26",
+   "source": "FAR",
+   "title": "Material costs.",
+   "tokens": 533,
+   "maps_mentions": 1
+  },
+  {
+   "num": "33.101",
+   "source": "FAR",
+   "title": "Definitions.",
+   "tokens": 506,
+   "maps_mentions": 1
+  },
+  {
+   "num": "4.1201",
+   "source": "FAR",
+   "title": "Policy.",
+   "tokens": 361,
+   "maps_mentions": 2
+  },
+  {
+   "num": "4.2104",
+   "source": "FAR",
+   "title": "Waivers.",
+   "tokens": 978,
+   "maps_mentions": 2
+  },
+  {
+   "num": "4.2304",
+   "source": "FAR",
+   "title": "Procedures.",
+   "tokens": 1257,
+   "maps_mentions": 1
+  },
+  {
+   "num": "42.302",
+   "source": "FAR",
+   "title": "Contract administration functions.",
+   "tokens": 2943,
+   "maps_mentions": 1
+  },
+  {
+   "num": "45.201",
+   "source": "FAR",
+   "title": "Solicitation.",
+   "tokens": 529,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.202-1",
+   "source": "FAR",
+   "title": "Definitions.",
+   "tokens": 255,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.203-10",
+   "source": "FAR",
+   "title": "Price or Fee Adjustment for Illegal or Improper Activity.",
+   "tokens": 683,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.203-11",
+   "source": "FAR",
+   "title": "Certification and Disclosure Regarding Payments to Influence Certain Federal Transactions.",
+   "tokens": 509,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.203-12",
+   "source": "FAR",
+   "title": "Limitation on Payments to Influence Certain Federal Transactions.",
+   "tokens": 2351,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.203-13",
+   "source": "FAR",
+   "title": "Contractor Code of Business Ethics and Conduct.",
+   "tokens": 1867,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.203-18",
+   "source": "FAR",
+   "title": "Prohibition on Contracting with Entities that Require Certain Internal Confidentiality Agreements or Statements—Representation.",
+   "tokens": 440,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.203-19",
+   "source": "FAR",
+   "title": "Prohibition on Requiring Certain Internal Confidentiality Agreements or Statements.",
+   "tokens": 558,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.203-2",
+   "source": "FAR",
+   "title": "Certificate of Independent Price Determination.",
+   "tokens": 612,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.203-3",
+   "source": "FAR",
+   "title": "Gratuities.",
+   "tokens": 332,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.203-5",
+   "source": "FAR",
+   "title": "Covenant Against Contingent Fees.",
+   "tokens": 414,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.203-6",
+   "source": "FAR",
+   "title": "Restrictions on Subcontractor Sales to the Government.",
+   "tokens": 440,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.203-7",
+   "source": "FAR",
+   "title": "Anti-Kickback Procedures.",
+   "tokens": 946,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.203-8",
+   "source": "FAR",
+   "title": "Cancellation, Rescission, and Recovery of Funds for Illegal or Improper Activity.",
+   "tokens": 407,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.204-10",
+   "source": "FAR",
+   "title": "Reporting Executive Compensation and First-Tier Subcontract Awards.",
+   "tokens": 1842,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.204-13",
+   "source": "FAR",
+   "title": "System for Award Management Maintenance.",
+   "tokens": 1195,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.204-16",
+   "source": "FAR",
+   "title": "Commercial and Government Entity Code Reporting.",
+   "tokens": 923,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.204-17",
+   "source": "FAR",
+   "title": "Ownership or Control of Offeror.",
+   "tokens": 556,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.204-18",
+   "source": "FAR",
+   "title": "Commercial and Government Entity Code Maintenance.",
+   "tokens": 622,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.204-19",
+   "source": "FAR",
+   "title": "Incorporation by Reference of Representations and Certifications.",
+   "tokens": 114,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.204-20",
+   "source": "FAR",
+   "title": "Predecessor of Offeror.",
+   "tokens": 472,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.204-22",
+   "source": "FAR",
+   "title": "Alternative Line Item Proposal.",
+   "tokens": 221,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.204-23",
+   "source": "FAR",
+   "title": "Prohibition on Contracting for Hardware, Software, and Services Developed or Provided by Kaspersky Lab Covered Entities.",
+   "tokens": 785,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.204-24",
+   "source": "FAR",
+   "title": "Representation Regarding Certain Telecommunications and Video Surveillance Services or Equipment.",
+   "tokens": 1616,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.204-25",
+   "source": "FAR",
+   "title": "Prohibition on Contracting for Certain Telecommunications and Video Surveillance Services or Equipment.",
+   "tokens": 1723,
+   "maps_mentions": 2
+  },
+  {
+   "num": "52.204-26",
+   "source": "FAR",
+   "title": "Covered Telecommunications Equipment or Services—Representation.",
+   "tokens": 283,
+   "maps_mentions": 4
+  },
+  {
+   "num": "52.204-27",
+   "source": "FAR",
+   "title": "Prohibition on a ByteDance Covered Application.",
+   "tokens": 543,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.204-29",
+   "source": "FAR",
+   "title": "Federal Acquisition Supply Chain Security Act Orders—Representation and Disclosures.",
+   "tokens": 757,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.204-3",
+   "source": "FAR",
+   "title": "Taxpayer identification.",
+   "tokens": 591,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.204-30",
+   "source": "FAR",
+   "title": "Federal Acquisition Supply Chain Security Act Orders—Prohibition.",
+   "tokens": 3171,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.204-5",
+   "source": "FAR",
+   "title": "Women-Owned Business (Other Than Small Business).",
+   "tokens": 271,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.204-7",
+   "source": "FAR",
+   "title": "System for Award Management.",
+   "tokens": 997,
+   "maps_mentions": 6
+  },
+  {
+   "num": "52.204-8",
+   "source": "FAR",
+   "title": "Annual Representations and Certifications.",
+   "tokens": 2387,
+   "maps_mentions": 3
+  },
+  {
+   "num": "52.209-11",
+   "source": "FAR",
+   "title": "Representation by Corporations Regarding Delinquent Tax Liability or a Felony Conviction under any Federal Law.",
+   "tokens": 422,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.209-13",
+   "source": "FAR",
+   "title": "Violation of Arms Control Treaties or Agreements—Certification.",
+   "tokens": 1294,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.209-2",
+   "source": "FAR",
+   "title": "Prohibition on Contracting With Inverted Domestic Corporations—Representation.",
+   "tokens": 259,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.209-5",
+   "source": "FAR",
+   "title": "Certification Regarding Responsibility Matters.",
+   "tokens": 1335,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.209-6",
+   "source": "FAR",
+   "title": "Protecting the Government's Interest When Subcontracting With Contractors Debarred, Suspended, Proposed for Debarment, or Voluntarily Excluded.",
+   "tokens": 957,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.209-7",
+   "source": "FAR",
+   "title": "Information Regarding Responsibility Matters.",
+   "tokens": 822,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.209-9",
+   "source": "FAR",
+   "title": "Updates of Publicly Available Information Regarding Responsibility Matters.",
+   "tokens": 714,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.211-14",
+   "source": "FAR",
+   "title": "Notice of Priority Rating for National Defense, Emergency Preparedness, and Energy Program Use.",
+   "tokens": 216,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.211-15",
+   "source": "FAR",
+   "title": "Defense Priority and Allocation Requirements.",
+   "tokens": 160,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.211-17",
+   "source": "FAR",
+   "title": "Delivery of Excess Quantities.",
+   "tokens": 237,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.211-2",
+   "source": "FAR",
+   "title": "Availability of Defense Specifications, Standards, and Data Item Descriptions in the Acquisition Streamlining and Standardization Information System (ASSIST) website.",
+   "tokens": 201,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.211-5",
+   "source": "FAR",
+   "title": "Material Requirements.",
+   "tokens": 452,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.211-8",
+   "source": "FAR",
+   "title": "Time of Delivery.",
+   "tokens": 1039,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.212-3",
+   "source": "FAR",
+   "title": "Offeror Representations and Certifications—Commercial Products and Commercial Services.",
+   "tokens": 10220,
+   "maps_mentions": 4
+  },
+  {
+   "num": "52.213-1",
+   "source": "FAR",
+   "title": "Fast Payment Procedure.",
+   "tokens": 884,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.214-14",
+   "source": "FAR",
+   "title": "Place of Performance—Sealed Bidding.",
+   "tokens": 213,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.214-16",
+   "source": "FAR",
+   "title": "Minimum Bid Acceptance Period.",
+   "tokens": 256,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.214-7",
+   "source": "FAR",
+   "title": "Late submissions, modifications, and withdrawals of bids.",
+   "tokens": 620,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.215-1",
+   "source": "FAR",
+   "title": "Instructions to Offerors—Competitive Acquisition.",
+   "tokens": 2657,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.215-10",
+   "source": "FAR",
+   "title": "Price Reduction for Defective Certified Cost or Pricing Data.",
+   "tokens": 947,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.215-12",
+   "source": "FAR",
+   "title": "Subcontractor Certified Cost or Pricing Data.",
+   "tokens": 828,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.215-13",
+   "source": "FAR",
+   "title": "Subcontractor Certified Cost or Pricing Data—Modifications.",
+   "tokens": 966,
+   "maps_mentions": 2
+  },
+  {
+   "num": "52.215-14",
+   "source": "FAR",
+   "title": "Integrity of Unit Prices.",
+   "tokens": 411,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.215-15",
+   "source": "FAR",
+   "title": "Pension adjustments and asset reversions.",
+   "tokens": 492,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.215-16",
+   "source": "FAR",
+   "title": "Facilities Capital Cost of Money.",
+   "tokens": 180,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.215-18",
+   "source": "FAR",
+   "title": "Reversion or Adjustment of Plans for Postretirement Benefits (PRB) Other Than Pensions.",
+   "tokens": 299,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.215-19",
+   "source": "FAR",
+   "title": "Notification of Ownership Changes.",
+   "tokens": 308,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.215-2",
+   "source": "FAR",
+   "title": "Audit and Records—Negotiation.",
+   "tokens": 1638,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.215-20",
+   "source": "FAR",
+   "title": "Requirements for Certified Cost or Pricing Data and Data Other Than Certified Cost or Pricing Data.",
+   "tokens": 1210,
+   "maps_mentions": 2
+  },
+  {
+   "num": "52.215-21",
+   "source": "FAR",
+   "title": "Requirements for Certified Cost or Pricing Data and Data Other Than Certified Cost or Pricing Data—Modifications.",
+   "tokens": 1465,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.215-22",
+   "source": "FAR",
+   "title": "Limitations on Pass-Through Charges—Identification of Subcontract Effort.",
+   "tokens": 426,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.215-23",
+   "source": "FAR",
+   "title": "Limitations on Pass-Through Charges.",
+   "tokens": 1026,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.215-6",
+   "source": "FAR",
+   "title": "Place of Performance.",
+   "tokens": 188,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.215-8",
+   "source": "FAR",
+   "title": "Order of Precedence—Uniform Contract Format.",
+   "tokens": 120,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.216-1",
+   "source": "FAR",
+   "title": "Type of Contract.",
+   "tokens": 96,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.216-18",
+   "source": "FAR",
+   "title": "Ordering.",
+   "tokens": 305,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.216-19",
+   "source": "FAR",
+   "title": "Order Limitations.",
+   "tokens": 375,
+   "maps_mentions": 2
+  },
+  {
+   "num": "52.216-21",
+   "source": "FAR",
+   "title": "Requirements.",
+   "tokens": 1131,
+   "maps_mentions": 4
+  },
+  {
+   "num": "52.216-7",
+   "source": "FAR",
+   "title": "Allowable Cost and Payment.",
+   "tokens": 3572,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.217-8",
+   "source": "FAR",
+   "title": "Option To Extend Services.",
+   "tokens": 180,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.219-1",
+   "source": "FAR",
+   "title": "Small Business Program Representations.",
+   "tokens": 3032,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.219-2",
+   "source": "FAR",
+   "title": "Equal Low Bids.",
+   "tokens": 313,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.219-28",
+   "source": "FAR",
+   "title": "Postaward Small Business Program Rerepresentation.",
+   "tokens": 2428,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.219-8",
+   "source": "FAR",
+   "title": "Utilization of Small Business Concerns.",
+   "tokens": 1757,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.222-18",
+   "source": "FAR",
+   "title": "Certification Regarding Knowledge of Child Labor for Listed End Products.",
+   "tokens": 447,
+   "maps_mentions": 2
+  },
+  {
+   "num": "52.222-19",
+   "source": "FAR",
+   "title": "Child Labor—Cooperation with Authorities and Remedies.",
+   "tokens": 722,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.222-20",
+   "source": "FAR",
+   "title": "Contracts for Materials, Supplies, Articles, and Equipment.",
+   "tokens": 323,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.222-35",
+   "source": "FAR",
+   "title": "Equal Opportunity for Veterans.",
+   "tokens": 384,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.222-36",
+   "source": "FAR",
+   "title": "Equal Opportunity for Workers with Disabilities.",
+   "tokens": 336,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.222-37",
+   "source": "FAR",
+   "title": "Employment Reports on Veterans.",
+   "tokens": 726,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.222-38",
+   "source": "FAR",
+   "title": "Compliance with Veterans' Employment Reporting Requirements.",
+   "tokens": 172,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.222-40",
+   "source": "FAR",
+   "title": "Notification of Employee Rights Under the National Labor Relations Act.",
+   "tokens": 895,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.222-48",
+   "source": "FAR",
+   "title": "Exemption From Application of the Service Contract Labor Standards to Contracts for Maintenance, Calibration, or Repair of Certain Equipment—Certification.",
+   "tokens": 778,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.222-50",
+   "source": "FAR",
+   "title": "Combating Trafficking in Persons.",
+   "tokens": 4287,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.222-52",
+   "source": "FAR",
+   "title": "Exemption From Application of the Service Contract Labor Standards to Contracts for Certain Services—Certification.",
+   "tokens": 790,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.222-54",
+   "source": "FAR",
+   "title": "Employment Eligibility Verification.",
+   "tokens": 1829,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.223-1",
+   "source": "FAR",
+   "title": "Biobased Product Certification.",
+   "tokens": 197,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.223-2",
+   "source": "FAR",
+   "title": "Reporting of Biobased Products Under Service and Construction Contracts.",
+   "tokens": 380,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.223-3",
+   "source": "FAR",
+   "title": "Hazardous Material Identification and Material Safety Data.",
+   "tokens": 973,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.223-4",
+   "source": "FAR",
+   "title": "Recovered Material Certification.",
+   "tokens": 204,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.223-9",
+   "source": "FAR",
+   "title": "Estimate of Percentage of Recovered Material Content for EPA-Designated Items.",
+   "tokens": 472,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.225-1",
+   "source": "FAR",
+   "title": "Buy American—Supplies.",
+   "tokens": 1484,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.225-13",
+   "source": "FAR",
+   "title": "Restrictions on Certain Foreign Purchases.",
+   "tokens": 488,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.225-2",
+   "source": "FAR",
+   "title": "Buy American Certificate.",
+   "tokens": 488,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.225-20",
+   "source": "FAR",
+   "title": "Prohibition on Conducting Restricted Business Operations in Sudan—Certification.",
+   "tokens": 488,
+   "maps_mentions": 2
+  },
+  {
+   "num": "52.225-25",
+   "source": "FAR",
+   "title": "Prohibition on Contracting with Entities Engaging in Certain Activities or Transactions Relating to Iran—Representation and Certifications.",
+   "tokens": 860,
+   "maps_mentions": 2
+  },
+  {
+   "num": "52.225-3",
+   "source": "FAR",
+   "title": "Buy American—Free Trade Agreements—Israeli Trade Act.",
+   "tokens": 2810,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.225-4",
+   "source": "FAR",
+   "title": "Buy American—Free Trade Agreements—Israeli Trade Act Certificate.",
+   "tokens": 834,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.225-5",
+   "source": "FAR",
+   "title": "Trade Agreements.",
+   "tokens": 1726,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.225-6",
+   "source": "FAR",
+   "title": "Trade Agreements Certificate.",
+   "tokens": 338,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.226-2",
+   "source": "FAR",
+   "title": "Historically Black College or University and Minority Institution Representation.",
+   "tokens": 245,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.226-8",
+   "source": "FAR",
+   "title": "Encouraging Contractor Policies To Ban Text Messaging While Driving.",
+   "tokens": 542,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.227-1",
+   "source": "FAR",
+   "title": "Authorization and Consent.",
+   "tokens": 651,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.227-15",
+   "source": "FAR",
+   "title": "Representation of Limited Rights Data and Restricted Computer Software.",
+   "tokens": 396,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.227-2",
+   "source": "FAR",
+   "title": "Notice and Assistance Regarding Patent and Copyright Infringement.",
+   "tokens": 321,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.227-3",
+   "source": "FAR",
+   "title": "Patent Indemnity.",
+   "tokens": 688,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.227-6",
+   "source": "FAR",
+   "title": "Royalty Information.",
+   "tokens": 354,
+   "maps_mentions": 2
+  },
+  {
+   "num": "52.229-3",
+   "source": "FAR",
+   "title": "Federal, State, and Local Taxes.",
+   "tokens": 764,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.229-4",
+   "source": "FAR",
+   "title": "Federal, State, and Local Taxes (State and Local Adjustments).",
+   "tokens": 1017,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.232-1",
+   "source": "FAR",
+   "title": "Payments.",
+   "tokens": 217,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.232-11",
+   "source": "FAR",
+   "title": "Extras.",
+   "tokens": 140,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.232-17",
+   "source": "FAR",
+   "title": "Interest.",
+   "tokens": 597,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.232-23",
+   "source": "FAR",
+   "title": "Assignment of Claims.",
+   "tokens": 408,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.232-25",
+   "source": "FAR",
+   "title": "Prompt payment.",
+   "tokens": 2802,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.232-28",
+   "source": "FAR",
+   "title": "Invitation To Propose Performance-Based Payments.",
+   "tokens": 605,
+   "maps_mentions": 2
+  },
+  {
+   "num": "52.232-33",
+   "source": "FAR",
+   "title": "Payment by Electronic Funds Transfer—System for Award Management.",
+   "tokens": 1093,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.232-39",
+   "source": "FAR",
+   "title": "Unenforceability of Unauthorized Obligations.",
+   "tokens": 343,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.232-40",
+   "source": "FAR",
+   "title": "Providing Accelerated Payments to Small Business Subcontractors.",
+   "tokens": 290,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.232-8",
+   "source": "FAR",
+   "title": "Discounts for Prompt Payment.",
+   "tokens": 369,
+   "maps_mentions": 2
+  },
+  {
+   "num": "52.233-1",
+   "source": "FAR",
+   "title": "Disputes.",
+   "tokens": 1126,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.233-2",
+   "source": "FAR",
+   "title": "Service of Protest.",
+   "tokens": 189,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.233-3",
+   "source": "FAR",
+   "title": "Protest After Award.",
+   "tokens": 814,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.233-4",
+   "source": "FAR",
+   "title": "Applicable Law for Breach of Contract Claim.",
+   "tokens": 79,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.242-13",
+   "source": "FAR",
+   "title": "Bankruptcy.",
+   "tokens": 201,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.242-15",
+   "source": "FAR",
+   "title": "Stop-Work Order.",
+   "tokens": 723,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.242-17",
+   "source": "FAR",
+   "title": "Government Delay of Work.",
+   "tokens": 401,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.243-1",
+   "source": "FAR",
+   "title": "Changes—Fixed-Price.",
+   "tokens": 1165,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.244-2",
+   "source": "FAR",
+   "title": "Subcontracts.",
+   "tokens": 1347,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.244-6",
+   "source": "FAR",
+   "title": "Subcontracts for Commercial Products and Commercial Services.",
+   "tokens": 1656,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.245-1",
+   "source": "FAR",
+   "title": "Government Property.",
+   "tokens": 6611,
+   "maps_mentions": 3
+  },
+  {
+   "num": "52.245-9",
+   "source": "FAR",
+   "title": "Use and Charges.",
+   "tokens": 1314,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.246-11",
+   "source": "FAR",
+   "title": "Higher-Level Contract Quality Requirement.",
+   "tokens": 224,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.246-16",
+   "source": "FAR",
+   "title": "Responsibility for Supplies.",
+   "tokens": 308,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.246-2",
+   "source": "FAR",
+   "title": "Inspection of Supplies—Fixed-Price.",
+   "tokens": 2756,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.246-26",
+   "source": "FAR",
+   "title": "Reporting Nonconforming Items.",
+   "tokens": 1518,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.247-34",
+   "source": "FAR",
+   "title": "F.o.b. Destination.",
+   "tokens": 562,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.247-48",
+   "source": "FAR",
+   "title": "F.o.b. Destination—Evidence of Shipment.",
+   "tokens": 267,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.247-63",
+   "source": "FAR",
+   "title": "Preference for U.S.-Flag Air Carriers.",
+   "tokens": 600,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.247-68",
+   "source": "FAR",
+   "title": "Report of Shipment (REPSHIP).",
+   "tokens": 534,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.248-1",
+   "source": "FAR",
+   "title": "Value Engineering.",
+   "tokens": 4101,
+   "maps_mentions": 2
+  },
+  {
+   "num": "52.249-2",
+   "source": "FAR",
+   "title": "Termination for Convenience of the Government (Fixed-Price).",
+   "tokens": 3166,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.249-8",
+   "source": "FAR",
+   "title": "Default (Fixed-Price Supply and Service).",
+   "tokens": 1194,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.252-1",
+   "source": "FAR",
+   "title": "Solicitation Provisions Incorporated by Reference.",
+   "tokens": 190,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.252-2",
+   "source": "FAR",
+   "title": "Clauses Incorporated by Reference.",
+   "tokens": 123,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.252-5",
+   "source": "FAR",
+   "title": "Authorized Deviations in Provisions.",
+   "tokens": 244,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.252-6",
+   "source": "FAR",
+   "title": "Authorized Deviations in Clauses.",
+   "tokens": 249,
+   "maps_mentions": 1
+  },
+  {
+   "num": "52.253-1",
+   "source": "FAR",
+   "title": "Computer Generated Forms.",
+   "tokens": 248,
+   "maps_mentions": 1
+  },
+  {
+   "num": "6.302-1",
+   "source": "FAR",
+   "title": "Only one responsible source and no other supplies or services will satisfy agency requirements.",
+   "tokens": 1400,
+   "maps_mentions": 1
+  },
+  {
+   "num": "9.104",
+   "source": "FAR",
+   "title": "Standards.",
+   "tokens": 5,
+   "maps_mentions": 2
+  }
+ ],
+ "prescriptions": [
+  {
+   "num": "11.204",
+   "source": "FAR",
+   "title": "Solicitation provisions.",
+   "tokens": 373
+  },
+  {
+   "num": "11.302",
+   "source": "FAR",
+   "title": "Contract clause.",
+   "tokens": 141
+  },
+  {
+   "num": "11.404",
+   "source": "FAR",
+   "title": "Contract clauses.",
+   "tokens": 642
+  },
+  {
+   "num": "11.604",
+   "source": "FAR",
+   "title": "Solicitation provision and contract clause.",
+   "tokens": 194
+  },
+  {
+   "num": "11.703",
+   "source": "FAR",
+   "title": "Contract clauses.",
+   "tokens": 246
+  },
+  {
+   "num": "12.301",
+   "source": "FAR",
+   "title": "Solicitation provisions and contract clauses for the acquisition of commercial products and commercial services.",
+   "tokens": 1923
+  },
+  {
+   "num": "13.404",
+   "source": "FAR",
+   "title": "Contract clause.",
+   "tokens": 99
+  },
+  {
+   "num": "14.201-6",
+   "source": "FAR",
+   "title": "Solicitation provisions.",
+   "tokens": 1186
+  },
+  {
+   "num": "15.209",
+   "source": "FAR",
+   "title": "Solicitation provisions and contract clauses.",
+   "tokens": 920
+  },
+  {
+   "num": "16.105",
+   "source": "FAR",
+   "title": "Solicitation provision.",
+   "tokens": 101
+  },
+  {
+   "num": "16.307",
+   "source": "FAR",
+   "title": "Contract clauses.",
+   "tokens": 876
+  },
+  {
+   "num": "16.506",
+   "source": "FAR",
+   "title": "Solicitation provisions and contract clauses.",
+   "tokens": 987
+  },
+  {
+   "num": "17.208",
+   "source": "FAR",
+   "title": "Solicitation provisions and contract clauses.",
+   "tokens": 754
+  },
+  {
+   "num": "19.309",
+   "source": "FAR",
+   "title": "Solicitation provisions and contract clauses.",
+   "tokens": 585
+  },
+  {
+   "num": "19.708",
+   "source": "FAR",
+   "title": "Contract clauses.",
+   "tokens": 883
+  },
+  {
+   "num": "2.201",
+   "source": "FAR",
+   "title": "Contract clause.",
+   "tokens": 153
+  },
+  {
+   "num": "203.171-4",
+   "source": "DFARS",
+   "title": "Solicitation provision and contract clause.",
+   "tokens": 185
+  },
+  {
+   "num": "203.570-3",
+   "source": "DFARS",
+   "title": "Contract clause.",
+   "tokens": 128
+  },
+  {
+   "num": "203.970",
+   "source": "DFARS",
+   "title": "Contract clause.",
+   "tokens": 106
+  },
+  {
+   "num": "204.1202",
+   "source": "DFARS",
+   "title": "Solicitation provision and contract clause.",
+   "tokens": 692
+  },
+  {
+   "num": "204.2105",
+   "source": "DFARS",
+   "title": "Solicitation provisions and contract clause.",
+   "tokens": 317
+  },
+  {
+   "num": "204.404-70",
+   "source": "DFARS",
+   "title": "Additional contract clauses.",
+   "tokens": 135
+  },
+  {
+   "num": "204.7304",
+   "source": "DFARS",
+   "title": "Solicitation provisions and contract clauses.",
+   "tokens": 509
+  },
+  {
+   "num": "204.7403",
+   "source": "DFARS",
+   "title": "Contract clauses.",
+   "tokens": 225
+  },
+  {
+   "num": "205.470",
+   "source": "DFARS",
+   "title": "Contract clause.",
+   "tokens": 123
+  },
+  {
+   "num": "209.104-70",
+   "source": "DFARS",
+   "title": "Solicitation provision.",
+   "tokens": 108
+  },
+  {
+   "num": "209.409",
+   "source": "DFARS",
+   "title": "Contract clause.",
+   "tokens": 110
+  },
+  {
+   "num": "211.274-5",
+   "source": "DFARS",
+   "title": "Contract clauses.",
+   "tokens": 481
+  },
+  {
+   "num": "215.408",
+   "source": "DFARS",
+   "title": "Solicitation provisions and contract clauses.",
+   "tokens": 1373
+  },
+  {
+   "num": "216.203-4",
+   "source": "DFARS",
+   "title": "Contract clauses.",
+   "tokens": 922
+  },
+  {
+   "num": "217.7303",
+   "source": "DFARS",
+   "title": "Solicitation provision.",
+   "tokens": 236
+  },
+  {
+   "num": "22.1006",
+   "source": "FAR",
+   "title": "Solicitation provisions and contract clauses.",
+   "tokens": 1873
+  },
+  {
+   "num": "22.1310",
+   "source": "FAR",
+   "title": "Solicitation provision and contract clauses.",
+   "tokens": 399
+  },
+  {
+   "num": "22.1505",
+   "source": "FAR",
+   "title": "Solicitation provision and contract clause.",
+   "tokens": 383
+  },
+  {
+   "num": "22.1605",
+   "source": "FAR",
+   "title": "Contract clause.",
+   "tokens": 238
+  },
+  {
+   "num": "22.1705",
+   "source": "FAR",
+   "title": "Solicitation provision and contract clause.",
+   "tokens": 277
+  },
+  {
+   "num": "22.1803",
+   "source": "FAR",
+   "title": "Contract clause.",
+   "tokens": 291
+  },
+  {
+   "num": "22.610",
+   "source": "FAR",
+   "title": "Contract clause.",
+   "tokens": 112
+  },
+  {
+   "num": "222.7405",
+   "source": "DFARS",
+   "title": "Contract clause.",
+   "tokens": 244
+  },
+  {
+   "num": "223.304",
+   "source": "DFARS",
+   "title": "Contract clauses.",
+   "tokens": 80
+  },
+  {
+   "num": "225.1101",
+   "source": "DFARS",
+   "title": "Acquisition of supplies.",
+   "tokens": 3135
+  },
+  {
+   "num": "225.1103",
+   "source": "DFARS",
+   "title": "Other provisions and clauses.",
+   "tokens": 445
+  },
+  {
+   "num": "225.7002-3",
+   "source": "DFARS",
+   "title": "Contract clauses.",
+   "tokens": 380
+  },
+  {
+   "num": "225.7011-3",
+   "source": "DFARS",
+   "title": "Contract clause.",
+   "tokens": 152
+  },
+  {
+   "num": "225.7018-5",
+   "source": "DFARS",
+   "title": "Contract clause.",
+   "tokens": 155
+  },
+  {
+   "num": "225.7020-5",
+   "source": "DFARS",
+   "title": "Solicitation provision and contract clause.",
+   "tokens": 202
+  },
+  {
+   "num": "225.7102-4",
+   "source": "DFARS",
+   "title": "Contract clause.",
+   "tokens": 135
+  },
+  {
+   "num": "225.7605",
+   "source": "DFARS",
+   "title": "Solicitation provision.",
+   "tokens": 208
+  },
+  {
+   "num": "225.771-5",
+   "source": "DFARS",
+   "title": "Solicitation provision.",
+   "tokens": 168
+  },
+  {
+   "num": "225.772-5",
+   "source": "DFARS",
+   "title": "Solicitation provision and contract clauses.",
+   "tokens": 258
+  },
+  {
+   "num": "225.7901-4",
+   "source": "DFARS",
+   "title": "Contract clause.",
+   "tokens": 33
+  },
+  {
+   "num": "226.104",
+   "source": "DFARS",
+   "title": "Contract clause.",
+   "tokens": 176
+  },
+  {
+   "num": "226.7203",
+   "source": "DFARS",
+   "title": "Solicitation provision.",
+   "tokens": 171
+  },
+  {
+   "num": "227.7102-4",
+   "source": "DFARS",
+   "title": "Contract clauses.",
+   "tokens": 438
+  },
+  {
+   "num": "227.7103-3",
+   "source": "DFARS",
+   "title": "Early identification of technical data to be furnished to the Government with restrictions on use, reproduction, or disclosure.",
+   "tokens": 295
+  },
+  {
+   "num": "227.7103-6",
+   "source": "DFARS",
+   "title": "Contract clauses.",
+   "tokens": 934
+  },
+  {
+   "num": "227.7103-8",
+   "source": "DFARS",
+   "title": "Deferred delivery and deferred ordering of technical data.",
+   "tokens": 358
+  },
+  {
+   "num": "227.7104-4",
+   "source": "DFARS",
+   "title": "Solicitation provisions and contract clauses.",
+   "tokens": 619
+  },
+  {
+   "num": "227.7203-3",
+   "source": "DFARS",
+   "title": "Early identification of computer software or computer software documentation to be furnished to the Government with restrictions on use, reproduction, or disclosure.",
+   "tokens": 228
+  },
+  {
+   "num": "227.7203-6",
+   "source": "DFARS",
+   "title": "Solicitation provisions and contract clauses.",
+   "tokens": 738
+  },
+  {
+   "num": "229.402-70",
+   "source": "DFARS",
+   "title": "Additional provisions and clauses.",
+   "tokens": 1024
+  },
+  {
+   "num": "23.109",
+   "source": "FAR",
+   "title": "Solicitation provisions and contract clauses.",
+   "tokens": 1013
+  },
+  {
+   "num": "23.304",
+   "source": "FAR",
+   "title": "Contract clauses.",
+   "tokens": 286
+  },
+  {
+   "num": "231.100-70",
+   "source": "DFARS",
+   "title": "Contract clause.",
+   "tokens": 90
+  },
+  {
+   "num": "232.1005-70",
+   "source": "DFARS",
+   "title": "Solicitation provisions and contract clauses.",
+   "tokens": 292
+  },
+  {
+   "num": "232.7004",
+   "source": "DFARS",
+   "title": "Contract clauses.",
+   "tokens": 263
+  },
+  {
+   "num": "232.7102",
+   "source": "DFARS",
+   "title": "Contract clause.",
+   "tokens": 176
+  },
+  {
+   "num": "243.205-70",
+   "source": "DFARS",
+   "title": "Pricing of contract modifications.",
+   "tokens": 78
+  },
+  {
+   "num": "243.205-71",
+   "source": "DFARS",
+   "title": "Requests for equitable adjustment.",
+   "tokens": 148
+  },
+  {
+   "num": "244.403",
+   "source": "DFARS",
+   "title": "Contract clause.",
+   "tokens": 165
+  },
+  {
+   "num": "245.107",
+   "source": "DFARS",
+   "title": "Contract clauses.",
+   "tokens": 407
+  },
+  {
+   "num": "247.574",
+   "source": "DFARS",
+   "title": "Solicitation provisions and contract clauses.",
+   "tokens": 653
+  },
+  {
+   "num": "25.1101",
+   "source": "FAR",
+   "title": "Acquisition of supplies.",
+   "tokens": 1309
+  },
+  {
+   "num": "25.1103",
+   "source": "FAR",
+   "title": "Other provisions and clauses.",
+   "tokens": 653
+  },
+  {
+   "num": "26.304",
+   "source": "FAR",
+   "title": "Solicitation provision.",
+   "tokens": 126
+  },
+  {
+   "num": "26.605",
+   "source": "FAR",
+   "title": "Contract clause.",
+   "tokens": 176
+  },
+  {
+   "num": "27.201-2",
+   "source": "FAR",
+   "title": "Contract clauses.",
+   "tokens": 777
+  },
+  {
+   "num": "27.202-5",
+   "source": "FAR",
+   "title": "Solicitation provisions and contract clause.",
+   "tokens": 344
+  },
+  {
+   "num": "27.409",
+   "source": "FAR",
+   "title": "Solicitation provisions and contract clauses",
+   "tokens": 2095
+  },
+  {
+   "num": "29.401-3",
+   "source": "FAR",
+   "title": "Federal, State, and local taxes.",
+   "tokens": 219
+  },
+  {
+   "num": "3.103-1",
+   "source": "FAR",
+   "title": "Solicitation provision.",
+   "tokens": 194
+  },
+  {
+   "num": "3.104-9",
+   "source": "FAR",
+   "title": "Contract clauses.",
+   "tokens": 133
+  },
+  {
+   "num": "3.202",
+   "source": "FAR",
+   "title": "Contract clause.",
+   "tokens": 85
+  },
+  {
+   "num": "3.404",
+   "source": "FAR",
+   "title": "Contract clause.",
+   "tokens": 92
+  },
+  {
+   "num": "3.502-3",
+   "source": "FAR",
+   "title": "Contract clause.",
+   "tokens": 136
+  },
+  {
+   "num": "3.503-2",
+   "source": "FAR",
+   "title": "Contract clause.",
+   "tokens": 119
+  },
+  {
+   "num": "3.808",
+   "source": "FAR",
+   "title": "Solicitation provision and contract clause.",
+   "tokens": 168
+  },
+  {
+   "num": "3.909-3",
+   "source": "FAR",
+   "title": "Solicitation provision and contract clause.",
+   "tokens": 274
+  },
+  {
+   "num": "32.009-2",
+   "source": "FAR",
+   "title": "Contract clause.",
+   "tokens": 66
+  },
+  {
+   "num": "32.1005",
+   "source": "FAR",
+   "title": "Solicitation provision and contract clause.",
+   "tokens": 155
+  },
+  {
+   "num": "32.111",
+   "source": "FAR",
+   "title": "Contract clauses for noncommercial purchases.",
+   "tokens": 788
+  },
+  {
+   "num": "32.1110",
+   "source": "FAR",
+   "title": "Solicitation provision and contract clauses.",
+   "tokens": 1179
+  },
+  {
+   "num": "32.611",
+   "source": "FAR",
+   "title": "Contract clause.",
+   "tokens": 194
+  },
+  {
+   "num": "32.706-3",
+   "source": "FAR",
+   "title": "Clause for unenforceability of unauthorized obligations.",
+   "tokens": 69
+  },
+  {
+   "num": "32.806",
+   "source": "FAR",
+   "title": "Contract clauses.",
+   "tokens": 295
+  },
+  {
+   "num": "32.908",
+   "source": "FAR",
+   "title": "Contract clauses.",
+   "tokens": 664
+  },
+  {
+   "num": "33.106",
+   "source": "FAR",
+   "title": "Solicitation provision and contract clause.",
+   "tokens": 179
+  },
+  {
+   "num": "33.215",
+   "source": "FAR",
+   "title": "Contract clauses.",
+   "tokens": 213
+  },
+  {
+   "num": "4.1008",
+   "source": "FAR",
+   "title": "Solicitation provision.",
+   "tokens": 62
+  },
+  {
+   "num": "4.1105",
+   "source": "FAR",
+   "title": "Solicitation provision and contract clauses.",
+   "tokens": 179
+  },
+  {
+   "num": "4.1202",
+   "source": "FAR",
+   "title": "Solicitation provision and contract clause.",
+   "tokens": 937
+  },
+  {
+   "num": "4.1403",
+   "source": "FAR",
+   "title": "Contract clause.",
+   "tokens": 187
+  },
+  {
+   "num": "4.1804",
+   "source": "FAR",
+   "title": "Solicitation provisions and contract clause.",
+   "tokens": 289
+  },
+  {
+   "num": "4.2004",
+   "source": "FAR",
+   "title": "Contract clause.",
+   "tokens": 128
+  },
+  {
+   "num": "4.2105",
+   "source": "FAR",
+   "title": "Solicitation provisions and contract clause.",
+   "tokens": 231
+  },
+  {
+   "num": "4.2203",
+   "source": "FAR",
+   "title": "Contract clause.",
+   "tokens": 89
+  },
+  {
+   "num": "4.2306",
+   "source": "FAR",
+   "title": "Solicitation provision and contract clauses.",
+   "tokens": 521
+  },
+  {
+   "num": "4.607",
+   "source": "FAR",
+   "title": "Solicitation provisions and contract clause.",
+   "tokens": 267
+  },
+  {
+   "num": "4.905",
+   "source": "FAR",
+   "title": "Solicitation provision.",
+   "tokens": 165
+  },
+  {
+   "num": "42.1305",
+   "source": "FAR",
+   "title": "Contract clauses.",
+   "tokens": 334
+  },
+  {
+   "num": "42.903",
+   "source": "FAR",
+   "title": "Solicitation provision and contract clause.",
+   "tokens": 108
+  },
+  {
+   "num": "43.205",
+   "source": "FAR",
+   "title": "Contract clauses.",
+   "tokens": 727
+  },
+  {
+   "num": "44.204",
+   "source": "FAR",
+   "title": "Contract clauses.",
+   "tokens": 419
+  },
+  {
+   "num": "44.403",
+   "source": "FAR",
+   "title": "Contract clause.",
+   "tokens": 166
+  },
+  {
+   "num": "45.107",
+   "source": "FAR",
+   "title": "Contract clauses.",
+   "tokens": 447
+  },
+  {
+   "num": "46.302",
+   "source": "FAR",
+   "title": "Fixed-price supply contracts.",
+   "tokens": 192
+  },
+  {
+   "num": "46.311",
+   "source": "FAR",
+   "title": "Higher-level contract quality requirement.",
+   "tokens": 102
+  },
+  {
+   "num": "46.316",
+   "source": "FAR",
+   "title": "Responsibility for supplies.",
+   "tokens": 146
+  },
+  {
+   "num": "46.317",
+   "source": "FAR",
+   "title": "Reporting nonconforming items.",
+   "tokens": 467
+  },
+  {
+   "num": "47.208-2",
+   "source": "FAR",
+   "title": "Contract clause.",
+   "tokens": 100
+  },
+  {
+   "num": "47.303-6",
+   "source": "FAR",
+   "title": "F.o.b. destination.",
+   "tokens": 567
+  },
+  {
+   "num": "47.305-4",
+   "source": "FAR",
+   "title": "F.o.b. destination solicitations.",
+   "tokens": 140
+  },
+  {
+   "num": "47.405",
+   "source": "FAR",
+   "title": "Contract clauses.",
+   "tokens": 220
+  },
+  {
+   "num": "48.201",
+   "source": "FAR",
+   "title": "Clauses for supply or service contracts.",
+   "tokens": 1181
+  },
+  {
+   "num": "49.502",
+   "source": "FAR",
+   "title": "Termination for convenience of the Government.",
+   "tokens": 1235
+  },
+  {
+   "num": "49.504",
+   "source": "FAR",
+   "title": "Termination of fixed-price contracts for default.",
+   "tokens": 480
+  },
+  {
+   "num": "52.107",
+   "source": "FAR",
+   "title": "Provisions and clauses prescribed in subpart 52.1.",
+   "tokens": 478
+  },
+  {
+   "num": "9.104-7",
+   "source": "FAR",
+   "title": "Solicitation provisions and contract clauses.",
+   "tokens": 532
+  },
+  {
+   "num": "9.108-5",
+   "source": "FAR",
+   "title": "Solicitation provision and contract clause.",
+   "tokens": 150
+  },
+  {
+   "num": "9.109-5",
+   "source": "FAR",
+   "title": "Solicitation provision.",
+   "tokens": 117
+  },
+  {
+   "num": "9.409",
+   "source": "FAR",
+   "title": "Contract clause.",
+   "tokens": 183
+  }
+ ],
+ "reranked_selected": [
+  {
+   "num": "46.203",
+   "source": "FAR",
+   "title": "Criteria for use of contract quality requirements.",
+   "rerank_score": 7.4769,
+   "tokens": 322,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "46.203"
+  },
+  {
+   "num": "52.213-4",
+   "source": "FAR",
+   "title": "Terms and Conditions—Simplified Acquisitions (Other Than Commercial Products and Commercial Services).",
+   "rerank_score": 6.6921,
+   "tokens": 3930,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.204-23"
+  },
+  {
+   "num": "52.212-5",
+   "source": "FAR",
+   "title": "Contract Terms and Conditions Required To Implement Statutes or Executive Orders—Commercial Products and Commercial Services.",
+   "rerank_score": 6.487,
+   "tokens": 7663,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.204-23"
+  },
+  {
+   "num": "47.305-3",
+   "source": "FAR",
+   "title": "F.o.b. origin solicitations.",
+   "rerank_score": 6.4477,
+   "tokens": 905,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.247-48"
+  },
+  {
+   "num": "11.601",
+   "source": "FAR",
+   "title": "Definitions.",
+   "rerank_score": 6.4147,
+   "tokens": 254,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.211-14"
+  },
+  {
+   "num": "47.305-6",
+   "source": "FAR",
+   "title": "Shipments to ports and air terminals.",
+   "rerank_score": 6.3902,
+   "tokens": 1486,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.247-48"
+  },
+  {
+   "num": "216.307",
+   "source": "DFARS",
+   "title": "Contract clauses.",
+   "rerank_score": 6.3744,
+   "tokens": 209,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "252.203-7002"
+  },
+  {
+   "num": "203.909-3",
+   "source": "DFARS",
+   "title": "Solicitation provision and contract clause.",
+   "rerank_score": 6.2984,
+   "tokens": 111,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.203-19"
+  },
+  {
+   "num": "47.305-5",
+   "source": "FAR",
+   "title": "Destination unknown.",
+   "rerank_score": 6.1952,
+   "tokens": 293,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.247-48"
+  },
+  {
+   "num": "212.371",
+   "source": "DFARS",
+   "title": "Inapplicability of certain provisions and clauses to contracts for the acquisition of commercially available off-the-shelf items.",
+   "rerank_score": 6.1891,
+   "tokens": 433,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.211-14"
+  },
+  {
+   "num": "4.2201",
+   "source": "FAR",
+   "title": "Definitions.",
+   "rerank_score": 6.0329,
+   "tokens": 253,
+   "best_query_kind": "maps_section_window",
+   "best_query_anchor": "MAPS@122000"
+  },
+  {
+   "num": "4.2102",
+   "source": "FAR",
+   "title": "Prohibition.",
+   "rerank_score": 5.9983,
+   "tokens": 694,
+   "best_query_kind": "maps_section_window",
+   "best_query_anchor": "MAPS@204000"
+  },
+  {
+   "num": "19.301-3",
+   "source": "FAR",
+   "title": "Rerepresentation by a contractor that represented itself as other than a small business concern.",
+   "rerank_score": 5.9956,
+   "tokens": 125,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "19.301-2"
+  },
+  {
+   "num": "9.203",
+   "source": "FAR",
+   "title": "QPL's, QML's, and QBL's.",
+   "rerank_score": 5.9312,
+   "tokens": 468,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.211-2"
+  },
+  {
+   "num": "227.7203-11",
+   "source": "DFARS",
+   "title": "Contractor procedures and records.",
+   "rerank_score": 5.846,
+   "tokens": 240,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "252.227-7019"
+  },
+  {
+   "num": "47.303-9",
+   "source": "FAR",
+   "title": "F.o.b. vessel, port of shipment.",
+   "rerank_score": 5.8295,
+   "tokens": 292,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.247-48"
+  },
+  {
+   "num": "227.7103-15",
+   "source": "DFARS",
+   "title": "Subcontractor rights in technical data.",
+   "rerank_score": 5.8211,
+   "tokens": 540,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "252.227-7037"
+  },
+  {
+   "num": "18.109",
+   "source": "FAR",
+   "title": "Priorities and allocations.",
+   "rerank_score": 5.813,
+   "tokens": 72,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.211-14"
+  },
+  {
+   "num": "52.247-38",
+   "source": "FAR",
+   "title": "F.o.b. Inland Carrier, Point of Exportation.",
+   "rerank_score": 5.6225,
+   "tokens": 354,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.247-48"
+  },
+  {
+   "num": "204.7303",
+   "source": "DFARS",
+   "title": "Procedures.",
+   "rerank_score": 5.6133,
+   "tokens": 252,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "252.204-7019"
+  },
+  {
+   "num": "52.247-35",
+   "source": "FAR",
+   "title": "F.o.b. Destination, Within Consignee's Premises.",
+   "rerank_score": 5.5777,
+   "tokens": 275,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.211-8"
+  },
+  {
+   "num": "204.7302",
+   "source": "DFARS",
+   "title": "Policy.",
+   "rerank_score": 5.5718,
+   "tokens": 807,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.211-14"
+  },
+  {
+   "num": "252.211-7002",
+   "source": "DFARS",
+   "title": "Availability for examination of specifications, standards, plans, drawings, data item descriptions, and other pertinent documents.",
+   "rerank_score": 5.5272,
+   "tokens": 152,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.211-2"
+  },
+  {
+   "num": "9.109-4",
+   "source": "FAR",
+   "title": "Certification by the offeror.",
+   "rerank_score": 5.5085,
+   "tokens": 570,
+   "best_query_kind": "maps_section_window",
+   "best_query_anchor": "MAPS@198000"
+  },
+  {
+   "num": "227.7009-1",
+   "source": "DFARS",
+   "title": "Required clauses.",
+   "rerank_score": 5.4824,
+   "tokens": 146,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.232-23"
+  },
+  {
+   "num": "27.201-1",
+   "source": "FAR",
+   "title": "General.",
+   "rerank_score": 5.4744,
+   "tokens": 278,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.227-2"
+  },
+  {
+   "num": "11.603",
+   "source": "FAR",
+   "title": "Procedures.",
+   "rerank_score": 5.4718,
+   "tokens": 611,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.211-14"
+  },
+  {
+   "num": "13.006",
+   "source": "FAR",
+   "title": "Inapplicable provisions and clauses.",
+   "rerank_score": 5.4657,
+   "tokens": 322,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.203-6"
+  },
+  {
+   "num": "47.305-16",
+   "source": "FAR",
+   "title": "Shipping characteristics.",
+   "rerank_score": 5.4371,
+   "tokens": 476,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.211-8"
+  },
+  {
+   "num": "227.7203-15",
+   "source": "DFARS",
+   "title": "Subcontractor rights in computer software or computer software documentation.",
+   "rerank_score": 5.4309,
+   "tokens": 517,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "252.227-7019"
+  },
+  {
+   "num": "206.302-1",
+   "source": "DFARS",
+   "title": "Only one responsible source and no other supplies or services will satisfy agency requirements.",
+   "rerank_score": 5.3502,
+   "tokens": 553,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "6.302-1"
+  },
+  {
+   "num": "227.7102-3",
+   "source": "DFARS",
+   "title": "Government right to review, verify, challenge, and validate asserted restrictions.",
+   "rerank_score": 5.3332,
+   "tokens": 120,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "252.227-7037"
+  },
+  {
+   "num": "39.101",
+   "source": "FAR",
+   "title": "Policy.",
+   "rerank_score": 5.3275,
+   "tokens": 976,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.211-14"
+  },
+  {
+   "num": "15.403-4",
+   "source": "FAR",
+   "title": "Requiring certified cost or pricing data (10 U.S.C. chapter 271 and 41 U.S.C. chapter 35).",
+   "rerank_score": 5.3172,
+   "tokens": 1176,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.215-12"
+  },
+  {
+   "num": "14.304",
+   "source": "FAR",
+   "title": "Submission, modification, and withdrawal of bids.",
+   "rerank_score": 5.3159,
+   "tokens": 804,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.214-7"
+  },
+  {
+   "num": "201.105-3",
+   "source": "DFARS",
+   "title": "Copies.",
+   "rerank_score": 5.3,
+   "tokens": 65,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.204-16"
+  },
+  {
+   "num": "52.247-37",
+   "source": "FAR",
+   "title": "F.o.b. Vessel, Port of Shipment.",
+   "rerank_score": 5.2042,
+   "tokens": 299,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.211-8"
+  },
+  {
+   "num": "232.806",
+   "source": "DFARS",
+   "title": "Contract clauses.",
+   "rerank_score": 5.1949,
+   "tokens": 118,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.232-23"
+  },
+  {
+   "num": "227.7104-2",
+   "source": "DFARS",
+   "title": "Rights in SBIR or STTR data.",
+   "rerank_score": 5.186,
+   "tokens": 796,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "252.227-7014"
+  },
+  {
+   "num": "252.215-7004",
+   "source": "DFARS",
+   "title": "Requirement for Submission of Data Other Than Certified Cost or Pricing Data—Modifications-Canadian Commercial Corporation.",
+   "rerank_score": 5.1448,
+   "tokens": 308,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.215-21"
+  },
+  {
+   "num": "217.207",
+   "source": "DFARS",
+   "title": "Exercise of options.",
+   "rerank_score": 5.1414,
+   "tokens": 326,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.204-16"
+  },
+  {
+   "num": "11.201",
+   "source": "FAR",
+   "title": "Identification and availability of specifications.",
+   "rerank_score": 5.1273,
+   "tokens": 895,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.211-2"
+  },
+  {
+   "num": "4.2103",
+   "source": "FAR",
+   "title": "Procedures.",
+   "rerank_score": 5.0875,
+   "tokens": 607,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.204-25"
+  },
+  {
+   "num": "52.247-59",
+   "source": "FAR",
+   "title": "F.o.b. Origin—Carload and Truckload Shipments.",
+   "rerank_score": 5.0865,
+   "tokens": 361,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.211-8"
+  },
+  {
+   "num": "11.202",
+   "source": "FAR",
+   "title": "Maintenance of standardization documents.",
+   "rerank_score": 5.0447,
+   "tokens": 186,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.211-2"
+  },
+  {
+   "num": "212.301",
+   "source": "DFARS",
+   "title": "Solicitation provisions and contract clauses for the acquisition of commercial products and commercial services.",
+   "rerank_score": 4.9603,
+   "tokens": 7959,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.215-16"
+  },
+  {
+   "num": "15.403-3",
+   "source": "FAR",
+   "title": "Requiring data other than certified cost or pricing data.",
+   "rerank_score": 4.9521,
+   "tokens": 1156,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.215-20"
+  },
+  {
+   "num": "52.247-51",
+   "source": "FAR",
+   "title": "Evaluation of Export Offers.",
+   "rerank_score": 4.9402,
+   "tokens": 1671,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.211-8"
+  },
+  {
+   "num": "22.1504",
+   "source": "FAR",
+   "title": "Violations and remedies.",
+   "rerank_score": 4.9351,
+   "tokens": 353,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.222-18"
+  },
+  {
+   "num": "4.2202",
+   "source": "FAR",
+   "title": "Prohibition.",
+   "rerank_score": 4.9074,
+   "tokens": 176,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.204-27"
+  },
+  {
+   "num": "204.2103",
+   "source": "DFARS",
+   "title": "Procedures.",
+   "rerank_score": 4.8892,
+   "tokens": 571,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.204-25"
+  },
+  {
+   "num": "4.2101",
+   "source": "FAR",
+   "title": "Definitions.",
+   "rerank_score": 4.8779,
+   "tokens": 788,
+   "best_query_kind": "maps_section_window",
+   "best_query_anchor": "MAPS@118000"
+  },
+  {
+   "num": "252.215-7008",
+   "source": "DFARS",
+   "title": "Only One Offer.",
+   "rerank_score": 4.8679,
+   "tokens": 644,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.215-20"
+  },
+  {
+   "num": "42.202",
+   "source": "FAR",
+   "title": "Assignment of contract administration.",
+   "rerank_score": 4.8485,
+   "tokens": 736,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "42.302"
+  },
+  {
+   "num": "22.1003-4",
+   "source": "FAR",
+   "title": "Administrative limitations, variations, tolerances, and exemptions.",
+   "rerank_score": 4.8466,
+   "tokens": 3166,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.223-9"
+  },
+  {
+   "num": "215.403-1",
+   "source": "DFARS",
+   "title": "Prohibition on obtaining certified cost or pricing data (10 U.S.C. chapter 271 and 41 U.S.C. chapter 35).",
+   "rerank_score": 4.8329,
+   "tokens": 867,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.215-20"
+  },
+  {
+   "num": "252.239-7018",
+   "source": "DFARS",
+   "title": "Supply Chain Risk.",
+   "rerank_score": 4.8159,
+   "tokens": 565,
+   "best_query_kind": "maps_section_window",
+   "best_query_anchor": "MAPS@122000"
+  },
+  {
+   "num": "19.301-2",
+   "source": "FAR",
+   "title": "Rerepresentation by a contractor that represented its status as a small business concern.",
+   "rerank_score": 4.8123,
+   "tokens": 1267,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "19.301-2"
+  },
+  {
+   "num": "22.1302",
+   "source": "FAR",
+   "title": "Policy.",
+   "rerank_score": 4.8082,
+   "tokens": 374,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.222-38"
+  },
+  {
+   "num": "211.204",
+   "source": "DFARS",
+   "title": "Solicitation provisions and contract clauses.",
+   "rerank_score": 4.752,
+   "tokens": 100,
+   "best_query_kind": "per_clause",
+   "best_query_anchor": "52.211-2"
+  }
+ ]
+}

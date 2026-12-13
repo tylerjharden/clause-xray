@@ -1,0 +1,43 @@
+{
+ "SPE4AX25R0015_RFP": {
+  "title": "DLA Aviation SPE4AX-25-R-0015 Air Force GEN IV IPV, RFP dated 21 April 2025",
+  "opportunity_url": "https://sam.gov/opp/e6bd5c2d469b415f896f559a21c9e329/view",
+  "download_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/6eb1a83b2aa14c1b9844065ed3550849/download",
+  "pdf_sha256": "4d88d1c4fffc3be9c5504c95c735b50694bc97e88757cca0931de6445ed73fa3",
+  "txt_sha256": "7cafee1f9165fd887c7fac906cf9e5176976ca7af6e2371f4ce11a1eb548c8d6",
+  "extraction": "pdftotext (poppler) default mode",
+  "chars": 452966,
+  "o200k_tokens": 103704,
+  "distinct_clause_numbers_52_252": 221,
+  "far_52": 139,
+  "dfars_252": 82,
+  "clause_numbers_resolving_to_ecfr_2026_12_10_section": 189,
+  "distinct_numeric_refs_any": 260,
+  "numeric_refs_resolving": 212,
+  "section_L": true,
+  "section_M": true,
+  "class_deviation_mentions": 6
+ },
+ "W912CH25R0097_Solicitation": {
+  "title": "Army ACC W912CH-25-R-0097 DD Auxiliary Power Units, solicitation posted 2025-11-05",
+  "opportunity_url": "https://sam.gov/opp/56af2e1a354a44228db1e5c8daf9575a/view",
+  "download_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/7f0a06168fb34dee85f6ec465edb15eb/download",
+  "pdf_sha256": "cb4c95c34df31af70723fa899c3d66f6c3efe9ecfe93610dae2d11b5042425ab",
+  "txt_sha256": "c87c7610db09916722ff1e53b24c902fde97ca70425bc1e7404c283e34a63524",
+  "extraction": "pdftotext (poppler) default mode",
+  "chars": 263610,
+  "o200k_tokens": 61598,
+  "distinct_clause_numbers_52_252": 222,
+  "far_52": 149,
+  "dfars_252": 73,
+  "clause_numbers_resolving_to_ecfr_2026_12_10_section": 219,
+  "distinct_numeric_refs_any": 260,
+  "numeric_refs_resolving": 249,
+  "section_L": true,
+  "section_M": true,
+  "class_deviation_mentions": 23
+ },
+ "selected_primary": "W912CH25R0097_Solicitation",
+ "alternate": "SPE4AX25R0015_RFP",
+ "selection_reason": "W912CH-25-R-0097: 219/222 cited 52/252 clause numbers resolve to an eCFR 2026-12-10 section, 23 DEVIATION mentions, Sections L and M present, posted 2025-11-05 (more recent, lower pretraining-exposure risk). SPE4AX25R0015 is size-matched to MAPS (103.7K tokens) but uses zero-padded numbers (e.g. 52.212-04), so 32 of 221 do not resolve without normalization."
+}
