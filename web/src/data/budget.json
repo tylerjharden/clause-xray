@@ -1,0 +1,7 @@
+{
+  "window_tokens": 4000000,
+  "far_tokens": 1400000,
+  "dfars_tokens": 700000,
+  "solicitation_tokens": 105000,
+  "note": "Headroom is the window minus the three loads. Rounded labels 2.20M and 1.80M are not these integers."
+}
