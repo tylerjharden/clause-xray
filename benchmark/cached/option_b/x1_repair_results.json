@@ -1,0 +1,460 @@
+[
+ {
+  "run": "full_context_maps_run_1",
+  "category": "class_deviations_non_ecfr",
+  "index": 0,
+  "field": "maps_quote",
+  "declared_source": "MAPS",
+  "before_any": "lenient",
+  "nums": [
+   "52.204-8",
+   "52.204-8"
+  ],
+  "context_label": "MAPS solicitation W15P7T-26-R-A006 Amend 0013 (windows around the cited clause numbers)",
+  "context_o200k": 1242,
+  "prompt_o200k_local": 1608,
+  "old_quote": "Annual Representations and Certifications (MAR 2025)(DEVIATION 2025-O0003 and 2025-O0004)",
+  "new_quote": "Annual Representations and Certifications (MAR 2025)(DEVIATION 2025-O0003 and 2025O0004)",
+  "strict_in_context": true,
+  "usage": {
+   "prompt_tokens": 1748,
+   "completion_tokens": 446,
+   "reasoning_tokens": 411,
+   "cached_tokens": 0,
+   "total_tokens": 2194
+  },
+  "latency_s": 5.45,
+  "finish_reason": "stop",
+  "http_ok": true,
+  "attempts": [
+   {
+    "attempt": 1,
+    "http_status": 200,
+    "latency_s": 5.45,
+    "finish_reason": "stop"
+   }
+  ]
+ },
+ {
+  "run": "full_context_maps_run_1",
+  "category": "class_deviations_non_ecfr",
+  "index": 8,
+  "field": "ecfr_quote",
+  "declared_source": "ECFR",
+  "before_any": "no",
+  "nums": [
+   "252.215-7010",
+   "252.215-7010"
+  ],
+  "context_label": "DFARS section(s) 252.215-7010 (eCFR 2026-12-10)",
+  "context_o200k": 4201,
+  "prompt_o200k_local": 4554,
+  "old_quote": "Requirements for Certified Cost or Pricing Data and Data Other Than Certified Cost or Pricing Data (MAY 2024)",
+  "new_quote": "Requirements for Certified Cost or Pricing Data and Data Other Than Certified Cost or Pricing DataâBasic (MAY 2024)",
+  "strict_in_context": true,
+  "usage": {
+   "prompt_tokens": 4604,
+   "completion_tokens": 2421,
+   "reasoning_tokens": 2390,
+   "cached_tokens": 0,
+   "total_tokens": 7025
+  },
+  "latency_s": 44.88,
+  "finish_reason": "stop",
+  "http_ok": true,
+  "attempts": [
+   {
+    "attempt": 1,
+    "http_status": 200,
+    "latency_s": 44.88,
+    "finish_reason": "stop"
+   }
+  ]
+ },
+ {
+  "run": "full_context_maps_run_1",
+  "category": "flowdown_matrix",
+  "index": 11,
+  "field": "quote",
+  "declared_source": "DFARS",
+  "before_any": "lenient",
+  "nums": [
+   "252.204-7021"
+  ],
+  "context_label": "DFARS section(s) 252.204-7021 (eCFR 2026-12-10)",
+  "context_o200k": 1846,
+  "prompt_o200k_local": 2209,
+  "old_quote": "Insert the substance of this clause, including this paragraph (f) and excluding paragraph (e)(1), in subcontracts and other contractual instruments, including those for the acquisition of commercial products or commercial services, excluding commercially available off-the-shelf items, if the subcontract or other contractual instrument will contain a requirement to process, store, or transmit FCI or CUI",
+  "new_quote": "Insert the substance of this clause, including this paragraph (f) and excluding paragraph (e)(1), in subcontracts and other contractual instruments, including those for the acquisition of commercial products and commercial services, excluding commercially available off-the-shelf items, if the subcontract or other contractual instrument will contain a requirement to process, store, or transmit FCI or CUI",
+  "strict_in_context": true,
+  "usage": {
+   "prompt_tokens": 2346,
+   "completion_tokens": 564,
+   "reasoning_tokens": 485,
+   "cached_tokens": 0,
+   "total_tokens": 2910
+  },
+  "latency_s": 4.11,
+  "finish_reason": "stop",
+  "http_ok": true,
+  "attempts": [
+   {
+    "attempt": 1,
+    "http_status": 200,
+    "latency_s": 4.11,
+    "finish_reason": "stop"
+   }
+  ]
+ },
+ {
+  "run": "full_context_maps_run_2",
+  "category": "flowdown_matrix",
+  "index": 12,
+  "field": "quote",
+  "declared_source": "FAR",
+  "before_any": "no",
+  "nums": [
+   "52.247-64"
+  ],
+  "context_label": "FAR section(s) 52.247-64 (eCFR 2026-12-10)",
+  "context_o200k": 1588,
+  "prompt_o200k_local": 1908,
+  "old_quote": "The Contractor shall include the substance of this clause, including this paragraph (d), in all subcontracts or purchase orders under this contract, except those described in paragraph (e)(4).",
+  "new_quote": "The Contractor shall insert the substance of this clause, including this paragraph (d), in all subcontracts or purchase orders under this contract, except those described in paragraph (e)(4).",
+  "strict_in_context": true,
+  "usage": {
+   "prompt_tokens": 1963,
+   "completion_tokens": 270,
+   "reasoning_tokens": 227,
+   "cached_tokens": 0,
+   "total_tokens": 2233
+  },
+  "latency_s": 4.2,
+  "finish_reason": "stop",
+  "http_ok": true,
+  "attempts": [
+   {
+    "attempt": 1,
+    "http_status": 200,
+    "latency_s": 4.2,
+    "finish_reason": "stop"
+   }
+  ]
+ },
+ {
+  "run": "full_context_maps_run_3",
+  "category": "class_deviations_non_ecfr",
+  "index": 8,
+  "field": "maps_quote",
+  "declared_source": "MAPS",
+  "before_any": "lenient",
+  "nums": [
+   "252.227-7990",
+   "252.227-7015"
+  ],
+  "context_label": "MAPS solicitation W15P7T-26-R-A006 Amend 0013 (windows around the cited clause numbers)",
+  "context_o200k": 1790,
+  "prompt_o200k_local": 2115,
+  "old_quote": "Technical Data--Commercial Products and Commercial Services. (DEVIATION 2026-O0036)",
+  "new_quote": "Technical Data--Commercial\nProducts and Commercial\nServices. (DEVIATION 2026O0036)",
+  "strict_in_context": true,
+  "usage": {
+   "prompt_tokens": 2304,
+   "completion_tokens": 436,
+   "reasoning_tokens": 408,
+   "cached_tokens": 0,
+   "total_tokens": 2740
+  },
+  "latency_s": 6.92,
+  "finish_reason": "stop",
+  "http_ok": true,
+  "attempts": [
+   {
+    "attempt": 1,
+    "http_status": 200,
+    "latency_s": 6.92,
+    "finish_reason": "stop"
+   }
+  ]
+ },
+ {
+  "run": "full_context_maps_run_3",
+  "category": "class_deviations_non_ecfr",
+  "index": 14,
+  "field": "maps_quote",
+  "declared_source": "MAPS",
+  "before_any": "lenient",
+  "nums": [
+   "52.244-6",
+   "52.244-6"
+  ],
+  "context_label": "MAPS solicitation W15P7T-26-R-A006 Amend 0013 (windows around the cited clause numbers)",
+  "context_o200k": 3219,
+  "prompt_o200k_local": 3602,
+  "old_quote": "Subcontracts for Commercial Products and Commercial Services. (DEVIATION 2025-O0003)",
+  "new_quote": "Subcontracts for Commercial\nProducts and Commercial\nServices. (DEVIATION 2025O0003)",
+  "strict_in_context": true,
+  "usage": {
+   "prompt_tokens": 3753,
+   "completion_tokens": 2203,
+   "reasoning_tokens": 2173,
+   "cached_tokens": 0,
+   "total_tokens": 5956
+  },
+  "latency_s": 37.24,
+  "finish_reason": "stop",
+  "http_ok": true,
+  "attempts": [
+   {
+    "attempt": 1,
+    "http_status": 200,
+    "latency_s": 37.24,
+    "finish_reason": "stop"
+   }
+  ]
+ },
+ {
+  "run": "full_context_maps_run_3",
+  "category": "flowdown_matrix",
+  "index": 25,
+  "field": "quote",
+  "declared_source": "DFARS",
+  "before_any": "lenient",
+  "nums": [
+   "252.204-7021"
+  ],
+  "context_label": "DFARS section(s) 252.204-7021 (eCFR 2026-12-10)",
+  "context_o200k": 1846,
+  "prompt_o200k_local": 2210,
+  "old_quote": "Insert the substance of this clause, including this paragraph (f) and excluding paragraph (e)(1), in subcontracts and other contractual instruments, including those for the acquisition of commercial products or commercial services, excluding commercially available off-the-shelf items, if the subcontract or other contractual instrument will contain a requirement to process, store, or transmit FCI or CUI; and",
+  "new_quote": "Insert the substance of this clause, including this paragraph (f) and excluding paragraph (e)(1), in subcontracts and other contractual instruments, including those for the acquisition of commercial products and commercial services, excluding commercially available off-the-shelf items, if the subcontract or other contractual instrument will contain a requirement to process, store, or transmit FCI or CUI; and",
+  "strict_in_context": true,
+  "usage": {
+   "prompt_tokens": 2278,
+   "completion_tokens": 418,
+   "reasoning_tokens": 337,
+   "cached_tokens": 0,
+   "total_tokens": 2696
+  },
+  "latency_s": 8.09,
+  "finish_reason": "stop",
+  "http_ok": true,
+  "attempts": [
+   {
+    "attempt": 1,
+    "http_status": 200,
+    "latency_s": 8.09,
+    "finish_reason": "stop"
+   }
+  ]
+ },
+ {
+  "run": "full_context_maps_run_3",
+  "category": "silent_ibr_traps",
+  "index": 5,
+  "field": "quote",
+  "declared_source": "DFARS",
+  "before_any": "lenient",
+  "nums": [
+   "252.227-7997"
+  ],
+  "context_label": "MAPS solicitation W15P7T-26-R-A006 Amend 0013 (windows around the cited clause numbers; fallback after declared-source pass returned null)",
+  "context_o200k": 1707,
+  "prompt_o200k_local": 1990,
+  "old_quote": "252.227-7997 Validation of Asserted Restrictions. (DEVIATION 2026-O0036)",
+  "new_quote": "252.227-7997\n\nValidation of Asserted\nRestrictions. (DEVIATION 2026-O0036)",
+  "strict_in_context": false,
+  "usage": {
+   "prompt_tokens": 2174,
+   "completion_tokens": 605,
+   "reasoning_tokens": 572,
+   "cached_tokens": 0,
+   "total_tokens": 2779
+  },
+  "latency_s": 10.39,
+  "finish_reason": "stop",
+  "http_ok": true,
+  "attempts": [
+   {
+    "attempt": 1,
+    "http_status": 200,
+    "latency_s": 0.46,
+    "finish_reason": "stop"
+   }
+  ],
+  "first_pass": {
+   "context_label": "DFARS section(s)  (eCFR 2026-12-10)",
+   "context_o200k": 0,
+   "prompt_o200k_local": 268,
+   "new_quote": null,
+   "strict_in_context": false,
+   "usage": {
+    "prompt_tokens": 377,
+    "completion_tokens": 22,
+    "reasoning_tokens": 15,
+    "cached_tokens": 0,
+    "total_tokens": 399
+   },
+   "latency_s": 0.46
+  },
+  "fallback_maps": true
+ },
+ {
+  "run": "full_context_maps_run_3",
+  "category": "silent_ibr_traps",
+  "index": 7,
+  "field": "quote",
+  "declared_source": "DFARS",
+  "before_any": "no",
+  "nums": [
+   "252.247-7023"
+  ],
+  "context_label": "MAPS solicitation W15P7T-26-R-A006 Amend 0013 (windows around the cited clause numbers; fallback after declared-source pass returned null)",
+  "context_o200k": 1637,
+  "prompt_o200k_local": 1926,
+  "old_quote": "252.247-7023 Transportation of Supplies by Sea. 2024-10",
+  "new_quote": "252.247-7023\n\nTransportation of Supplies by\n\n2024-10\n\n\fW15P7T26RA0060013\nPage 54 of 234\n\nSea.",
+  "strict_in_context": true,
+  "usage": {
+   "prompt_tokens": 2091,
+   "completion_tokens": 2889,
+   "reasoning_tokens": 2839,
+   "cached_tokens": 0,
+   "total_tokens": 4980
+  },
+  "latency_s": 29.47,
+  "finish_reason": "stop",
+  "http_ok": true,
+  "attempts": [
+   {
+    "attempt": 1,
+    "http_status": 200,
+    "latency_s": 23.9,
+    "finish_reason": "stop"
+   }
+  ],
+  "first_pass": {
+   "context_label": "DFARS section(s) 252.247-7023 (eCFR 2026-12-10)",
+   "context_o200k": 4911,
+   "prompt_o200k_local": 5190,
+   "new_quote": null,
+   "strict_in_context": false,
+   "usage": {
+    "prompt_tokens": 5322,
+    "completion_tokens": 2149,
+    "reasoning_tokens": 2142,
+    "cached_tokens": 0,
+    "total_tokens": 7471
+   },
+   "latency_s": 23.9
+  },
+  "fallback_maps": true
+ },
+ {
+  "run": "fair_rag_maps_run_1",
+  "category": "class_deviations_non_ecfr",
+  "index": 0,
+  "field": "maps_quote",
+  "declared_source": "MAPS",
+  "before_any": "lenient",
+  "nums": [
+   "52.204-8",
+   "52.204-8"
+  ],
+  "context_label": "MAPS solicitation W15P7T-26-R-A006 Amend 0013 (windows around the cited clause numbers)",
+  "context_o200k": 1242,
+  "prompt_o200k_local": 1612,
+  "old_quote": "Annual Representations and Certifications (MAR 2025)(DEVIATION 2025-O0003 and 2025-O0004)",
+  "new_quote": "Annual Representations and Certifications (MAR 2025)(DEVIATION 2025-O0003 and 2025O0004)",
+  "strict_in_context": true,
+  "usage": {
+   "prompt_tokens": 1681,
+   "completion_tokens": 448,
+   "reasoning_tokens": 413,
+   "cached_tokens": 0,
+   "total_tokens": 2129
+  },
+  "latency_s": 11.57,
+  "finish_reason": "stop",
+  "http_ok": true,
+  "attempts": [
+   {
+    "attempt": 1,
+    "http_status": 200,
+    "latency_s": 11.57,
+    "finish_reason": "stop"
+   }
+  ]
+ },
+ {
+  "run": "fair_rag_maps_run_1",
+  "category": "flowdown_matrix",
+  "index": 19,
+  "field": "quote",
+  "declared_source": "DFARS",
+  "before_any": "lenient",
+  "nums": [
+   "252.204-7021"
+  ],
+  "context_label": "DFARS section(s) 252.204-7021 (eCFR 2026-12-10)",
+  "context_o200k": 1846,
+  "prompt_o200k_local": 2217,
+  "old_quote": "Insert the substance of this clause, including this paragraph (f) and excluding paragraph (e)(1), in subcontracts and other contractual instruments, including those for the acquisition of commercial products or commercial services, excluding commercially available off-the-shelf items, if the subcontract or other contractual instrument will contain a requirement to process, store, or transmit FCI or CUI; and",
+  "new_quote": "Insert the substance of this clause, including this paragraph (f) and excluding paragraph (e)(1), in subcontracts and other contractual instruments, including those for the acquisition of commercial products and commercial services, excluding commercially available off-the-shelf items, if the subcontract or other contractual instrument will contain a requirement to process, store, or transmit FCI or CUI; and",
+  "strict_in_context": true,
+  "usage": {
+   "prompt_tokens": 2354,
+   "completion_tokens": 228,
+   "reasoning_tokens": 147,
+   "cached_tokens": 0,
+   "total_tokens": 2582
+  },
+  "latency_s": 3.6,
+  "finish_reason": "stop",
+  "http_ok": true,
+  "attempts": [
+   {
+    "attempt": 1,
+    "http_status": 200,
+    "latency_s": 3.6,
+    "finish_reason": "stop"
+   }
+  ]
+ },
+ {
+  "run": "fair_rag_maps_run_2",
+  "category": "cross_clause_conflicts",
+  "index": 4,
+  "field": "reg_quote",
+  "declared_source": "FAR",
+  "before_any": "no",
+  "nums": [
+   "52.219-28",
+   "52.219-28"
+  ],
+  "context_label": "FAR section(s) 52.219-28 (eCFR 2026-12-10)",
+  "context_o200k": 2428,
+  "prompt_o200k_local": 2884,
+  "old_quote": "(h)(1) The Contractor represents that it â¡ is, â¡ is not a small business concern under NAICS Code __________ assigned to contract number __________.",
+  "new_quote": "substitute the following paragraph (h)(1) for paragraph (h)(1) of the basic clause:",
+  "strict_in_context": true,
+  "usage": {
+   "prompt_tokens": 3031,
+   "completion_tokens": 1804,
+   "reasoning_tokens": 1776,
+   "cached_tokens": 0,
+   "total_tokens": 4835
+  },
+  "latency_s": 15.92,
+  "finish_reason": "stop",
+  "http_ok": true,
+  "attempts": [
+   {
+    "attempt": 1,
+    "http_status": 200,
+    "latency_s": 15.92,
+    "finish_reason": "stop"
+   }
+  ]
+ }
+]

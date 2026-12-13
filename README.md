@@ -133,6 +133,98 @@ clause-xray benchmark-view
 
 Repeat `run` with `--run 2` and `--run 3` for each arm. The cached files in `benchmark/cached/` are the committed results; `benchmark-view` reads them and refuses to write the page data if a count disagrees with the summary.
 
+## Option B follow-up (December 2026)
+
+Every call below sent `reasoning_effort="high"` explicitly with `max_tokens=64000`; the earlier n=3 runs relied on the default. All calls streamed to HTTP 200 and finish reason `stop`. Quote rates exclude null quotes; the null rate is shown separately.
+
+### X1. Quote court and extractive repair (MAPS)
+
+The quote court checks each quote first against the source the model declared, then against every source (FAR, DFARS, solicitation). Quotes that fail both are sent to a small extractive repair call that sees only the cited clause text and must copy a span verbatim.
+
+| Arm | Quotes | Null rate | Declared strict | Any-source strict | Any-source lenient | After repair, strict |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Full Context (n=3) | 227 | 2.6% | 88.2% | 95.9% | 98.6% | 99.6% |
+| Fair RAG (n=3) | 248 | 0.0% | 96.8% | 98.8% | 99.6% | 100.0% |
+| Original Full Context (legacy n=1) | 155 | 2.6% | 69.5% | 71.5% | 88.1% | - |
+| Naive BM25 k=20 (legacy n=1) | 57 | 19.3% | 100.0% | 100.0% | 100.0% | - |
+| Naive BM25 k=100 (legacy n=1) | 63 | 3.2% | 98.4% | 98.4% | 98.4% | - |
+
+Repair: 12 targets, 14 calls, 36,026 prompt, 14,903 completion and 14,335 reasoning tokens; 11 repaired quotes are strict substrings of the cited text, 1 are not, 0 returned null.
+
+### X2. Naive BM25 under the same prompt (MAPS, n=3)
+
+| Arm | Prompt tokens | True conflicts | Notes | Findings | Strict / lenient quotes | Null rate |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Full Context | 2,214,239 | 3.00 | 9.33 | 56.33 | 95.9% / 98.6% | 2.6% |
+| Fair RAG | 523,660 | 7.00 | 8.00 | 61.67 | 98.8% / 99.6% | 0.0% |
+| Naive BM25 k=20 | 23,602 | 1.00 | 7.33 | 28.33 | 95.5% / 100.0% | 15.2% |
+| Naive BM25 k=100 | 84,139 | 1.33 | 7.67 | 50.33 | 91.6% / 98.2% | 14.8% |
+
+The legacy single runs (earlier prompt, kept for reference):
+
+| Legacy arm (n=1) | Prompt tokens | True conflicts | Findings | Strict / lenient quotes |
+| --- | ---: | ---: | ---: | ---: |
+| Original Full Context | 2,214,150 | 9.00 | 111.00 | 71.5% / 88.1% |
+| Naive BM25 k=20 | 23,506 | 2.00 | 43.00 | 100.0% / 100.0% |
+| Naive BM25 k=100 | 96,565 | 3.00 | 47.00 | 98.4% / 98.4% |
+
+### X3. Held-out solicitation (W912CH-25-R-0097, n=3 per arm)
+
+A public Army solicitation outside the MAPS work; the prompt contains no MAPS-specific strings. Fair RAG v2 adds a cross-reference walk, prescription siblings, a FAR and DFARS supplement mirror, and a UCF Section L/M to Part 15 rule on top of the v1 retrieval, under a 150,000-token extra budget: 434 sections (380,839 regulation tokens) grew to 717 sections (530,834 tokens). The solicitation text is not committed; the manifest records its SAM.gov notice and SHA-256.
+
+| Arm | Prompt tokens | Scorer-verified conflicts | Findings | Declared strict | Any-source strict / lenient | Null rate | Latency |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Full Context | 2,170,745 | 3.67 | 55.33 | 81.2% | 84.9% / 90.1% | 4.5% | 655 s |
+| Fair RAG v2 | 597,208 | 2.67 | 52.67 | 93.3% | 93.3% / 98.9% | 5.3% | 563 s |
+
+| Fair RAG v2 vs Full Context | By clause number | By finding class |
+| --- | ---: | ---: |
+| Union Jaccard | 0.530 | 0.646 |
+| Consensus Jaccard | 0.444 | 0.606 |
+| Full Context consensus in Fair RAG v2 union | 89.2% | 89.3% |
+| Fair RAG v2 consensus in Full Context union | 82.9% | 92.0% |
+
+Several held-out quotes that fail the strict check join a clause number to its title or date, which the extracted solicitation text puts on separate lines; the court still counts them as failures.
+
+### X5. Planted gold set (MAPS with 20 planted defects, n=3 per arm)
+
+ `benchmark/planted_gold.py plant` deterministically plants 20 unambiguous defects into an in-memory copy of the MAPS text and checks the input SHA-256; five each of edition-date mismatches, threshold contradictions against the regulation, flowdown waivers, and deviations inconsistent with the clause. `benchmark/cached/option_b/x5/gold.json` records each defect id, clause, type, planted snippet, and regulation citation. A finding matches a defect when it cites the defect clause and contains the planted marker. Intervals are exact 95% Clopper-Pearson.
+
+| Arm | Mean recall | Pooled recall (95% CI) | Union recall (95% CI) | Consensus ≥2/3 recall (95% CI) | Anchored precision, pooled | Mean recall incl. notes | Any-source strict quotes |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Full Context | 46.7% | 46.7% [33.7%, 60.0%] | 55.0% [31.5%, 76.9%] | 50.0% [27.2%, 72.8%] | 36/74 (48.6%) | 50.0% | 95.8% |
+| Fair RAG v2 | 45.0% | 45.0% [32.1%, 58.4%] | 50.0% [27.2%, 72.8%] | 50.0% [27.2%, 72.8%] | 30/84 (35.7%) | 61.7% | 98.4% |
+
+| Arm | Run | Recall (95% CI) | Edition date | Threshold | Flowdown | Deviation |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Full Context | 1 | 45.0% [23.1%, 68.5%] | 0/5 | 4/5 | 5/5 | 0/5 |
+| Full Context | 2 | 55.0% [31.5%, 76.9%] | 0/5 | 5/5 | 5/5 | 1/5 |
+| Full Context | 3 | 40.0% [19.1%, 63.9%] | 0/5 | 4/5 | 4/5 | 0/5 |
+| Fair RAG v2 | 1 | 40.0% [19.1%, 63.9%] | 0/5 | 4/5 | 4/5 | 0/5 |
+| Fair RAG v2 | 2 | 45.0% [23.1%, 68.5%] | 0/5 | 5/5 | 4/5 | 0/5 |
+| Fair RAG v2 | 3 | 50.0% [27.2%, 72.8%] | 0/5 | 5/5 | 5/5 | 0/5 |
+
+The same scorer on the unplanted MAPS runs finds 0 of 20, so the markers do not occur in ordinary output.
+
+The primary recall ignores the model's notes array, as fixed before the runs. Some runs describe a planted deviation conflict only as a note; the notes-inclusive column counts those. No run in either arm flagged a planted edition-date mismatch.
+
+### Reproduce Option B
+
+```bash
+python benchmark/retrieval_v2.py --far FAR.txt --dfars DFARS.txt --maps SOLICITATION.txt --v1 retrieval.json --out retrieval_v2.json
+python benchmark/xray_run.py --far FAR.txt --dfars DFARS.txt --sol SOLICITATION.txt --sol-label "..." --tag heldout --arm full --run 1 --out runs/heldout_full_run_1.json
+python benchmark/xray_run.py --far FAR.txt --dfars DFARS.txt --sol SOLICITATION.txt --sol-label "..." --tag heldout --arm fair_v2 --run 1 --v1 retrieval.json --v2 retrieval_v2.json --out runs/heldout_fair_v2_run_1.json
+python benchmark/planted_gold.py plant --far FAR.txt --dfars DFARS.txt --maps MAPS.txt --out-text PLANTED.txt --out-gold gold.json
+python benchmark/planted_gold.py score --gold gold.json --arm full_context=runs/planted_full_run_1.json,... --out gold_score.json
+python benchmark/quote_court.py --far FAR.txt --dfars DFARS.txt --maps SOLICITATION.txt --run full1=runs/heldout_full_run_1.json --out quote_court.json
+python benchmark/option_b_report.py --far FAR.txt --dfars DFARS.txt --maps MAPS.txt --heldout SOLICITATION.txt --planted PLANTED.txt --cached benchmark/cached --out benchmark/cached/option_b/summary.json
+clause-xray benchmark-view
+```
+
+### Deploy
+
+ `wrangler.toml` describes the Worker (static export in `web/out` served through the `ASSETS` binding, plus `POST /api/analyze`). Credentials come from `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` in the environment; none are stored here. Run `scripts/deploy-worker.sh`.
+
 ### Local rule engine on the constructed exhibit
 
 Five alternating runs. Latency is the scorer plus the engine, not a model call. Index text tokens are the stored section text that reader saw, not the 2,205,000 planning load and not the 2,214,150 live prompt.
