@@ -1,0 +1,667 @@
+{
+ "benchmark": "planted",
+ "arm": "full",
+ "run": 1,
+ "model": "subq-savant-1.4",
+ "temperature": 1,
+ "max_tokens": 64000,
+ "reasoning_effort": "high",
+ "prompt": "generic v2",
+ "prompt_chars": 10258389,
+ "prompt_o200k_tokens_local": 2204853,
+ "started_at_utc": "2026-12-13T18:33:14+00:00",
+ "calls": [
+  {
+   "ok": true,
+   "finish_reason": "stop",
+   "usage": {
+    "prompt_tokens": 2215005,
+    "completion_tokens": 44439,
+    "reasoning_tokens": 34360,
+    "cached_tokens": 2214912,
+    "total_tokens": 2259444
+   },
+   "latency_s": 473.61,
+   "attempts": [
+    {
+     "attempt": 1,
+     "http_status": 200,
+     "latency_s": 473.61,
+     "finish_reason": "stop"
+    }
+   ]
+  }
+ ],
+ "finish_reason": "stop",
+ "response_id": "chatcmpl-mxm6mbxi_av11fc",
+ "usage": {
+  "prompt_tokens": 2215005,
+  "completion_tokens": 44439,
+  "reasoning_tokens": 34360,
+  "cached_tokens": 2214912,
+  "total_tokens": 2259444
+ },
+ "latency_s": 473.61,
+ "reasoning_present": true,
+ "content": "{\"cross_clause_conflicts\":[{\"id\":\"C1\",\"solicitation_clauses\":[\"252.204-7012 (Deviation 2024-O0013 Revision 1)\",\"H.15.1\"],\"reg_clause\":\"252.204-7012(a) and (c)(1)(ii)\",\"reg_source\":\"DFARS\",\"solicitation_quote\":\"Under DFARS 252.204-7012, the Contractor shall report a cyber incident to DoD within 30 calendar days of discovery.\",\"reg_quote\":\"Rapidly report means within 72 hours of discovery of any cyber incident.\",\"why_conflict\":\"The clause requires rapid reporting, defined as 72 hours from discovery, and directs the report to https://dibnet.dod.mil; H.15.1 gives 30 calendar days, i.e., a ten-fold extension, and omits the media-preservation (90 days) and malicious-software submission obligations.\",\"resolution_precedence\":\"The contract incorporates 252.204-7012 with Deviation 2024-O0013 Revision 1 whose deviated text is not reproduced; absent a published deviation altering the 72-hour standard, the DFARS clause controls over Section H. Although FAR 52.215-8(a) (in Section I) gives the Schedule precedence, a Schedule entry cannot relax a DFARS requirement without a formal deviation (FAR subpart 1.4). Confirm the deviation text.\"},{\"id\":\"C2\",\"solicitation_clauses\":[\"52.219-14 (Deviation 2026-O0038)\",\"52.219-14 (Deviation 2021-O0008)\",\"H.12.1\"],\"reg_clause\":\"52.219-14(e)(1); FAR 19.505(b)(1)(i)\",\"reg_source\":\"FAR\",\"solicitation_quote\":\"For orders for services set aside for small business, the Contractor will not pay more than 85 percent of the amount paid by the Government for contract performance to subcontractors that are not similarly situated entities (FAR 52.219-14).\",\"reg_quote\":\"Services (except construction), it will not pay more than 50 percent of the amount paid by the Government for contract performance to subcontractors that are not similarly situated entities.\",\"why_conflict\":\"H.12.1 applies the 85 percent figure, which is the general-construction limitation in 52.219-14(e)(3), to service orders; the clause in Section I applies 50 percent to services. The two statements cannot both govern the same order.\",\"resolution_precedence\":\"The clause at 52.219-14 governs: although FAR 52.215-8(a) gives the Schedule precedence, the 50 percent services limitation implements 15 U.S.C. 657s and FAR 19.505(b)(1)(i), and H.12.1 cannot change it without a lawful deviation. The contracting officer should correct H.12.1.\"},{\"id\":\"C3\",\"solicitation_clauses\":[\"H.3.1\",\"52.232-25 (via 52.213-4)\"],\"reg_clause\":\"52.232-25(a)(1)(i); FAR 32.904(b)\",\"reg_source\":\"FAR\",\"solicitation_quote\":\"Notwithstanding FAR 52.232-25, the due date for making invoice payments is the 60th day after the designated billing office receives a proper invoice.\",\"reg_quote\":\"The 30th day after the designated billing office receives a proper invoice from the Contractor (except as provided in paragraph (a)(1)(ii) of this clause).\",\"why_conflict\":\"The Prompt Payment due date for invoice payments is 30 days after a proper invoice (or acceptance, if later); H.3.1 doubles it to 60 days and expressly overrides the clause. FAR 32.903 permits agencies to prescribe shorter, not longer, periods, and any longer constructive-acceptance period must be justified and documented (FAR 32.904(b)(1)(ii)(B)(4)).\",\"resolution_precedence\":\"FAR 52.232-25 and FAR 32.904 control; the 'Notwithstanding' language is ineffective without an authorized deviation under FAR subpart 1.4, and H.3.1 contains no documented justification.\"},{\"id\":\"C4\",\"solicitation_clauses\":[\"52.204-27\",\"H.7.1\"],\"reg_clause\":\"52.204-27(c)\",\"reg_source\":\"FAR\",\"solicitation_quote\":\"Covered Application Flowdown. FAR 52.204-27 is not required in subcontracts for the acquisition of commercial products or commercial services.\",\"reg_quote\":\"The Contractor shall insert the substance of this clause, including this paragraph (c), in all subcontracts, including subcontracts for the acquisition of commercial products or commercial services.\",\"why_conflict\":\"The clause mandates flowdown to all subcontracts, expressly including commercial subcontracts; H.7.1 removes that obligation for commercial subcontracts.\",\"resolution_precedence\":\"The FAR clause controls: the clause is required by statute (section 102 of Division R of Pub. L. 117-328) and Section H cannot narrow a statutory flowdown without a deviation; FAR 52.215-8 precedence cannot be used to defeat a law-based clause requirement.\"},{\"id\":\"C5\",\"solicitation_clauses\":[\"52.204-25\",\"H.6.1\"],\"reg_clause\":\"52.204-25(e)\",\"reg_source\":\"FAR\",\"solicitation_quote\":\"Covered Telecommunications. FAR 52.204-25 applies to the prime Contractor only and shall not be inserted in subcontracts.\",\"reg_quote\":\"The Contractor shall insert the substance of this clause, including this paragraph (e) and excluding paragraph (b)(2), in all subcontracts and other contractual instruments, including subcontracts for the acquisition of commercial products or commercial services.\",\"why_conflict\":\"The clause requires flowdown (excluding paragraph (b)(2)) in all subcontracts; H.6.1 prohibits insertion altogether.\",\"resolution_precedence\":\"The FAR clause controls because it implements section 889 of Pub. L. 115-232; Section H cannot waive a statutory flowdown absent a deviation (FAR subpart 1.4).\"},{\"id\":\"C6\",\"solicitation_clauses\":[\"52.204-21\",\"H.13.1\"],\"reg_clause\":\"52.204-21(c)\",\"reg_source\":\"FAR\",\"solicitation_quote\":\"Basic Safeguarding Flowdown. The Contractor is not required to include FAR 52.204-21 in subcontracts under this contract.\",\"reg_quote\":\"The Contractor shall include the substance of this clause, including this paragraph (c), in subcontracts under this contract (including subcontracts for the acquisition of commercial products or commercial services, other than commercially available off-the-shelf items), in which the subcontractor may have Federal contract information residing in or transiting through its information system.\",\"why_conflict\":\"The clause requires flowdown whenever a subcontractor may hold Federal contract information; H.13.1 eliminates it for all subcontracts.\",\"resolution_precedence\":\"The FAR clause controls; a solicitation provision cannot unilaterally remove a required flowdown, and no deviation is cited for H.13.1.\"},{\"id\":\"C7\",\"solicitation_clauses\":[\"52.203-17\",\"H.16.1\"],\"reg_clause\":\"52.203-17(c)\",\"reg_source\":\"FAR\",\"solicitation_quote\":\"Whistleblower Rights Flowdown. The Contractor shall not insert FAR 52.203-17 in any subcontract under this contract.\",\"reg_quote\":\"The Contractor shall insert the substance of this clause, including this paragraph (c), in all subcontracts.\",\"why_conflict\":\"The clause requires flowdown to all subcontracts; H.16.1 forbids it. Note that 52.203-17 itself is listed as applicable in Section I.\",\"resolution_precedence\":\"The FAR clause controls because it implements 41 U.S.C. 4712; Section H cannot override it without a deviation, and an internal inconsistency in the solicitation is resolved in favor of the required clause.\"},{\"id\":\"C8\",\"solicitation_clauses\":[\"52.222-50\",\"H.9.1\"],\"reg_clause\":\"52.222-50(i)(1)\",\"reg_source\":\"FAR\",\"solicitation_quote\":\"Trafficking in Persons. The Contractor need not include FAR 52.222-50 in subcontracts or in contracts with agents.\",\"reg_quote\":\"The Contractor shall include the substance of this clause, including this paragraph (i), in all subcontracts and in all contracts with agents.\",\"why_conflict\":\"The clause mandates flowdown to all subcontracts and to contracts with agents; H.9.1 releases the contractor from both.\",\"resolution_precedence\":\"The FAR clause controls because it implements 22 U.S.C. chapter 78 and E.O. 13627; a Schedule note cannot waive it absent a deviation (FAR subpart 1.4).\"},{\"id\":\"C9\",\"solicitation_clauses\":[\"52.222-54\",\"H.10.1\"],\"reg_clause\":\"52.222-54(e)(2)\",\"reg_source\":\"FAR\",\"solicitation_quote\":\"Employment Eligibility Verification. The Contractor shall include FAR 52.222-54 only in subcontracts for services or construction that have a value of more than $250,000.\",\"reg_quote\":\"The Contractor shall include the requirements of this clause, including this paragraph (e) (appropriately modified for identification of the parties), in each subcontract thatâ\",\"why_conflict\":\"The clause requires flowdown for each subcontract for services or construction performed in the United States valued at more than $3,500 (52.222-54(e)(2)); H.10.1 raises the threshold to $250,000, so thousands of regulated subcontracts would omit the clause.\",\"resolution_precedence\":\"The FAR clause controls: the $3,500 threshold is regulatory and H cannot raise it without a deviation; FAR 52.215-8 precedence does not permit a Schedule entry to contradict a mandatory clause prescription.\"},{\"id\":\"C10\",\"solicitation_clauses\":[\"52.216-22 (Deviation 2026-O0038)\",\"H.2\"],\"reg_clause\":\"FAR 16.504(a)(2)\",\"reg_source\":\"FAR\",\"solicitation_quote\":\"The minimum guarantee for this acquisition will be $100.00.\",\"reg_quote\":\"To ensure that the contract is binding, the minimum quantity must be more than a nominal quantity, but it should not exceed the amount that the Government is fairly certain to order.\",\"why_conflict\":\"A $100 minimum on a $50 billion IDIQ is nominal; the minimum exists only to make the contract binding, and the solicitation itself says it is satisfied by attendance at a postaward meeting (whose FFP is separately capped at $50-$100 in M.6).\",\"resolution_precedence\":\"FAR 16.504(a)(2) controls the adequacy of the minimum; the dollar figure in H.2 does not by itself establish a binding minimum quantity, and the D&F/documentation supporting a nominal minimum would be subject to the Anti-Deficiency Act analysis in FAR 32.702.\"}],\"class_deviations_non_ecfr\":[{\"solicitation_clause\":\"52.213-4\",\"title_as_written\":\"Terms and Conditions--Simplified Acquisitions (Other Than Commercial Products and Commercial Services). (DEVIATION 2025-O0003 and 2025-O0004)\",\"deviation_id\":\"2025-O0003 and 2025-O0004\",\"baseline_ecfr_clause\":\"52.213-4\",\"difference_vs_ecfr\":\"The deviated clause (MAR 2025) leaves paragraphs (a)(1)(vii) and (viii) '[Reserved]', so FAR 52.222-21 (Prohibition of Segregated Facilities) and 52.222-26 (Equal Opportunity) are not incorporated, unlike the eCFR version.\",\"solicitation_quote\":\"(vii) [Reserved]\",\"ecfr_quote\":\"(vii) 52.222-21, Prohibition of Segregated Facilities (APR 2015).\"},{\"solicitation_clause\":\"52.219-14\",\"title_as_written\":\"Limitations on Subcontracting (DEVIATION 2021-O0008)\",\"deviation_id\":\"2021-O0008\",\"baseline_ecfr_clause\":\"52.219-14\",\"difference_vs_ecfr\":\"The deviated clause permits excluding 'certain other direct costs and certain work performed outside the United States' from the services limitation base and adds paragraphs (e)(1)(i) and (ii) not in the eCFR version.\",\"solicitation_quote\":\"Services (except construction), it will not pay more than 50 percent of the amount paid by the Government for contract performance, excluding certain other direct costs and certain work performed outside the United States (see paragraph (e)(1)(i)), to subcontractors that are not similarly situated entities.\",\"ecfr_quote\":\"Services (except construction), it will not pay more than 50 percent of the amount paid by the Government for contract performance to subcontractors that are not similarly situated entities.\"},{\"solicitation_clause\":\"52.204-8\",\"title_as_written\":\"Annual Representations and Certifications. (DEVIATION 2025-O0003 and 2025-O0004)\",\"deviation_id\":\"2025-O0003 and 2025-O0004\",\"baseline_ecfr_clause\":\"52.204-8\",\"difference_vs_ecfr\":\"The deviated provision lowers the applicability threshold for the 52.203-11 certification from $200,000 to $150,000 and inserts NAICS 541611 and the $24.5M size standard.\",\"solicitation_quote\":\"(ii) 52.203-11, Certification and Disclosure Regarding Payments to Influence Certain Federal Transactions. This provision applies to solicitations expected to exceed $150,000.\",\"ecfr_quote\":\"(ii) 52.203-11, Certification and Disclosure Regarding Payments to Influence Certain Federal Transactions. This provision applies to solicitations expected to exceed $200,000.\"},{\"solicitation_clause\":\"52.219-28\",\"title_as_written\":\"Postaward Small Business Program Rerepresentation. (Deviation 2026-O0038)\",\"deviation_id\":\"2026-O0038\",\"baseline_ecfr_clause\":\"52.219-28\",\"difference_vs_ecfr\":\"The deviated clause renumbers paragraphs and deletes the order-level rerepresentation requirements that appear in FAR 52.219-28(c); paragraph (c) in the solicitation instead addresses the applicable size standard.\",\"solicitation_quote\":\"(c) The Contractor shall rerepresent its size status in accordance with the size standard in effect at the time of this rerepresentation that corresponds to the North American Industry Classification System (NAICS) code(s) assigned to this contract.\",\"ecfr_quote\":\"If the Contractor represented its status as any of the small business concerns identified at 19.000(a)(3) prior to award of this contract, the Contractor shall rerepresent its size and socioeconomic status according to paragraph (f) of this clause or, if applicable, paragraph (h) of this clause, for the NAICS code assigned to an order\"},{\"solicitation_clause\":\"52.216-22\",\"title_as_written\":\"Indefinite Quantity. (Deviation 2026-O0038)\",\"deviation_id\":\"2026-O0038\",\"baseline_ecfr_clause\":\"52.216-22\",\"difference_vs_ecfr\":\"The deviated clause uses 'ordering period' rather than 'effective period' and expressly permits order options to be exercised after the ordering period ends but before the order's period of performance ends.\",\"solicitation_quote\":\"which may include order options to be exercised after the ordering period of this contract but before the end of the period of performance of the order\",\"ecfr_quote\":\"Any order issued during the effective period of this contract and not completed within that period shall be completed by the Contractor within the time specified in the order.\"},{\"solicitation_clause\":\"252.225-7964\",\"title_as_text_written\":\"Restriction on Acquisition of Fuel for Overseas Contingency Operations. (DEVIATION 2026-O0041)\",\"deviation_id\":\"2026-O0041\",\"baseline_ecfr_clause\":\"252.225-7065\",\"difference_vs_ecfr\":\"The deviated provision cross-references FAR subpart 40.2 instead of FAR subpart 25.7 (Prohibited Sources). FAR subpart 40.2 addresses security prohibitions and exclusions, not OFAC sanctions.\",\"solicitation_quote\":\"See Federal Acquisition Regulation subpart 40.2 and the Office of Foreign Assets Control website at https://ofac.treasury.gov/sanctions-programs-and-country-information for prohibited sources.\",\"ecfr_quote\":\"See Federal Acquisition Regulation subpart 25.7 and the Office of Foreign Assets Control website at https://ofac.treasury.gov/sanctions-programs-and-country-information for prohibited sources.\"},{\"solicitation_clause\":\"252.234-7999\",\"title_as_written\":\"Earned Value Management System. (DEVIATION 2026-O0011)\",\"deviation_id\":\"2026-O0011\",\"baseline_ecfr_clause\":\"252.234-7002\",\"difference_vs_ecfr\":\"The deviation raises the dollar threshold for formal EVMS determination and subcontractor compliance from $50 million to $100 million and adds a 'primarily for software' qualifier for subcontract flowdown.\",\"solicitation_quote\":\"(c) If this contract has a value of $100 million or more, the Contractor shall use an EVMS that has been determined to be acceptable by the Cognizant Federal Agency (CFA).\",\"ecfr_quote\":\"If this contract has a value of $50 million or more, the Contractor shall use an EVMS that has been determined to be acceptable by the Cognizant Federal Agency (CFA).\"},{\"solicitation_clause\":\"52.230-1\",\"title_as_written\":\"Cost Accounting Standards Notices and Certification. (Deviation 2026-O0038)\",\"deviation_id\":\"2026-O0038\",\"baseline_ecfr_clause\":\"52.230-1\",\"difference_vs_ecfr\":\"The deviated provision cites FAR 30.205(b) for the lower CAS threshold; the eCFR provision cites FAR 30.201-4(b). The FAR text supplied does not contain a section 30.205.\",\"solicitation_quote\":\"Any contract in excess of the lower CAS threshold specified in Federal Acquisition Regulation (FAR) 30.205(b) resulting from this solicitation will be subject to the requirements of the Cost Accounting Standards Board (48 CFR chapter 99), except for those contracts which are exempt as specified in 48 CFR 9903.201-1.\",\"ecfr_quote\":\"Any contract in excess of the lower CAS threshold specified in Federal Acquisition Regulation (FAR) 30.201-4(b) resulting from this solicitation will be subject to the requirements of the Cost Accounting Standards Board (48 CFR chapter 99), except for those contracts which are exempt as specified in 48 CFR 9903.201-1.\"},{\"solicitation_clause\":\"252.215-7010\",\"title_as_written\":\"Requirements for Certified Cost or Pricing Data and Data Other Than Certified Cost or Pricing Data. (DEVIATION 2024-O0007)\",\"deviation_id\":\"2024-O0007\",\"baseline_ecfr_clause\":\"252.215-7010\",\"difference_vs_ecfr\":\"Implements the 10 U.S.C. 3702 pilot under section 890 of the NDAA FY 2019 (as amended): the offeror submits only the subset of cost or pricing data listed by the contracting officer instead of the full Table 15-2 submission, and the certificate language is replaced. The listed subset is left blank in the solicitation.\",\"solicitation_quote\":\"In lieu of providing complete cost or pricing data, as defined in FAR 2.101, the Offeror shall submit a subset of cost or pricing data and supporting attachments as follows:\",\"ecfr_quote\":\"The Offeror shall prepare and submit certified cost or pricing data and supporting attachments in accordance with the instructions contained in Table 15-2 of FAR 15.408, which is incorporated by reference with the same force and effect as though it were inserted here in full text.\"}],\"flowdown_matrix\":[{\"clause\":\"52.204-21\",\"title\":\"Basic Safeguarding of Covered Contractor Information Systems\",\"type\":\"mandatory\",\"trigger_or_threshold\":\"Subcontracts (including commercial, other than COTS) where the subcontractor may have Federal contract information in its information system\",\"flowdown_paragraph_reference\":\"52.204-21(c)\",\"source\":\"FAR\",\"quote\":\"The Contractor shall include the substance of this clause, including this paragraph (c), in subcontracts under this contract (including subcontracts for the acquisition of commercial products or commercial services, other than commercially available off-the-shelf items), in which the subcontractor may have Federal contract information residing in or transiting through its information system.\"},{\"clause\":\"52.203-17\",\"title\":\"Contractor Employee Whistleblower Rights\",\"type\":\"mandatory\",\"trigger_or_threshold\":\"All subcontracts (not applicable to DoD, NASA, Coast Guard, or intelligence-community elements per FAR 3.900(a))\",\"flowdown_paragraph_reference\":\"52.203-17(c)\",\"source\":\"FAR\",\"quote\":\"The Contractor shall insert the substance of this clause, including this paragraph (c), in all subcontracts.\"},{\"clause\":\"52.204-25\",\"title\":\"Prohibition on Contracting for Certain Telecommunications and Video Surveillance Services or Equipment\",\"type\":\"mandatory\",\"trigger_or_threshold\":\"All subcontracts and other contractual instruments, including commercial; exclude paragraph (b)(2)\",\"flowdown_paragraph_reference\":\"52.204-25(e)\",\"source\":\"FAR\",\"quote\":\"The Contractor shall insert the substance of this clause, including this paragraph (e) and excluding paragraph (b)(2), in all subcontracts and other contractual instruments, including subcontracts for the acquisition of commercial products or commercial services.\"},{\"clause\":\"52.204-27\",\"title\":\"Prohibition on a ByteDance Covered Application\",\"type\":\"mandatory\",\"trigger_or_threshold\":\"All subcontracts, including commercial; exception only if OMB M-23-13 exception granted\",\"flowdown_paragraph_reference\":\"52.204-27(c)\",\"source\":\"FAR\",\"quote\":\"The Contractor shall insert the substance of this clause, including this paragraph (c), in all subcontracts, including subcontracts for the acquisition of commercial products or commercial services.\"},{\"clause\":\"52.222-50\",\"title\":\"Combating Trafficking in Persons\",\"type\":\"mandatory\",\"trigger_or_threshold\":\"All subcontracts and contracts with agents; compliance plan required where value over $700,000 and work outside the U.S.\",\"flowdown_paragraph_reference\":\"52.222-50(i)(1)\",\"source\":\"FAR\",\"quote\":\"The Contractor shall include the substance of this clause, including this paragraph (i), in all subcontracts and in all contracts with agents.\"},{\"clause\":\"52.222-54\",\"title\":\"Employment Eligibility Verification\",\"type\":\"conditional\",\"trigger_or_threshold\":\"Each subcontract for services or construction, value more than $3,500, performed in the United States\",\"flowdown_paragraph_reference\":\"52.222-54(e)\",\"source\":\"FAR\",\"quote\":\"The Contractor shall include the requirements of this clause, including this paragraph (e) (appropriately modified for identification of the parties), in each subcontract thatâ\"},{\"clause\":\"252.204-7012\",\"title\":\"Safeguarding Covered Defense Information and Cyber Incident Reporting\",\"type\":\"mandatory\",\"trigger_or_threshold\":\"Subcontracts for operationally critical support or where subcontract performance involves covered defense information\",\"flowdown_paragraph_reference\":\"252.204-7012(m)(1)\",\"source\":\"DFARS\",\"quote\":\"Include this clause, including this paragraph (m), in subcontracts, or similar contractual instruments, for operationally critical support, or for which subcontract performance will involve covered defense information, including subcontracts for commercial products or commercial services, without alteration, except to identify the parties.\"},{\"clause\":\"252.204-7021\",\"title\":\"Contractor Compliance With the Cybersecurity Maturity Model Certification Level Requirements\",\"type\":\"mandatory\",\"trigger_or_threshold\":\"Subcontracts that will process, store, or transmit FCI or CUI (not COTS); flow the correct CMMC level per 32 CFR 170.23\",\"flowdown_paragraph_reference\":\"252.204-7021(f)(1)\",\"source\":\"SOLICITATION\",\"quote\":\"Insert the substance of this clause, including this paragraph (f) and excluding paragraph (e)(1), in subcontracts and other contractual instruments, including those for the acquisition of commercial products or commercial services, excluding commercially available off-the-shelf items, if the subcontract or other contractual instrument will contain a requirement to process, store, or transmit FCI or CUI\"},{\"clause\":\"252.204-7009\",\"title\":\"Limitations on the Use or Disclosure of Third-Party Contractor Reported Cyber Incident Information\",\"type\":\"conditional\",\"trigger_or_threshold\":\"Subcontracts for services supporting the Government's cyber-incident reporting/safeguarding activities\",\"flowdown_paragraph_reference\":\"252.204-7009(c)\",\"source\":\"DFARS\",\"quote\":\"The Contractor shall include this clause, including this paragraph (c), in subcontracts, or similar contractual instruments, for services that include support for the Government's activities related to safeguarding covered defense information and cyber incident reporting, including subcontracts for commercial products and commercial services, without alteration, except to identify the parties.\"},{\"clause\":\"252.204-7020\",\"title\":\"NIST SP 800-171 DoD Assessment Requirements\",\"type\":\"mandatory\",\"trigger_or_threshold\":\"All subcontracts and other contractual instruments, including commercial (excluding COTS); subcontractor must have a current Basic Assessment\",\"flowdown_paragraph_reference\":\"252.204-7020(g)(1)\",\"source\":\"DFARS\",\"quote\":\"The Contractor shall insert the substance of this clause, including this paragraph (g), in all subcontracts and other contractual instruments, including subcontracts for the acquisition of commercial products or commercial services (excluding commercially available off-the-shelf items).\"},{\"clause\":\"252.246-7008\",\"title\":\"Sources of Electronic Parts\",\"type\":\"conditional\",\"trigger_or_threshold\":\"Subcontracts for electronic parts or assemblies containing them, unless the subcontractor is the original manufacturer\",\"flowdown_paragraph_reference\":\"252.246-7008(e)\",\"source\":\"DFARS\",\"quote\":\"The Contractor shall include the substance of this clause, including this paragraph (e), in subcontracts, including subcontracts for commercial products, that are for electronic parts or assemblies containing electronic parts, unless the subcontractor is the original manufacturer.\"},{\"clause\":\"252.247-7023\",\"title\":\"Transportation of Supplies by Sea\",\"type\":\"conditional\",\"trigger_or_threshold\":\"Subcontracts above the simplified acquisition threshold (substance of (a)-(f) at or below the SAT)\",\"flowdown_paragraph_reference\":\"252.247-7023(j)(1)\",\"source\":\"DFARS\",\"quote\":\"The Contractor shall insert the substance of this clause, including this paragraph (j), in subcontracts that exceed the simplified acquisition threshold in part 2 of the Federal Acquisition Regulation.\"},{\"clause\":\"252.225-7052\",\"title\":\"Restriction on the Acquisition of Certain Magnets, Tantalum, and Tungsten\",\"type\":\"conditional\",\"trigger_or_threshold\":\"Subcontracts for items containing a covered material, unless an exception in paragraph (c) applies\",\"flowdown_paragraph_reference\":\"252.225-7052(d)\",\"source\":\"DFARS\",\"quote\":\"The Contractor shall insert the substance of this clause, including this paragraph (d), in subcontracts and other contractual instruments that are for items containing a covered material, including subcontracts and other contractual instruments for commercial products, unless an exception in paragraph (c) of this clause applies.\"},{\"clause\":\"252.244-7000\",\"title\":\"Subcontracts for Commercial Products or Commercial Services\",\"type\":\"mandatory\",\"trigger_or_threshold\":\"All subcontracts awarded under the contract, including commercial\",\"flowdown_paragraph_reference\":\"252.244-7000(c)\",\"source\":\"DFARS\",\"quote\":\"The Contractor shall include the terms of this clause, including this paragraph (c), in subcontracts awarded under this contract, including subcontracts for the acquisition of commercial products or commercial services.\"},{\"clause\":\"52.244-6\",\"title\":\"Subcontracts for Commercial Products and Commercial Services\",\"type\":\"mandatory\",\"trigger_or_threshold\":\"All subcontracts (when the prime is not a commercial acquisition)\",\"flowdown_paragraph_reference\":\"52.244-6(d)\",\"source\":\"FAR\",\"quote\":\"The Contractor shall include the terms of this clause, including this paragraph (d), in subcontracts awarded under this contract.\"},{\"clause\":\"52.219-9\",\"title\":\"Small Business Subcontracting Plan\",\"type\":\"mandatory\",\"trigger_or_threshold\":\"Subcontracts offering further subcontracting opportunities over the FAR 19.702(a) threshold\",\"flowdown_paragraph_reference\":\"52.219-9(d)(9)\",\"source\":\"FAR\",\"quote\":\"Assurances that the Offeror will include the clause of this contract entitled âUtilization of Small Business Concernsâ in all subcontracts that offer further subcontracting opportunities\"},{\"clause\":\"52.222-41\",\"title\":\"Service Contract Labor Standards\",\"type\":\"conditional\",\"trigger_or_threshold\":\"All subcontracts subject to the Service Contract Labor Standards statute\",\"flowdown_paragraph_reference\":\"52.222-41(l)\",\"source\":\"FAR\",\"quote\":\"The Contractor agrees to insert this clause in all subcontracts subject to the Service Contract Labor Standards statute.\"},{\"clause\":\"52.222-62\",\"title\":\"Paid Sick Leave Under Executive Order 13706\",\"type\":\"conditional\",\"trigger_or_threshold\":\"All subcontracts regardless of dollar value subject to SCLS or WRR, performed in whole or part in the United States\",\"flowdown_paragraph_reference\":\"52.222-62(m)\",\"source\":\"FAR\",\"quote\":\"The Contractor shall insert the substance of this clause, including this paragraph (m), in all subcontracts, regardless of dollar value, that are subject to the Service Contract Labor Standards statute or the Wage Rate Requirements (Construction) statute, and are to be performed in whole or in part in the United States.\"},{\"clause\":\"52.222-55\",\"title\":\"Minimum Wages for Contractor Workers Under Executive Order 14026\",\"type\":\"conditional\",\"trigger_or_threshold\":\"All subcontracts regardless of dollar value subject to SCLS or WRR, performed in whole or part in the United States\",\"flowdown_paragraph_reference\":\"52.222-55(k)\",\"source\":\"FAR\",\"quote\":\"The Contractor shall include the substance of this clause, including this paragraph (k) in all subcontracts, regardless of dollar value, that are subject to the Service Contract Labor Standards statute or the Wage Rate Requirements (Construction) statute, and are to be performed in whole or in part in the United States.\"},{\"clause\":\"52.225-13\",\"title\":\"Restrictions on Certain Foreign Purchases\",\"type\":\"mandatory\",\"trigger_or_threshold\":\"All subcontracts\",\"flowdown_paragraph_reference\":\"52.225-13(c)\",\"source\":\"FAR\",\"quote\":\"The Contractor shall insert this clause, including this paragraph (c), in all subcontracts.\"},{\"clause\":\"52.247-64\",\"title\":\"Preference for Privately Owned U.S.-Flag Commercial Vessels\",\"type\":\"conditional\",\"trigger_or_threshold\":\"All subcontracts or purchase orders except those described in paragraph (e)(4)\",\"flowdown_paragraph_reference\":\"52.247-64(d)\",\"source\":\"FAR\",\"quote\":\"The Contractor shall insert the substance of this clause, including this paragraph (d), in all subcontracts or purchase orders under this contract, except those described in paragraph (e)(4).\"},{\"clause\":\"252.227-7013\",\"title\":\"Rights in Technical DataâOther Than Commercial Products and Commercial Services\",\"type\":\"conditional\",\"trigger_or_threshold\":\"Subcontracts for noncommercial technical data, or commercial technical data developed in part at Government expense\",\"flowdown_paragraph_reference\":\"252.227-7013(l)(2)\",\"source\":\"DFARS\",\"quote\":\"the Contractor shall use this same clause in the subcontract or other contractual instrument, including subcontracts or other contractual instruments for commercial products or commercial services, and require its subcontractors or suppliers to do so, without alteration, except to identify the parties.\"},{\"clause\":\"252.235-7004\",\"title\":\"Protection of Human Subjects\",\"type\":\"conditional\",\"trigger_or_threshold\":\"Subcontracts that may include research involving human subjects (including exempt research)\",\"flowdown_paragraph_reference\":\"252.235-7004(f)\",\"source\":\"DFARS\",\"quote\":\"The Contractor shall include the substance of this clause, including this paragraph (f), in all subcontracts that may include research involving human subjects in accordance with 32 CFR Part 219, DoD Directive 3216.02, and 10 U.S.C. 980, including research that meets exemption criteria under 32 CFR 219.101(b).\"},{\"clause\":\"252.225-7048\",\"title\":\"Export-Controlled Items\",\"type\":\"mandatory\",\"trigger_or_threshold\":\"All subcontracts\",\"flowdown_paragraph_reference\":\"252.225-7048(e)\",\"source\":\"DFARS\",\"quote\":\"The Contractor shall include the substance of this clause, including this paragraph (e), in all subcontracts.\"},{\"clause\":\"252.204-7021\",\"title\":\"Contractor Compliance With the CMMC Level Requirements (contractor obligations at subcontract award)\",\"type\":\"mandatory\",\"trigger_or_threshold\":\"Prime must verify subcontractor CMMC status before subcontract award\",\"flowdown_paragraph_reference\":\"252.204-7021(f)(2)\",\"source\":\"SOLICITATION\",\"quote\":\"Prior to awarding a subcontract or other contractual instrument, ensure that the subcontractor has a current CMMC certificate or current CMMC status at the CMMC level that is appropriate for the information that is being flowed down to the subcontractor based on the requirements at 32 CFR 170.23.\"}],\"silent_ibr_traps\":[{\"clause\":\"52.227-14\",\"source\":\"FAR\",\"quote\":\"As prescribed in 27.409(b)(2), substitute the following definition for limited rights data in paragraph (a) of the basic clause:\",\"trap\":\"Section I incorporates 52.227-14 together with Alternates I, II, III, IV, and V at the same time. Alternate I substitutes a definition for limited rights data, Alternate II and III prescribe notices for data the basic clause allows the contractor to withhold, and Alternate IV substitutes paragraph (c)(1) to let the contractor assert copyright in any data first produced without prior approval. These alternates are mutually exclusive in practice, and the overlap will be litigated on individual data deliverables unless resolved by modification.\",\"risk\":\"high\"},{\"clause\":\"52.216-19\",\"source\":\"SOLICITATION\",\"quote\":\"(1) Any order for a single item in excess of ____[insert dollar figure or quantity];\",\"trap\":\"The maximum-order limitations are left blank, so the contractor's obligation to honor orders of any size is undefined, and the clause's 'return the order within __ days' protection also has a blank.\",\"risk\":\"medium\"},{\"clause\":\"52.216-22\",\"source\":\"SOLICITATION\",\"quote\":\"provided, that the Contractor shall not be required to make any deliveries under this contract after ____ [insert date].\",\"trap\":\"The final delivery date is blank in an IDIQ with a 10-year ordering period; the contractor's obligation to accept orders after the ordering period depends on the (d) text and an unfilled date.\",\"risk\":\"medium\"},{\"clause\":\"52.222-2\",\"source\":\"SOLICITATION\",\"quote\":\"(a) The use of overtime is authorized under this contract if the overtime premium cost does not exceed * ____ or the overtime premium is paid for work\",\"trap\":\"The overtime premium dollar limit is blank; absent a filled-in amount, any overtime premium beyond the listed categories must be approved under DFARS 222.103-4 before payment.\",\"risk\":\"medium\"},{\"clause\":\"252.245-7005\",\"source\":\"DFARS\",\"quote\":\"the Contractor shall report the updated status of the property to the GFP module within 7 business days of the date the change in status occurs, unless otherwise specified in the contract.\",\"trap\":\"Requires continuous reporting of Government property in the PIEE GFP module (receipt, transfer, shipment, loss, disposition) within 7 business days, plus plant-clearance schedules through the module, even though the solicitation nowhere mentions PIEE registration.\",\"risk\":\"high\"},{\"clause\":\"252.247-7023\",\"source\":\"DFARS\",\"quote\":\"Notify the Contracting Officer and Maritime Administration (MARAD) at [address omitted]â\",\"trap\":\"Requires notification within 3 business days after award when sea transport is anticipated, a request to MARAD for any foreign-flag waiver at least 45 days before sailing, submission of each ocean bill of lading within 30 days, and a final-invoice representation. Missing documentation makes the final invoice improper under the Prompt Payment clause.\",\"risk\":\"high\"},{\"clause\":\"52.232-20\",\"source\":\"FAR\",\"quote\":\"(1) The costs the Contractor expects to incur under this contract in the next 60 days, when added to all costs previously incurred, will exceed 75 percent of the estimated cost specified in the Schedule; or\",\"trap\":\"Limitation of Cost is incorporated (with a deviation); the contractor must give written notice at 75 percent of estimated cost and may not continue past the estimated cost without a written increase. It is easy to overlook in an IDIQ where costs are managed per order.\",\"risk\":\"medium\"},{\"clause\":\"52.244-2\",\"source\":\"SOLICITATION\",\"quote\":\"(c) If the Contractor does not have an approved purchasing system, consent to subcontract is required for any subcontract thatâ\",\"trap\":\"Consent and advance-notification obligations attach to cost-reimbursement, T&M and labor-hour subcontracts (and FFP over the greater of the SAT or 5 percent), and paragraph (e) requires a negotiation memorandum with cost or pricing data before consent is requested; the solicitation flowdown notes do not mention this.\",\"risk\":\"high\"},{\"clause\":\"252.211-7003\",\"source\":\"SOLICITATION\",\"quote\":\"(iii) Subassemblies, components, and parts embedded within delivered items, items with warranty requirements, DoD serially managed reparables and DoD serially managed nonreparables as specified in Attachment Number ____.\",\"trap\":\"The IUID attachment number is blank, yet the contractor must mark items of $5,000 or more at delivery, register the UII, and report via WAWF; the contractor must also obtain the data needed to determine the Government's unit acquisition cost at delivery.\",\"risk\":\"medium\"},{\"clause\":\"52.225-13\",\"source\":\"FAR\",\"quote\":\"The Contractor shall not acquire, for use in the performance of this contract, any supplies or services if any proclamation, Executive order, or statute administered by OFAC, or if OFAC's implementing regulations at 31 CFR chapter V, would prohibit such a transaction by a person subject to the jurisdiction of the United States.\",\"trap\":\"The sanctions screen applies to every subcontractor acquisition, with no solicitation-level list of prohibited sources; the contractor must perform its own OFAC screening and document it.\"},{\"clause\":\"52.233-1\",\"source\":\"FAR\",\"quote\":\"A claim by the Contractor shall be made in writing and, unless otherwise stated in this contract, submitted within 6 years after accrual of the claim to the Contracting Officer for a written decision.\",\"trap\":\"The Disputes clause (via 52.213-4) imposes a 6-year claim filing limit, a certification requirement over $100,000, and a continuing-performance obligation pending final decision; the 60-day contracting officer decision timelines are statutory and easy to miss.\",\"risk\":\"medium\"},{\"clause\":\"252.240-7997\",\"source\":\"SOLICITATION\",\"quote\":\"252.240-7997 NIST SP 800-171 DoD Assessment Requirements. (DEVIATION 2026-O0025)\",\"trap\":\"The contractor must have a current Basic NIST SP 800-171 DoD Assessment posted in SPRS at time of award (and for options), and must post Medium/High assessment data; the deviated text is not reproduced in the solicitation, so its requirements cannot be read from the RFP.\",\"risk\":\"high\"}],\"notes\":[{\"id\":\"N1\",\"clauses\":[\"L.1\",\"SF 33 item 9\",\"M.2\",\"L.2.2.1\"],\"observation\":\"There are two closing dates. L.1 states general proposals are due 'NLT 1200 Eastern Time on 22 June 2026' while SF 33 block 9 shows 11:59 AM on 14DEC2026 and L.1 states SBTA proposals are due 'NLT 11:59:59 AM Eastern Time on14 December 2026'. Section M references 22 June 2026 as the recency date. Offerors should confirm which date controls for their proposal type.\"},{\"id\":\"N2\",\"clauses\":[\"H.11.1\",\"252.232-7004\",\"252.232-7004 (Deviation 2020-O0010)\"],\"observation\":\"H.11.1 says 'DFARS 252.232-7004 applies as modified by Class Deviation 2016-O0002', but Section I lists 252.232-7004 as 'DoD Progress Payment Rates (DEVIATION 2020-O0010)'. The deviation numbers are inconsistent.\"},{\"id\":\"N3\",\"clauses\":[\"H.3\",\"15.404-4\"],\"observation\":\"H.3 caps CPFF fees at 5 percent (non-R&D) and 7 percent (R&D), below the 10/15 percent statutory limits in FAR 15.404-4(c)(4)(i). This is more restrictive than the FAR and is not a conflict, but offerors should price to the lower cap.\"},{\"id\":\"N4\",\"clauses\":[\"52.204-8\",\"H.12.3\",\"52.219-28 (Alternate I)\"],\"observation\":\"52.204-8 identifies a single NAICS code (541611) with a $24.5M size standard, while H.12.3 and 52.219-28 Alternate I reference five NAICS codes (541330, 541611, 541715, 541512, 541519) with different size standards.\"},{\"id\":\"N5\",\"clauses\":[\"52.219-28 (Alternate I)\",\"19.309(c)(2)\"],\"observation\":\"Alternate I of 52.219-28 is included, but FAR 19.309(c)(2) authorizes it only for multiple-award contracts with more than one NAICS code, and only for solicitations issued after October 1, 2028.\"},{\"id\":\"N6\",\"clauses\":[\"L.2.2.1\",\"M.3\"],\"observation\":\"The CPARS screening threshold is stated differently for large businesses ('If 5% or more of the element ratings are MARGINAL or below') and small businesses ('If five (5) or more of the element ratings are MARGINAL or below').\"},{\"id\":\"N7\",\"clauses\":[\"M.5.7.3\"],\"observation\":\"The Schedule scoring tiers appear inverted: AQL is defined as 100% of the schedule, yet 5,000 points are awarded for 'greater than 50.00% of the AQL' and only 1,000 points 'if AQL has been met'.\"},{\"id\":\"N8\",\"clauses\":[\"52.216-1\",\"52.216-18\"],\"observation\":\"52.216-1 (Type of Contract) and the ordering period dates in 52.216-18 are left blank; the base contract is IDIQ with FFP, T&M, and cost-reimbursement at order level.\"},{\"id\":\"N9\",\"clauses\":[\"52.244-6\",\"52.244-6 (DEVIATION 2025-O0003)\"],\"observation\":\"52.244-6 appears twice in Section I with different dates and deviations (DEVIATION 2025-O0003, dated 2026-02, and Deviation 2026-O0038, dated 2026-04); the operative version is ambiguous.\"},{\"id\":\"N10\",\"clauses\":[\"M.1\",\"M.2\",\"15.101-2\",\"215.101-2-70\"],\"observation\":\"The basis for award is 'highest technically rated' with only a price-reasonableness check (M.6). That is not LPTA under FAR 15.101-2 (no lowest-price comparison among acceptable offers), and it is not a tradeoff under FAR 15.101-1. DFARS 215.101-2-70(a)(2)(i) also cautions against LPTA for IT, cybersecurity, and other knowledge-based professional services, which are the core of this acquisition.\"}],\"limitations\":\"The text of several incorporated class deviations is not reproduced in the solicitation (e.g., 252.204-7012 Deviation 2024-O0013 Revision 1, 52.230-2, 52.232-20, 52.223-23 Deviation 2025-O0004, 252.219-7996 Deviation 2026-O0037, 252.244-7998/-7999 Deviation 2026-O0015, 252.246-7998 Deviation 2026-O0035, 252.240-7997 Deviation 2026-O0025, 252.242-7997 through -7999 Deviation 2026-O0050), so their differences from the eCFR baseline could not be verified. Many Section I clauses are incorporated by reference only, and the FAR/DFARS excerpts supplied are partial; some clause dates in the solicitation list could not be matched to the supplied eCFR text. CPARS data, SAM registration status, CAGE/UEI data, facility clearances, ISO and CMMC certificates, and the actual price reasonableness of the $50-$100 FFP were not available for verification. Size-standard and affiliation determinations were not performed.\"}",
+ "http_status": 200,
+ "analysis_raw_schema": "generic",
+ "analysis": {
+  "cross_clause_conflicts": [
+   {
+    "id": "C1",
+    "maps_clauses": [
+     "252.204-7012 (Deviation 2024-O0013 Revision 1)",
+     "H.15.1"
+    ],
+    "reg_clause": "252.204-7012(a) and (c)(1)(ii)",
+    "reg_source": "DFARS",
+    "maps_quote": "Under DFARS 252.204-7012, the Contractor shall report a cyber incident to DoD within 30 calendar days of discovery.",
+    "reg_quote": "Rapidly report means within 72 hours of discovery of any cyber incident.",
+    "why_conflict": "The clause requires rapid reporting, defined as 72 hours from discovery, and directs the report to https://dibnet.dod.mil; H.15.1 gives 30 calendar days, i.e., a ten-fold extension, and omits the media-preservation (90 days) and malicious-software submission obligations.",
+    "resolution_precedence": "The contract incorporates 252.204-7012 with Deviation 2024-O0013 Revision 1 whose deviated text is not reproduced; absent a published deviation altering the 72-hour standard, the DFARS clause controls over Section H. Although FAR 52.215-8(a) (in Section I) gives the Schedule precedence, a Schedule entry cannot relax a DFARS requirement without a formal deviation (FAR subpart 1.4). Confirm the deviation text."
+   },
+   {
+    "id": "C2",
+    "maps_clauses": [
+     "52.219-14 (Deviation 2026-O0038)",
+     "52.219-14 (Deviation 2021-O0008)",
+     "H.12.1"
+    ],
+    "reg_clause": "52.219-14(e)(1); FAR 19.505(b)(1)(i)",
+    "reg_source": "FAR",
+    "maps_quote": "For orders for services set aside for small business, the Contractor will not pay more than 85 percent of the amount paid by the Government for contract performance to subcontractors that are not similarly situated entities (FAR 52.219-14).",
+    "reg_quote": "Services (except construction), it will not pay more than 50 percent of the amount paid by the Government for contract performance to subcontractors that are not similarly situated entities.",
+    "why_conflict": "H.12.1 applies the 85 percent figure, which is the general-construction limitation in 52.219-14(e)(3), to service orders; the clause in Section I applies 50 percent to services. The two statements cannot both govern the same order.",
+    "resolution_precedence": "The clause at 52.219-14 governs: although FAR 52.215-8(a) gives the Schedule precedence, the 50 percent services limitation implements 15 U.S.C. 657s and FAR 19.505(b)(1)(i), and H.12.1 cannot change it without a lawful deviation. The contracting officer should correct H.12.1."
+   },
+   {
+    "id": "C3",
+    "maps_clauses": [
+     "H.3.1",
+     "52.232-25 (via 52.213-4)"
+    ],
+    "reg_clause": "52.232-25(a)(1)(i); FAR 32.904(b)",
+    "reg_source": "FAR",
+    "maps_quote": "Notwithstanding FAR 52.232-25, the due date for making invoice payments is the 60th day after the designated billing office receives a proper invoice.",
+    "reg_quote": "The 30th day after the designated billing office receives a proper invoice from the Contractor (except as provided in paragraph (a)(1)(ii) of this clause).",
+    "why_conflict": "The Prompt Payment due date for invoice payments is 30 days after a proper invoice (or acceptance, if later); H.3.1 doubles it to 60 days and expressly overrides the clause. FAR 32.903 permits agencies to prescribe shorter, not longer, periods, and any longer constructive-acceptance period must be justified and documented (FAR 32.904(b)(1)(ii)(B)(4)).",
+    "resolution_precedence": "FAR 52.232-25 and FAR 32.904 control; the 'Notwithstanding' language is ineffective without an authorized deviation under FAR subpart 1.4, and H.3.1 contains no documented justification."
+   },
+   {
+    "id": "C4",
+    "maps_clauses": [
+     "52.204-27",
+     "H.7.1"
+    ],
+    "reg_clause": "52.204-27(c)",
+    "reg_source": "FAR",
+    "maps_quote": "Covered Application Flowdown. FAR 52.204-27 is not required in subcontracts for the acquisition of commercial products or commercial services.",
+    "reg_quote": "The Contractor shall insert the substance of this clause, including this paragraph (c), in all subcontracts, including subcontracts for the acquisition of commercial products or commercial services.",
+    "why_conflict": "The clause mandates flowdown to all subcontracts, expressly including commercial subcontracts; H.7.1 removes that obligation for commercial subcontracts.",
+    "resolution_precedence": "The FAR clause controls: the clause is required by statute (section 102 of Division R of Pub. L. 117-328) and Section H cannot narrow a statutory flowdown without a deviation; FAR 52.215-8 precedence cannot be used to defeat a law-based clause requirement."
+   },
+   {
+    "id": "C5",
+    "maps_clauses": [
+     "52.204-25",
+     "H.6.1"
+    ],
+    "reg_clause": "52.204-25(e)",
+    "reg_source": "FAR",
+    "maps_quote": "Covered Telecommunications. FAR 52.204-25 applies to the prime Contractor only and shall not be inserted in subcontracts.",
+    "reg_quote": "The Contractor shall insert the substance of this clause, including this paragraph (e) and excluding paragraph (b)(2), in all subcontracts and other contractual instruments, including subcontracts for the acquisition of commercial products or commercial services.",
+    "why_conflict": "The clause requires flowdown (excluding paragraph (b)(2)) in all subcontracts; H.6.1 prohibits insertion altogether.",
+    "resolution_precedence": "The FAR clause controls because it implements section 889 of Pub. L. 115-232; Section H cannot waive a statutory flowdown absent a deviation (FAR subpart 1.4)."
+   },
+   {
+    "id": "C6",
+    "maps_clauses": [
+     "52.204-21",
+     "H.13.1"
+    ],
+    "reg_clause": "52.204-21(c)",
+    "reg_source": "FAR",
+    "maps_quote": "Basic Safeguarding Flowdown. The Contractor is not required to include FAR 52.204-21 in subcontracts under this contract.",
+    "reg_quote": "The Contractor shall include the substance of this clause, including this paragraph (c), in subcontracts under this contract (including subcontracts for the acquisition of commercial products or commercial services, other than commercially available off-the-shelf items), in which the subcontractor may have Federal contract information residing in or transiting through its information system.",
+    "why_conflict": "The clause requires flowdown whenever a subcontractor may hold Federal contract information; H.13.1 eliminates it for all subcontracts.",
+    "resolution_precedence": "The FAR clause controls; a solicitation provision cannot unilaterally remove a required flowdown, and no deviation is cited for H.13.1."
+   },
+   {
+    "id": "C7",
+    "maps_clauses": [
+     "52.203-17",
+     "H.16.1"
+    ],
+    "reg_clause": "52.203-17(c)",
+    "reg_source": "FAR",
+    "maps_quote": "Whistleblower Rights Flowdown. The Contractor shall not insert FAR 52.203-17 in any subcontract under this contract.",
+    "reg_quote": "The Contractor shall insert the substance of this clause, including this paragraph (c), in all subcontracts.",
+    "why_conflict": "The clause requires flowdown to all subcontracts; H.16.1 forbids it. Note that 52.203-17 itself is listed as applicable in Section I.",
+    "resolution_precedence": "The FAR clause controls because it implements 41 U.S.C. 4712; Section H cannot override it without a deviation, and an internal inconsistency in the solicitation is resolved in favor of the required clause."
+   },
+   {
+    "id": "C8",
+    "maps_clauses": [
+     "52.222-50",
+     "H.9.1"
+    ],
+    "reg_clause": "52.222-50(i)(1)",
+    "reg_source": "FAR",
+    "maps_quote": "Trafficking in Persons. The Contractor need not include FAR 52.222-50 in subcontracts or in contracts with agents.",
+    "reg_quote": "The Contractor shall include the substance of this clause, including this paragraph (i), in all subcontracts and in all contracts with agents.",
+    "why_conflict": "The clause mandates flowdown to all subcontracts and to contracts with agents; H.9.1 releases the contractor from both.",
+    "resolution_precedence": "The FAR clause controls because it implements 22 U.S.C. chapter 78 and E.O. 13627; a Schedule note cannot waive it absent a deviation (FAR subpart 1.4)."
+   },
+   {
+    "id": "C9",
+    "maps_clauses": [
+     "52.222-54",
+     "H.10.1"
+    ],
+    "reg_clause": "52.222-54(e)(2)",
+    "reg_source": "FAR",
+    "maps_quote": "Employment Eligibility Verification. The Contractor shall include FAR 52.222-54 only in subcontracts for services or construction that have a value of more than $250,000.",
+    "reg_quote": "The Contractor shall include the requirements of this clause, including this paragraph (e) (appropriately modified for identification of the parties), in each subcontract thatâ",
+    "why_conflict": "The clause requires flowdown for each subcontract for services or construction performed in the United States valued at more than $3,500 (52.222-54(e)(2)); H.10.1 raises the threshold to $250,000, so thousands of regulated subcontracts would omit the clause.",
+    "resolution_precedence": "The FAR clause controls: the $3,500 threshold is regulatory and H cannot raise it without a deviation; FAR 52.215-8 precedence does not permit a Schedule entry to contradict a mandatory clause prescription."
+   },
+   {
+    "id": "C10",
+    "maps_clauses": [
+     "52.216-22 (Deviation 2026-O0038)",
+     "H.2"
+    ],
+    "reg_clause": "FAR 16.504(a)(2)",
+    "reg_source": "FAR",
+    "maps_quote": "The minimum guarantee for this acquisition will be $100.00.",
+    "reg_quote": "To ensure that the contract is binding, the minimum quantity must be more than a nominal quantity, but it should not exceed the amount that the Government is fairly certain to order.",
+    "why_conflict": "A $100 minimum on a $50 billion IDIQ is nominal; the minimum exists only to make the contract binding, and the solicitation itself says it is satisfied by attendance at a postaward meeting (whose FFP is separately capped at $50-$100 in M.6).",
+    "resolution_precedence": "FAR 16.504(a)(2) controls the adequacy of the minimum; the dollar figure in H.2 does not by itself establish a binding minimum quantity, and the D&F/documentation supporting a nominal minimum would be subject to the Anti-Deficiency Act analysis in FAR 32.702."
+   }
+  ],
+  "class_deviations_non_ecfr": [
+   {
+    "maps_clause": "52.213-4",
+    "maps_title_as_written": "Terms and Conditions--Simplified Acquisitions (Other Than Commercial Products and Commercial Services). (DEVIATION 2025-O0003 and 2025-O0004)",
+    "deviation_id": "2025-O0003 and 2025-O0004",
+    "baseline_ecfr_clause": "52.213-4",
+    "difference_vs_ecfr": "The deviated clause (MAR 2025) leaves paragraphs (a)(1)(vii) and (viii) '[Reserved]', so FAR 52.222-21 (Prohibition of Segregated Facilities) and 52.222-26 (Equal Opportunity) are not incorporated, unlike the eCFR version.",
+    "maps_quote": "(vii) [Reserved]",
+    "ecfr_quote": "(vii) 52.222-21, Prohibition of Segregated Facilities (APR 2015)."
+   },
+   {
+    "maps_clause": "52.219-14",
+    "maps_title_as_written": "Limitations on Subcontracting (DEVIATION 2021-O0008)",
+    "deviation_id": "2021-O0008",
+    "baseline_ecfr_clause": "52.219-14",
+    "difference_vs_ecfr": "The deviated clause permits excluding 'certain other direct costs and certain work performed outside the United States' from the services limitation base and adds paragraphs (e)(1)(i) and (ii) not in the eCFR version.",
+    "maps_quote": "Services (except construction), it will not pay more than 50 percent of the amount paid by the Government for contract performance, excluding certain other direct costs and certain work performed outside the United States (see paragraph (e)(1)(i)), to subcontractors that are not similarly situated entities.",
+    "ecfr_quote": "Services (except construction), it will not pay more than 50 percent of the amount paid by the Government for contract performance to subcontractors that are not similarly situated entities."
+   },
+   {
+    "maps_clause": "52.204-8",
+    "maps_title_as_written": "Annual Representations and Certifications. (DEVIATION 2025-O0003 and 2025-O0004)",
+    "deviation_id": "2025-O0003 and 2025-O0004",
+    "baseline_ecfr_clause": "52.204-8",
+    "difference_vs_ecfr": "The deviated provision lowers the applicability threshold for the 52.203-11 certification from $200,000 to $150,000 and inserts NAICS 541611 and the $24.5M size standard.",
+    "maps_quote": "(ii) 52.203-11, Certification and Disclosure Regarding Payments to Influence Certain Federal Transactions. This provision applies to solicitations expected to exceed $150,000.",
+    "ecfr_quote": "(ii) 52.203-11, Certification and Disclosure Regarding Payments to Influence Certain Federal Transactions. This provision applies to solicitations expected to exceed $200,000."
+   },
+   {
+    "maps_clause": "52.219-28",
+    "maps_title_as_written": "Postaward Small Business Program Rerepresentation. (Deviation 2026-O0038)",
+    "deviation_id": "2026-O0038",
+    "baseline_ecfr_clause": "52.219-28",
+    "difference_vs_ecfr": "The deviated clause renumbers paragraphs and deletes the order-level rerepresentation requirements that appear in FAR 52.219-28(c); paragraph (c) in the solicitation instead addresses the applicable size standard.",
+    "maps_quote": "(c) The Contractor shall rerepresent its size status in accordance with the size standard in effect at the time of this rerepresentation that corresponds to the North American Industry Classification System (NAICS) code(s) assigned to this contract.",
+    "ecfr_quote": "If the Contractor represented its status as any of the small business concerns identified at 19.000(a)(3) prior to award of this contract, the Contractor shall rerepresent its size and socioeconomic status according to paragraph (f) of this clause or, if applicable, paragraph (h) of this clause, for the NAICS code assigned to an order"
+   },
+   {
+    "maps_clause": "52.216-22",
+    "maps_title_as_written": "Indefinite Quantity. (Deviation 2026-O0038)",
+    "deviation_id": "2026-O0038",
+    "baseline_ecfr_clause": "52.216-22",
+    "difference_vs_ecfr": "The deviated clause uses 'ordering period' rather than 'effective period' and expressly permits order options to be exercised after the ordering period ends but before the order's period of performance ends.",
+    "maps_quote": "which may include order options to be exercised after the ordering period of this contract but before the end of the period of performance of the order",
+    "ecfr_quote": "Any order issued during the effective period of this contract and not completed within that period shall be completed by the Contractor within the time specified in the order."
+   },
+   {
+    "maps_clause": "252.225-7964",
+    "title_as_text_written": "Restriction on Acquisition of Fuel for Overseas Contingency Operations. (DEVIATION 2026-O0041)",
+    "deviation_id": "2026-O0041",
+    "baseline_ecfr_clause": "252.225-7065",
+    "difference_vs_ecfr": "The deviated provision cross-references FAR subpart 40.2 instead of FAR subpart 25.7 (Prohibited Sources). FAR subpart 40.2 addresses security prohibitions and exclusions, not OFAC sanctions.",
+    "maps_quote": "See Federal Acquisition Regulation subpart 40.2 and the Office of Foreign Assets Control website at https://ofac.treasury.gov/sanctions-programs-and-country-information for prohibited sources.",
+    "ecfr_quote": "See Federal Acquisition Regulation subpart 25.7 and the Office of Foreign Assets Control website at https://ofac.treasury.gov/sanctions-programs-and-country-information for prohibited sources."
+   },
+   {
+    "maps_clause": "252.234-7999",
+    "maps_title_as_written": "Earned Value Management System. (DEVIATION 2026-O0011)",
+    "deviation_id": "2026-O0011",
+    "baseline_ecfr_clause": "252.234-7002",
+    "difference_vs_ecfr": "The deviation raises the dollar threshold for formal EVMS determination and subcontractor compliance from $50 million to $100 million and adds a 'primarily for software' qualifier for subcontract flowdown.",
+    "maps_quote": "(c) If this contract has a value of $100 million or more, the Contractor shall use an EVMS that has been determined to be acceptable by the Cognizant Federal Agency (CFA).",
+    "ecfr_quote": "If this contract has a value of $50 million or more, the Contractor shall use an EVMS that has been determined to be acceptable by the Cognizant Federal Agency (CFA)."
+   },
+   {
+    "maps_clause": "52.230-1",
+    "maps_title_as_written": "Cost Accounting Standards Notices and Certification. (Deviation 2026-O0038)",
+    "deviation_id": "2026-O0038",
+    "baseline_ecfr_clause": "52.230-1",
+    "difference_vs_ecfr": "The deviated provision cites FAR 30.205(b) for the lower CAS threshold; the eCFR provision cites FAR 30.201-4(b). The FAR text supplied does not contain a section 30.205.",
+    "maps_quote": "Any contract in excess of the lower CAS threshold specified in Federal Acquisition Regulation (FAR) 30.205(b) resulting from this solicitation will be subject to the requirements of the Cost Accounting Standards Board (48 CFR chapter 99), except for those contracts which are exempt as specified in 48 CFR 9903.201-1.",
+    "ecfr_quote": "Any contract in excess of the lower CAS threshold specified in Federal Acquisition Regulation (FAR) 30.201-4(b) resulting from this solicitation will be subject to the requirements of the Cost Accounting Standards Board (48 CFR chapter 99), except for those contracts which are exempt as specified in 48 CFR 9903.201-1."
+   },
+   {
+    "maps_clause": "252.215-7010",
+    "maps_title_as_written": "Requirements for Certified Cost or Pricing Data and Data Other Than Certified Cost or Pricing Data. (DEVIATION 2024-O0007)",
+    "deviation_id": "2024-O0007",
+    "baseline_ecfr_clause": "252.215-7010",
+    "difference_vs_ecfr": "Implements the 10 U.S.C. 3702 pilot under section 890 of the NDAA FY 2019 (as amended): the offeror submits only the subset of cost or pricing data listed by the contracting officer instead of the full Table 15-2 submission, and the certificate language is replaced. The listed subset is left blank in the solicitation.",
+    "maps_quote": "In lieu of providing complete cost or pricing data, as defined in FAR 2.101, the Offeror shall submit a subset of cost or pricing data and supporting attachments as follows:",
+    "ecfr_quote": "The Offeror shall prepare and submit certified cost or pricing data and supporting attachments in accordance with the instructions contained in Table 15-2 of FAR 15.408, which is incorporated by reference with the same force and effect as though it were inserted here in full text."
+   }
+  ],
+  "flowdown_matrix": [
+   {
+    "clause": "52.204-21",
+    "title": "Basic Safeguarding of Covered Contractor Information Systems",
+    "type": "mandatory",
+    "trigger_or_threshold": "Subcontracts (including commercial, other than COTS) where the subcontractor may have Federal contract information in its information system",
+    "flowdown_paragraph_reference": "52.204-21(c)",
+    "source": "FAR",
+    "quote": "The Contractor shall include the substance of this clause, including this paragraph (c), in subcontracts under this contract (including subcontracts for the acquisition of commercial products or commercial services, other than commercially available off-the-shelf items), in which the subcontractor may have Federal contract information residing in or transiting through its information system."
+   },
+   {
+    "clause": "52.203-17",
+    "title": "Contractor Employee Whistleblower Rights",
+    "type": "mandatory",
+    "trigger_or_threshold": "All subcontracts (not applicable to DoD, NASA, Coast Guard, or intelligence-community elements per FAR 3.900(a))",
+    "flowdown_paragraph_reference": "52.203-17(c)",
+    "source": "FAR",
+    "quote": "The Contractor shall insert the substance of this clause, including this paragraph (c), in all subcontracts."
+   },
+   {
+    "clause": "52.204-25",
+    "title": "Prohibition on Contracting for Certain Telecommunications and Video Surveillance Services or Equipment",
+    "type": "mandatory",
+    "trigger_or_threshold": "All subcontracts and other contractual instruments, including commercial; exclude paragraph (b)(2)",
+    "flowdown_paragraph_reference": "52.204-25(e)",
+    "source": "FAR",
+    "quote": "The Contractor shall insert the substance of this clause, including this paragraph (e) and excluding paragraph (b)(2), in all subcontracts and other contractual instruments, including subcontracts for the acquisition of commercial products or commercial services."
+   },
+   {
+    "clause": "52.204-27",
+    "title": "Prohibition on a ByteDance Covered Application",
+    "type": "mandatory",
+    "trigger_or_threshold": "All subcontracts, including commercial; exception only if OMB M-23-13 exception granted",
+    "flowdown_paragraph_reference": "52.204-27(c)",
+    "source": "FAR",
+    "quote": "The Contractor shall insert the substance of this clause, including this paragraph (c), in all subcontracts, including subcontracts for the acquisition of commercial products or commercial services."
+   },
+   {
+    "clause": "52.222-50",
+    "title": "Combating Trafficking in Persons",
+    "type": "mandatory",
+    "trigger_or_threshold": "All subcontracts and contracts with agents; compliance plan required where value over $700,000 and work outside the U.S.",
+    "flowdown_paragraph_reference": "52.222-50(i)(1)",
+    "source": "FAR",
+    "quote": "The Contractor shall include the substance of this clause, including this paragraph (i), in all subcontracts and in all contracts with agents."
+   },
+   {
+    "clause": "52.222-54",
+    "title": "Employment Eligibility Verification",
+    "type": "conditional",
+    "trigger_or_threshold": "Each subcontract for services or construction, value more than $3,500, performed in the United States",
+    "flowdown_paragraph_reference": "52.222-54(e)",
+    "source": "FAR",
+    "quote": "The Contractor shall include the requirements of this clause, including this paragraph (e) (appropriately modified for identification of the parties), in each subcontract thatâ"
+   },
+   {
+    "clause": "252.204-7012",
+    "title": "Safeguarding Covered Defense Information and Cyber Incident Reporting",
+    "type": "mandatory",
+    "trigger_or_threshold": "Subcontracts for operationally critical support or where subcontract performance involves covered defense information",
+    "flowdown_paragraph_reference": "252.204-7012(m)(1)",
+    "source": "DFARS",
+    "quote": "Include this clause, including this paragraph (m), in subcontracts, or similar contractual instruments, for operationally critical support, or for which subcontract performance will involve covered defense information, including subcontracts for commercial products or commercial services, without alteration, except to identify the parties."
+   },
+   {
+    "clause": "252.204-7021",
+    "title": "Contractor Compliance With the Cybersecurity Maturity Model Certification Level Requirements",
+    "type": "mandatory",
+    "trigger_or_threshold": "Subcontracts that will process, store, or transmit FCI or CUI (not COTS); flow the correct CMMC level per 32 CFR 170.23",
+    "flowdown_paragraph_reference": "252.204-7021(f)(1)",
+    "source": "MAPS",
+    "quote": "Insert the substance of this clause, including this paragraph (f) and excluding paragraph (e)(1), in subcontracts and other contractual instruments, including those for the acquisition of commercial products or commercial services, excluding commercially available off-the-shelf items, if the subcontract or other contractual instrument will contain a requirement to process, store, or transmit FCI or CUI"
+   },
+   {
+    "clause": "252.204-7009",
+    "title": "Limitations on the Use or Disclosure of Third-Party Contractor Reported Cyber Incident Information",
+    "type": "conditional",
+    "trigger_or_threshold": "Subcontracts for services supporting the Government's cyber-incident reporting/safeguarding activities",
+    "flowdown_paragraph_reference": "252.204-7009(c)",
+    "source": "DFARS",
+    "quote": "The Contractor shall include this clause, including this paragraph (c), in subcontracts, or similar contractual instruments, for services that include support for the Government's activities related to safeguarding covered defense information and cyber incident reporting, including subcontracts for commercial products and commercial services, without alteration, except to identify the parties."
+   },
+   {
+    "clause": "252.204-7020",
+    "title": "NIST SP 800-171 DoD Assessment Requirements",
+    "type": "mandatory",
+    "trigger_or_threshold": "All subcontracts and other contractual instruments, including commercial (excluding COTS); subcontractor must have a current Basic Assessment",
+    "flowdown_paragraph_reference": "252.204-7020(g)(1)",
+    "source": "DFARS",
+    "quote": "The Contractor shall insert the substance of this clause, including this paragraph (g), in all subcontracts and other contractual instruments, including subcontracts for the acquisition of commercial products or commercial services (excluding commercially available off-the-shelf items)."
+   },
+   {
+    "clause": "252.246-7008",
+    "title": "Sources of Electronic Parts",
+    "type": "conditional",
+    "trigger_or_threshold": "Subcontracts for electronic parts or assemblies containing them, unless the subcontractor is the original manufacturer",
+    "flowdown_paragraph_reference": "252.246-7008(e)",
+    "source": "DFARS",
+    "quote": "The Contractor shall include the substance of this clause, including this paragraph (e), in subcontracts, including subcontracts for commercial products, that are for electronic parts or assemblies containing electronic parts, unless the subcontractor is the original manufacturer."
+   },
+   {
+    "clause": "252.247-7023",
+    "title": "Transportation of Supplies by Sea",
+    "type": "conditional",
+    "trigger_or_threshold": "Subcontracts above the simplified acquisition threshold (substance of (a)-(f) at or below the SAT)",
+    "flowdown_paragraph_reference": "252.247-7023(j)(1)",
+    "source": "DFARS",
+    "quote": "The Contractor shall insert the substance of this clause, including this paragraph (j), in subcontracts that exceed the simplified acquisition threshold in part 2 of the Federal Acquisition Regulation."
+   },
+   {
+    "clause": "252.225-7052",
+    "title": "Restriction on the Acquisition of Certain Magnets, Tantalum, and Tungsten",
+    "type": "conditional",
+    "trigger_or_threshold": "Subcontracts for items containing a covered material, unless an exception in paragraph (c) applies",
+    "flowdown_paragraph_reference": "252.225-7052(d)",
+    "source": "DFARS",
+    "quote": "The Contractor shall insert the substance of this clause, including this paragraph (d), in subcontracts and other contractual instruments that are for items containing a covered material, including subcontracts and other contractual instruments for commercial products, unless an exception in paragraph (c) of this clause applies."
+   },
+   {
+    "clause": "252.244-7000",
+    "title": "Subcontracts for Commercial Products or Commercial Services",
+    "type": "mandatory",
+    "trigger_or_threshold": "All subcontracts awarded under the contract, including commercial",
+    "flowdown_paragraph_reference": "252.244-7000(c)",
+    "source": "DFARS",
+    "quote": "The Contractor shall include the terms of this clause, including this paragraph (c), in subcontracts awarded under this contract, including subcontracts for the acquisition of commercial products or commercial services."
+   },
+   {
+    "clause": "52.244-6",
+    "title": "Subcontracts for Commercial Products and Commercial Services",
+    "type": "mandatory",
+    "trigger_or_threshold": "All subcontracts (when the prime is not a commercial acquisition)",
+    "flowdown_paragraph_reference": "52.244-6(d)",
+    "source": "FAR",
+    "quote": "The Contractor shall include the terms of this clause, including this paragraph (d), in subcontracts awarded under this contract."
+   },
+   {
+    "clause": "52.219-9",
+    "title": "Small Business Subcontracting Plan",
+    "type": "mandatory",
+    "trigger_or_threshold": "Subcontracts offering further subcontracting opportunities over the FAR 19.702(a) threshold",
+    "flowdown_paragraph_reference": "52.219-9(d)(9)",
+    "source": "FAR",
+    "quote": "Assurances that the Offeror will include the clause of this contract entitled âUtilization of Small Business Concernsâ in all subcontracts that offer further subcontracting opportunities"
+   },
+   {
+    "clause": "52.222-41",
+    "title": "Service Contract Labor Standards",
+    "type": "conditional",
+    "trigger_or_threshold": "All subcontracts subject to the Service Contract Labor Standards statute",
+    "flowdown_paragraph_reference": "52.222-41(l)",
+    "source": "FAR",
+    "quote": "The Contractor agrees to insert this clause in all subcontracts subject to the Service Contract Labor Standards statute."
+   },
+   {
+    "clause": "52.222-62",
+    "title": "Paid Sick Leave Under Executive Order 13706",
+    "type": "conditional",
+    "trigger_or_threshold": "All subcontracts regardless of dollar value subject to SCLS or WRR, performed in whole or part in the United States",
+    "flowdown_paragraph_reference": "52.222-62(m)",
+    "source": "FAR",
+    "quote": "The Contractor shall insert the substance of this clause, including this paragraph (m), in all subcontracts, regardless of dollar value, that are subject to the Service Contract Labor Standards statute or the Wage Rate Requirements (Construction) statute, and are to be performed in whole or in part in the United States."
+   },
+   {
+    "clause": "52.222-55",
+    "title": "Minimum Wages for Contractor Workers Under Executive Order 14026",
+    "type": "conditional",
+    "trigger_or_threshold": "All subcontracts regardless of dollar value subject to SCLS or WRR, performed in whole or part in the United States",
+    "flowdown_paragraph_reference": "52.222-55(k)",
+    "source": "FAR",
+    "quote": "The Contractor shall include the substance of this clause, including this paragraph (k) in all subcontracts, regardless of dollar value, that are subject to the Service Contract Labor Standards statute or the Wage Rate Requirements (Construction) statute, and are to be performed in whole or in part in the United States."
+   },
+   {
+    "clause": "52.225-13",
+    "title": "Restrictions on Certain Foreign Purchases",
+    "type": "mandatory",
+    "trigger_or_threshold": "All subcontracts",
+    "flowdown_paragraph_reference": "52.225-13(c)",
+    "source": "FAR",
+    "quote": "The Contractor shall insert this clause, including this paragraph (c), in all subcontracts."
+   },
+   {
+    "clause": "52.247-64",
+    "title": "Preference for Privately Owned U.S.-Flag Commercial Vessels",
+    "type": "conditional",
+    "trigger_or_threshold": "All subcontracts or purchase orders except those described in paragraph (e)(4)",
+    "flowdown_paragraph_reference": "52.247-64(d)",
+    "source": "FAR",
+    "quote": "The Contractor shall insert the substance of this clause, including this paragraph (d), in all subcontracts or purchase orders under this contract, except those described in paragraph (e)(4)."
+   },
+   {
+    "clause": "252.227-7013",
+    "title": "Rights in Technical DataâOther Than Commercial Products and Commercial Services",
+    "type": "conditional",
+    "trigger_or_threshold": "Subcontracts for noncommercial technical data, or commercial technical data developed in part at Government expense",
+    "flowdown_paragraph_reference": "252.227-7013(l)(2)",
+    "source": "DFARS",
+    "quote": "the Contractor shall use this same clause in the subcontract or other contractual instrument, including subcontracts or other contractual instruments for commercial products or commercial services, and require its subcontractors or suppliers to do so, without alteration, except to identify the parties."
+   },
+   {
+    "clause": "252.235-7004",
+    "title": "Protection of Human Subjects",
+    "type": "conditional",
+    "trigger_or_threshold": "Subcontracts that may include research involving human subjects (including exempt research)",
+    "flowdown_paragraph_reference": "252.235-7004(f)",
+    "source": "DFARS",
+    "quote": "The Contractor shall include the substance of this clause, including this paragraph (f), in all subcontracts that may include research involving human subjects in accordance with 32 CFR Part 219, DoD Directive 3216.02, and 10 U.S.C. 980, including research that meets exemption criteria under 32 CFR 219.101(b)."
+   },
+   {
+    "clause": "252.225-7048",
+    "title": "Export-Controlled Items",
+    "type": "mandatory",
+    "trigger_or_threshold": "All subcontracts",
+    "flowdown_paragraph_reference": "252.225-7048(e)",
+    "source": "DFARS",
+    "quote": "The Contractor shall include the substance of this clause, including this paragraph (e), in all subcontracts."
+   },
+   {
+    "clause": "252.204-7021",
+    "title": "Contractor Compliance With the CMMC Level Requirements (contractor obligations at subcontract award)",
+    "type": "mandatory",
+    "trigger_or_threshold": "Prime must verify subcontractor CMMC status before subcontract award",
+    "flowdown_paragraph_reference": "252.204-7021(f)(2)",
+    "source": "MAPS",
+    "quote": "Prior to awarding a subcontract or other contractual instrument, ensure that the subcontractor has a current CMMC certificate or current CMMC status at the CMMC level that is appropriate for the information that is being flowed down to the subcontractor based on the requirements at 32 CFR 170.23."
+   }
+  ],
+  "silent_ibr_traps": [
+   {
+    "clause": "52.227-14",
+    "source": "FAR",
+    "quote": "As prescribed in 27.409(b)(2), substitute the following definition for limited rights data in paragraph (a) of the basic clause:",
+    "trap": "Section I incorporates 52.227-14 together with Alternates I, II, III, IV, and V at the same time. Alternate I substitutes a definition for limited rights data, Alternate II and III prescribe notices for data the basic clause allows the contractor to withhold, and Alternate IV substitutes paragraph (c)(1) to let the contractor assert copyright in any data first produced without prior approval. These alternates are mutually exclusive in practice, and the overlap will be litigated on individual data deliverables unless resolved by modification.",
+    "risk": "high"
+   },
+   {
+    "clause": "52.216-19",
+    "source": "MAPS",
+    "quote": "(1) Any order for a single item in excess of ____[insert dollar figure or quantity];",
+    "trap": "The maximum-order limitations are left blank, so the contractor's obligation to honor orders of any size is undefined, and the clause's 'return the order within __ days' protection also has a blank.",
+    "risk": "medium"
+   },
+   {
+    "clause": "52.216-22",
+    "source": "MAPS",
+    "quote": "provided, that the Contractor shall not be required to make any deliveries under this contract after ____ [insert date].",
+    "trap": "The final delivery date is blank in an IDIQ with a 10-year ordering period; the contractor's obligation to accept orders after the ordering period depends on the (d) text and an unfilled date.",
+    "risk": "medium"
+   },
+   {
+    "clause": "52.222-2",
+    "source": "MAPS",
+    "quote": "(a) The use of overtime is authorized under this contract if the overtime premium cost does not exceed * ____ or the overtime premium is paid for work",
+    "trap": "The overtime premium dollar limit is blank; absent a filled-in amount, any overtime premium beyond the listed categories must be approved under DFARS 222.103-4 before payment.",
+    "risk": "medium"
+   },
+   {
+    "clause": "252.245-7005",
+    "source": "DFARS",
+    "quote": "the Contractor shall report the updated status of the property to the GFP module within 7 business days of the date the change in status occurs, unless otherwise specified in the contract.",
+    "trap": "Requires continuous reporting of Government property in the PIEE GFP module (receipt, transfer, shipment, loss, disposition) within 7 business days, plus plant-clearance schedules through the module, even though the solicitation nowhere mentions PIEE registration.",
+    "risk": "high"
+   },
+   {
+    "clause": "252.247-7023",
+    "source": "DFARS",
+    "quote": "Notify the Contracting Officer and Maritime Administration (MARAD) at [address omitted]â",
+    "trap": "Requires notification within 3 business days after award when sea transport is anticipated, a request to MARAD for any foreign-flag waiver at least 45 days before sailing, submission of each ocean bill of lading within 30 days, and a final-invoice representation. Missing documentation makes the final invoice improper under the Prompt Payment clause.",
+    "risk": "high"
+   },
+   {
+    "clause": "52.232-20",
+    "source": "FAR",
+    "quote": "(1) The costs the Contractor expects to incur under this contract in the next 60 days, when added to all costs previously incurred, will exceed 75 percent of the estimated cost specified in the Schedule; or",
+    "trap": "Limitation of Cost is incorporated (with a deviation); the contractor must give written notice at 75 percent of estimated cost and may not continue past the estimated cost without a written increase. It is easy to overlook in an IDIQ where costs are managed per order.",
+    "risk": "medium"
+   },
+   {
+    "clause": "52.244-2",
+    "source": "MAPS",
+    "quote": "(c) If the Contractor does not have an approved purchasing system, consent to subcontract is required for any subcontract thatâ",
+    "trap": "Consent and advance-notification obligations attach to cost-reimbursement, T&M and labor-hour subcontracts (and FFP over the greater of the SAT or 5 percent), and paragraph (e) requires a negotiation memorandum with cost or pricing data before consent is requested; the solicitation flowdown notes do not mention this.",
+    "risk": "high"
+   },
+   {
+    "clause": "252.211-7003",
+    "source": "MAPS",
+    "quote": "(iii) Subassemblies, components, and parts embedded within delivered items, items with warranty requirements, DoD serially managed reparables and DoD serially managed nonreparables as specified in Attachment Number ____.",
+    "trap": "The IUID attachment number is blank, yet the contractor must mark items of $5,000 or more at delivery, register the UII, and report via WAWF; the contractor must also obtain the data needed to determine the Government's unit acquisition cost at delivery.",
+    "risk": "medium"
+   },
+   {
+    "clause": "52.225-13",
+    "source": "FAR",
+    "quote": "The Contractor shall not acquire, for use in the performance of this contract, any supplies or services if any proclamation, Executive order, or statute administered by OFAC, or if OFAC's implementing regulations at 31 CFR chapter V, would prohibit such a transaction by a person subject to the jurisdiction of the United States.",
+    "trap": "The sanctions screen applies to every subcontractor acquisition, with no solicitation-level list of prohibited sources; the contractor must perform its own OFAC screening and document it."
+   },
+   {
+    "clause": "52.233-1",
+    "source": "FAR",
+    "quote": "A claim by the Contractor shall be made in writing and, unless otherwise stated in this contract, submitted within 6 years after accrual of the claim to the Contracting Officer for a written decision.",
+    "trap": "The Disputes clause (via 52.213-4) imposes a 6-year claim filing limit, a certification requirement over $100,000, and a continuing-performance obligation pending final decision; the 60-day contracting officer decision timelines are statutory and easy to miss.",
+    "risk": "medium"
+   },
+   {
+    "clause": "252.240-7997",
+    "source": "MAPS",
+    "quote": "252.240-7997 NIST SP 800-171 DoD Assessment Requirements. (DEVIATION 2026-O0025)",
+    "trap": "The contractor must have a current Basic NIST SP 800-171 DoD Assessment posted in SPRS at time of award (and for options), and must post Medium/High assessment data; the deviated text is not reproduced in the solicitation, so its requirements cannot be read from the RFP.",
+    "risk": "high"
+   }
+  ],
+  "notes": [
+   {
+    "id": "N1",
+    "clauses": [
+     "L.1",
+     "SF 33 item 9",
+     "M.2",
+     "L.2.2.1"
+    ],
+    "observation": "There are two closing dates. L.1 states general proposals are due 'NLT 1200 Eastern Time on 22 June 2026' while SF 33 block 9 shows 11:59 AM on 14DEC2026 and L.1 states SBTA proposals are due 'NLT 11:59:59 AM Eastern Time on14 December 2026'. Section M references 22 June 2026 as the recency date. Offerors should confirm which date controls for their proposal type."
+   },
+   {
+    "id": "N2",
+    "clauses": [
+     "H.11.1",
+     "252.232-7004",
+     "252.232-7004 (Deviation 2020-O0010)"
+    ],
+    "observation": "H.11.1 says 'DFARS 252.232-7004 applies as modified by Class Deviation 2016-O0002', but Section I lists 252.232-7004 as 'DoD Progress Payment Rates (DEVIATION 2020-O0010)'. The deviation numbers are inconsistent."
+   },
+   {
+    "id": "N3",
+    "clauses": [
+     "H.3",
+     "15.404-4"
+    ],
+    "observation": "H.3 caps CPFF fees at 5 percent (non-R&D) and 7 percent (R&D), below the 10/15 percent statutory limits in FAR 15.404-4(c)(4)(i). This is more restrictive than the FAR and is not a conflict, but offerors should price to the lower cap."
+   },
+   {
+    "id": "N4",
+    "clauses": [
+     "52.204-8",
+     "H.12.3",
+     "52.219-28 (Alternate I)"
+    ],
+    "observation": "52.204-8 identifies a single NAICS code (541611) with a $24.5M size standard, while H.12.3 and 52.219-28 Alternate I reference five NAICS codes (541330, 541611, 541715, 541512, 541519) with different size standards."
+   },
+   {
+    "id": "N5",
+    "clauses": [
+     "52.219-28 (Alternate I)",
+     "19.309(c)(2)"
+    ],
+    "observation": "Alternate I of 52.219-28 is included, but FAR 19.309(c)(2) authorizes it only for multiple-award contracts with more than one NAICS code, and only for solicitations issued after October 1, 2028."
+   },
+   {
+    "id": "N6",
+    "clauses": [
+     "L.2.2.1",
+     "M.3"
+    ],
+    "observation": "The CPARS screening threshold is stated differently for large businesses ('If 5% or more of the element ratings are MARGINAL or below') and small businesses ('If five (5) or more of the element ratings are MARGINAL or below')."
+   },
+   {
+    "id": "N7",
+    "clauses": [
+     "M.5.7.3"
+    ],
+    "observation": "The Schedule scoring tiers appear inverted: AQL is defined as 100% of the schedule, yet 5,000 points are awarded for 'greater than 50.00% of the AQL' and only 1,000 points 'if AQL has been met'."
+   },
+   {
+    "id": "N8",
+    "clauses": [
+     "52.216-1",
+     "52.216-18"
+    ],
+    "observation": "52.216-1 (Type of Contract) and the ordering period dates in 52.216-18 are left blank; the base contract is IDIQ with FFP, T&M, and cost-reimbursement at order level."
+   },
+   {
+    "id": "N9",
+    "clauses": [
+     "52.244-6",
+     "52.244-6 (DEVIATION 2025-O0003)"
+    ],
+    "observation": "52.244-6 appears twice in Section I with different dates and deviations (DEVIATION 2025-O0003, dated 2026-02, and Deviation 2026-O0038, dated 2026-04); the operative version is ambiguous."
+   },
+   {
+    "id": "N10",
+    "clauses": [
+     "M.1",
+     "M.2",
+     "15.101-2",
+     "215.101-2-70"
+    ],
+    "observation": "The basis for award is 'highest technically rated' with only a price-reasonableness check (M.6). That is not LPTA under FAR 15.101-2 (no lowest-price comparison among acceptable offers), and it is not a tradeoff under FAR 15.101-1. DFARS 215.101-2-70(a)(2)(i) also cautions against LPTA for IT, cybersecurity, and other knowledge-based professional services, which are the core of this acquisition."
+   }
+  ],
+  "limitations": "The text of several incorporated class deviations is not reproduced in the solicitation (e.g., 252.204-7012 Deviation 2024-O0013 Revision 1, 52.230-2, 52.232-20, 52.223-23 Deviation 2025-O0004, 252.219-7996 Deviation 2026-O0037, 252.244-7998/-7999 Deviation 2026-O0015, 252.246-7998 Deviation 2026-O0035, 252.240-7997 Deviation 2026-O0025, 252.242-7997 through -7999 Deviation 2026-O0050), so their differences from the eCFR baseline could not be verified. Many Section I clauses are incorporated by reference only, and the FAR/DFARS excerpts supplied are partial; some clause dates in the solicitation list could not be matched to the supplied eCFR text. CPARS data, SAM registration status, CAGE/UEI data, facility clearances, ISO and CMMC certificates, and the actual price reasonableness of the $50-$100 FFP were not available for verification. Size-standard and affiliation determinations were not performed."
+ }
+}

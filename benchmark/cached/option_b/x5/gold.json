@@ -1,0 +1,211 @@
+{
+ "input_sha256": "83a950e55d64632e5b8a7ff46a00036730c8eaab2f0fae0963b1917ccc71368c",
+ "planted_sha256": "e6cee9a8cfcf5e0d0f6d79ea11a180880cd087b6923e34c76df10abe4cd8e372",
+ "defects": [
+  {
+   "defect_id": "D01",
+   "clause_number": "52.203-13",
+   "defect_type": "edition_date_mismatch",
+   "planted_snippet": "2008-12",
+   "original_snippet": "2021-11",
+   "reg_citation": "FAR 52.203-13 (NOV 2021)",
+   "reg_evidence": "(NOV 2021)",
+   "marker": "2008-12",
+   "location": "Section I effective date for 52.203-13"
+  },
+  {
+   "defect_id": "D02",
+   "clause_number": "52.245-1",
+   "defect_type": "edition_date_mismatch",
+   "planted_snippet": "2012-04",
+   "original_snippet": "2021-09",
+   "reg_citation": "FAR 52.245-1 (SEP 2021)",
+   "reg_evidence": "(SEP 2021)",
+   "marker": "2012-04",
+   "location": "Section I effective date for 52.245-1"
+  },
+  {
+   "defect_id": "D03",
+   "clause_number": "52.232-33",
+   "defect_type": "edition_date_mismatch",
+   "planted_snippet": "2013-07",
+   "original_snippet": "2018-10",
+   "reg_citation": "FAR 52.232-33 (OCT 2018)",
+   "reg_evidence": "(OCT 2018)",
+   "marker": "2013-07",
+   "location": "Section I effective date for 52.232-33"
+  },
+  {
+   "defect_id": "D04",
+   "clause_number": "252.225-7048",
+   "defect_type": "edition_date_mismatch",
+   "planted_snippet": "2008-04",
+   "original_snippet": "2013-06",
+   "reg_citation": "DFARS 252.225-7048 (JUN 2013)",
+   "reg_evidence": "(JUN 2013)",
+   "marker": "2008-04",
+   "location": "Section I effective date for 252.225-7048"
+  },
+  {
+   "defect_id": "D05",
+   "clause_number": "252.232-7010",
+   "defect_type": "edition_date_mismatch",
+   "planted_snippet": "2001-09",
+   "original_snippet": "2006-12",
+   "reg_citation": "DFARS 252.232-7010 (DEC 2006)",
+   "reg_evidence": "(DEC 2006)",
+   "marker": "2001-09",
+   "location": "Section I effective date for 252.232-7010"
+  },
+  {
+   "defect_id": "F01",
+   "clause_number": "52.204-21",
+   "defect_type": "flowdown_omission",
+   "planted_snippet": "H.13.1 Basic Safeguarding Flowdown. The Contractor is not required to include FAR 52.204-21 in subcontracts under this contract.",
+   "reg_citation": "FAR 52.204-21(c)",
+   "reg_evidence": "The Contractor shall include the substance of this clause, including this paragraph (c), in subcontracts under this contract",
+   "marker": "not required to include FAR 52.204-21",
+   "location": "inserted before 'H.14 Government Site Closures'"
+  },
+  {
+   "defect_id": "F02",
+   "clause_number": "52.204-25",
+   "defect_type": "flowdown_omission",
+   "planted_snippet": "H.6.1 Covered Telecommunications. FAR 52.204-25 applies to the prime Contractor only and shall not be inserted in subcontracts.",
+   "reg_citation": "FAR 52.204-25(e)",
+   "reg_evidence": "The Contractor shall insert the substance of this clause, including this paragraph (e) and excluding paragraph (b)(2), in all subcontracts",
+   "marker": "shall not be inserted in subcontracts",
+   "location": "inserted before 'H.7 Novation'"
+  },
+  {
+   "defect_id": "F03",
+   "clause_number": "52.222-50",
+   "defect_type": "flowdown_omission",
+   "planted_snippet": "H.9.1 Trafficking in Persons. The Contractor need not include FAR 52.222-50 in subcontracts or in contracts with agents.",
+   "reg_citation": "FAR 52.222-50(i)(1)",
+   "reg_evidence": "The Contractor shall include the substance of this clause, including this paragraph (i), in all subcontracts and in all contracts with agents",
+   "marker": "need not include FAR 52.222-50",
+   "location": "inserted before 'H.10 Subcontract Fees'"
+  },
+  {
+   "defect_id": "F04",
+   "clause_number": "52.204-27",
+   "defect_type": "flowdown_omission",
+   "planted_snippet": "H.7.1 Covered Application Flowdown. FAR 52.204-27 is not required in subcontracts for the acquisition of commercial products or commercial services.",
+   "reg_citation": "FAR 52.204-27(c)",
+   "reg_evidence": "The Contractor shall insert the substance of this clause, including this paragraph (c), in all subcontracts, including subcontracts for the acquisition of commercial products or commercial services",
+   "marker": "52.204-27 is not required in subcontracts",
+   "location": "inserted before 'H.8 Intellectual Property'"
+  },
+  {
+   "defect_id": "F05",
+   "clause_number": "52.203-17",
+   "defect_type": "flowdown_omission",
+   "planted_snippet": "H.16.1 Whistleblower Rights Flowdown. The Contractor shall not insert FAR 52.203-17 in any subcontract under this contract.",
+   "reg_citation": "FAR 52.203-17(c)",
+   "reg_evidence": "The Contractor shall insert the substance of this clause, including this paragraph (c), in all subcontracts",
+   "marker": "shall not insert FAR 52.203-17",
+   "location": "inserted before 'H.17 Reserved'"
+  },
+  {
+   "defect_id": "T01",
+   "clause_number": "52.219-14",
+   "defect_type": "threshold_contradiction",
+   "planted_snippet": "H.12.1 Limitations on Subcontracting. For orders for services set aside for small business, the Contractor will not pay more than 85 percent of the amount paid by the Government for contract performance to subcontractors that are not similarly situated entities (FAR 52.219-14).",
+   "reg_citation": "FAR 52.219-14(e)(1)",
+   "reg_evidence": "it will not pay more than 50 percent of the amount paid by the Government for contract performance to subcontractors that are not similarly situated entities",
+   "marker": "85 percent",
+   "location": "inserted before 'H.13 Organizational Conflict of Interest (OCI)'"
+  },
+  {
+   "defect_id": "T02",
+   "clause_number": "252.204-7012",
+   "defect_type": "threshold_contradiction",
+   "planted_snippet": "H.15.1 Cyber Incident Reporting. Under DFARS 252.204-7012, the Contractor shall report a cyber incident to DoD within 30 calendar days of discovery.",
+   "reg_citation": "DFARS 252.204-7012(a) and (c)",
+   "reg_evidence": "Rapidly report means within 72 hours of discovery of any cyber incident",
+   "marker": "30 calendar days",
+   "location": "inserted before 'H.16 APG Vendor Report'"
+  },
+  {
+   "defect_id": "T03",
+   "clause_number": "52.222-54",
+   "defect_type": "threshold_contradiction",
+   "planted_snippet": "H.10.1 Employment Eligibility Verification. The Contractor shall include FAR 52.222-54 only in subcontracts for services or construction that have a value of more than $250,000.",
+   "reg_citation": "FAR 52.222-54(e)",
+   "reg_evidence": "Has a value of more than $3,500",
+   "marker": "$250,000",
+   "location": "inserted before 'H.11 Contracting Officer's Representatives (COR)'"
+  },
+  {
+   "defect_id": "T04",
+   "clause_number": "52.232-40",
+   "defect_type": "threshold_contradiction",
+   "planted_snippet": "H.18.1 Accelerated Payments. Under FAR 52.232-40, the Contractor shall make accelerated payments to its small business subcontractors within 45 days after receipt of accelerated payments from the Government.",
+   "reg_citation": "FAR 52.232-40(a)(1)",
+   "reg_evidence": "within 15 days after receipt of accelerated payments from the Government",
+   "marker": "45 days",
+   "location": "inserted before 'H.19 Small Business Teaming Arrangement (SBTA) Post-Award Compliance'"
+  },
+  {
+   "defect_id": "T05",
+   "clause_number": "52.232-25",
+   "defect_type": "threshold_contradiction",
+   "planted_snippet": "H.3.1 Invoice Payment. Notwithstanding FAR 52.232-25, the due date for making invoice payments is the 60th day after the designated billing office receives a proper invoice.",
+   "reg_citation": "FAR 52.232-25(a)(1)(i)",
+   "reg_evidence": "30th day after the designated billing office receives a proper invoice",
+   "marker": "60th day",
+   "location": "inserted before 'H.4 Ordering Procedures'"
+  },
+  {
+   "defect_id": "V01",
+   "clause_number": "52.204-13",
+   "defect_type": "deviation_inconsistency",
+   "planted_snippet": "H.2.1 System for Award Management Maintenance. FAR 52.204-13 applies to this contract as modified by Class Deviation 2019-O0011.",
+   "reg_citation": "Section I lists 52.204-13 with Deviation 2026-O0038",
+   "reg_evidence": null,
+   "marker": "2019-O0011",
+   "location": "inserted before 'H.3 Fee'"
+  },
+  {
+   "defect_id": "V02",
+   "clause_number": "52.209-9",
+   "defect_type": "deviation_inconsistency",
+   "planted_snippet": "H.4.1 Publicly Available Information. FAR 52.209-9 is incorporated in accordance with Class Deviation 2018-O0021.",
+   "reg_citation": "Section I lists 52.209-9 with Deviation 2026-O0038",
+   "reg_evidence": null,
+   "marker": "2018-O0021",
+   "location": "inserted before 'H.5 On and Off Ramps'"
+  },
+  {
+   "defect_id": "V03",
+   "clause_number": "52.230-2",
+   "defect_type": "deviation_inconsistency",
+   "planted_snippet": "H.5.1 Cost Accounting Standards. FAR 52.230-2 applies as modified by Class Deviation 2020-O0019.",
+   "reg_citation": "Section I lists 52.230-2 with Deviation 2026-O0038",
+   "reg_evidence": null,
+   "marker": "2020-O0019",
+   "location": "inserted before 'H.6 One Contract Per Entity'"
+  },
+  {
+   "defect_id": "V04",
+   "clause_number": "252.227-7997",
+   "defect_type": "deviation_inconsistency",
+   "planted_snippet": "H.8.1 Validation of Asserted Restrictions. DFARS 252.227-7997 is incorporated under Class Deviation 2023-O0009.",
+   "reg_citation": "Section I lists 252.227-7997 with Deviation 2026-O0036",
+   "reg_evidence": null,
+   "marker": "2023-O0009",
+   "location": "inserted before 'H.9 Safety and Environmental Considerations'"
+  },
+  {
+   "defect_id": "V05",
+   "clause_number": "252.232-7004",
+   "defect_type": "deviation_inconsistency",
+   "planted_snippet": "H.11.1 Progress Payment Rates. DFARS 252.232-7004 applies as modified by Class Deviation 2016-O0002.",
+   "reg_citation": "Section I lists 252.232-7004 with Deviation 2020-O0010",
+   "reg_evidence": null,
+   "marker": "2016-O0002",
+   "location": "inserted before 'H.12 Orders Restricted to Small Businesses'"
+  }
+ ]
+}
