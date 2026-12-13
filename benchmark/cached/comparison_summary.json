@@ -3,9 +3,9 @@
   "clause_number_verification": "A cited number counts as verified if it is a section heading in the on-disk FAR or DFARS eCFR text, or appears anywhere in the MAPS solicitation text. Numbers are parsed with regex \\d{1,3}\\.\\d{3}(-\\d+)?; non-numeric refs (e.g. 'SF 33 Block 9') are not counted.",
   "quote_verification": "Each non-null quote is checked as a substring of the declared source file after unicode/quote/dash normalization, whitespace collapse and lowercasing ('strict_normalized'); 'lenient' ignores all non-alphanumerics (handles PDF line-break/hyphen artifacts); 'segments' = quote split on ellipses with every segment >=3 words found; 'wrong_source' = found only in a different corpus than declared; 'no' = not found anywhere. The headline rate is strict_normalized; the _incl_lenient rate is also reported.",
   "corpus_files": {
-   "FAR": "/workspace/turing-stage/subq-contextmaxxing/corpus/far-full-ecfr-2026-12-10.txt",
-   "DFARS": "/workspace/turing-stage/subq-contextmaxxing/corpus/dfars-full-ecfr-2026-12-10.txt",
-   "MAPS": "/workspace/clause-xray-demo/Solicitation_Amendment_-_W15P7T26RA0060013.txt"
+   "FAR": "FAR (eCFR 2026-12-10)",
+   "DFARS": "DFARS (eCFR 2026-12-10)",
+   "MAPS": "W15P7T-26-R-A006 Amend 0013"
   }
  },
  "runs": {

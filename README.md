@@ -1,5 +1,7 @@
 # Clause X-Ray
 
+Live demo: https://clause-xray.tylerjharden.dev
+
 Clause X-Ray reads a federal solicitation against FAR and DFARS text in one pass. It records cross-clause conflicts, class deviations, subcontractor flowdowns, and incorporated-by-reference duties that the clause title does not state.
 
 The planning window is 4,000,000 tokens: FAR 1,400,000, DFARS 700,000, solicitation 105,000, headroom 1,795,000. Those integers are a budget, not a measurement of Title 48. The measured counts in this repository are the bundled clause store and the constructed exhibit.
