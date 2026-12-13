@@ -431,7 +431,7 @@ def build_live_benchmark(root: Path) -> dict:
         f"for the original full-context call, {_n(limits['naive_bm25_k20'][0])} for naive BM25 k=20, "
         f"and {_n(limits['naive_bm25_k100'][0])} for naive BM25 k=100.",
     ]
-    return {
+    payload = {
         "schema_version": 2,
         "solicitation": "W15P7T-26-R-A006",
         "amendment": "0013",
@@ -456,6 +456,11 @@ def build_live_benchmark(root: Path) -> dict:
         "conflict_lists": conflict_lists,
         "caveats": _caveats(arms, constraints, misses, len(walk), no_clause, no_part, notes),
     }
+    option_b = cached / "option_b" / "summary.json"
+    if option_b.exists():
+        payload["sources"].append("benchmark/cached/option_b/summary.json")
+        payload["option_b"] = _read(option_b)
+    return payload
 
 
 def dumps(payload: dict) -> str:

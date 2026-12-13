@@ -16,3 +16,4 @@ web/.next/
 next-env.d.ts
 artifacts/
 .playwright-mcp/
+.wrangler/

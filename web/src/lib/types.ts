@@ -262,6 +262,65 @@ export type LiveBenchmark = {
   retrieval_misses: string[];
   conflict_lists: Record<string, LiveConflictList>;
   caveats: { id: string; text: string }[];
+  option_b?: OptionB;
+};
+
+export type QuoteStats = {
+  quotes: number;
+  null: number;
+  null_rate: number | null;
+  declared_strict: number | null;
+  declared_lenient: number | null;
+  any_strict: number | null;
+  any_lenient: number | null;
+};
+
+export type OptionBArm = {
+  id: string;
+  label: string;
+  n: number;
+  mean: Record<string, number>;
+  runs: Record<string, number | null>[];
+  quotes: QuoteStats;
+};
+
+export type OptionBOverlap = Record<string, Record<string, number | null>>;
+
+export type GoldScore = {
+  mean_recall: number;
+  pooled_recall: number;
+  pooled_recall_ci95: number[];
+  union_recall: number;
+  union_ci95: number[];
+  consensus_recall: number;
+  consensus_ci95: number[];
+  mean_precision_planted_anchored: number | null;
+  mean_recall_incl_notes?: number;
+  union_recall_incl_notes?: number;
+  per_defect_hits: Record<string, number>;
+  runs: { run: string; recall: number; recall_ci95: number[]; precision_planted_anchored: number | null; found: string[] }[];
+};
+
+export type OptionB = {
+  schema: number;
+  x1: {
+    arms: (QuoteStats & { label: string; after_strict: number | null; after_lenient: number | null })[];
+    repair: Record<string, number>;
+  };
+  x2: { arms: OptionBArm[]; overlap: { by_clause_number: OptionBOverlap; by_finding_class: OptionBOverlap }; legacy: (Omit<OptionBArm, "id">)[] };
+  x3: {
+    solicitation: string;
+    manifest: Record<string, unknown>;
+    retrieval_v2: Record<string, unknown>;
+    arms: OptionBArm[];
+    overlap: { by_clause_number: OptionBOverlap; by_finding_class: OptionBOverlap };
+  };
+  x5: {
+    gold_defects: number;
+    types: Record<string, number>;
+    arms: (OptionBArm & { gold: GoldScore })[];
+    defects: { defect_id: string; clause_number: string; defect_type: string; reg_citation: string; marker: string }[];
+  };
 };
 
 export type Benchmark = {
