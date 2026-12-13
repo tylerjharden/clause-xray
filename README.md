@@ -223,7 +223,7 @@ clause-xray benchmark-view
 
 ### Deploy
 
- `wrangler.toml` describes the Worker (static export in `web/out` served through the `ASSETS` binding, plus `POST /api/analyze`). Credentials come from `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` in the environment; none are stored here. Run `scripts/deploy-worker.sh`.
+ `wrangler.toml` describes the Worker (static export in `web/out` served through the `ASSETS` binding, plus `POST /api/analyze`). Credentials come from `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` in the environment; none are stored here. Run `bash scripts/deploy-worker.sh`.
 
 ### Local rule engine on the constructed exhibit
 
