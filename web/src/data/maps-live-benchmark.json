@@ -1,0 +1,419 @@
+{
+  "schema_version": 1,
+  "solicitation": "W15P7T-26-R-A006",
+  "amendment": "0013",
+  "model": "subq-savant-1.4",
+  "temperature": 1,
+  "window_tokens": 4000000,
+  "sources": [
+    "benchmark/cached/full_context_maps_run.json",
+    "benchmark/cached/rag_baseline_maps_run.json",
+    "benchmark/cached/rag_baseline_maps_run_k100.json",
+    "benchmark/cached/comparison_summary.json"
+  ],
+  "runs": {
+    "full_context": {
+      "id": "full_context",
+      "label": "Full context",
+      "k": null,
+      "model": "subq-savant-1.4",
+      "temperature": 1,
+      "stream": true,
+      "http_status": 200,
+      "finish_reason": "stop",
+      "prompt_tokens": 2214150,
+      "completion_tokens": 22832,
+      "reasoning_tokens": 1736,
+      "cached_tokens": 2214144,
+      "latency_s": 322.49,
+      "ttfb_content_s": 44.5,
+      "findings": 112,
+      "conflicts": 10,
+      "class_deviation_rows": 35,
+      "class_deviation_clauses": 48,
+      "flowdowns": 52,
+      "silent_ibr": 15,
+      "clauses_cited": 153,
+      "clauses_verified": 150,
+      "citation_rate": 0.9804,
+      "quotes_nonnull": 153,
+      "quotes_null": 4,
+      "quotes_strict": 106,
+      "quotes_lenient": 25,
+      "quotes_not_found": 18,
+      "quotes_wrong_source": 4,
+      "quote_strict_rate": 0.6928,
+      "quote_lenient_rate": 0.8562,
+      "unverified_clause_numbers": [
+        "252.235-8015",
+        "252.240-1",
+        "52.232-7006"
+      ]
+    },
+    "rag_k20": {
+      "id": "rag_k20",
+      "label": "BM25 k=20",
+      "k": 20,
+      "model": "subq-savant-1.4",
+      "temperature": 1,
+      "stream": true,
+      "http_status": 200,
+      "finish_reason": "stop",
+      "prompt_tokens": 23506,
+      "completion_tokens": 29073,
+      "reasoning_tokens": 22647,
+      "cached_tokens": 23424,
+      "latency_s": 419.49,
+      "ttfb_content_s": 327.31,
+      "findings": 43,
+      "conflicts": 2,
+      "class_deviation_rows": 12,
+      "class_deviation_clauses": 12,
+      "flowdowns": 19,
+      "silent_ibr": 10,
+      "clauses_cited": 57,
+      "clauses_verified": 57,
+      "citation_rate": 1.0,
+      "quotes_nonnull": 46,
+      "quotes_null": 11,
+      "quotes_strict": 46,
+      "quotes_lenient": 0,
+      "quotes_not_found": 0,
+      "quotes_wrong_source": 0,
+      "quote_strict_rate": 1.0,
+      "quote_lenient_rate": 1.0,
+      "unverified_clause_numbers": []
+    },
+    "rag_k100": {
+      "id": "rag_k100",
+      "label": "BM25 k=100",
+      "k": 100,
+      "model": "subq-savant-1.4",
+      "temperature": 1,
+      "stream": true,
+      "http_status": 200,
+      "finish_reason": "stop",
+      "prompt_tokens": 96565,
+      "completion_tokens": 42208,
+      "reasoning_tokens": 33704,
+      "cached_tokens": 96512,
+      "latency_s": 479.75,
+      "ttfb_content_s": 376.72,
+      "findings": 47,
+      "conflicts": 3,
+      "class_deviation_rows": 13,
+      "class_deviation_clauses": 14,
+      "flowdowns": 19,
+      "silent_ibr": 12,
+      "clauses_cited": 65,
+      "clauses_verified": 65,
+      "citation_rate": 1.0,
+      "quotes_nonnull": 61,
+      "quotes_null": 2,
+      "quotes_strict": 60,
+      "quotes_lenient": 0,
+      "quotes_not_found": 1,
+      "quotes_wrong_source": 0,
+      "quote_strict_rate": 0.9836,
+      "quote_lenient_rate": 0.9836,
+      "unverified_clause_numbers": []
+    }
+  },
+  "full_conflicts": [
+    {
+      "id": "C1",
+      "reg_clause": "52.215-1(c)(3)",
+      "maps_clauses": [
+        "SF 33 Block 9",
+        "L.1 para 1",
+        "L.2.3.2.5 C"
+      ],
+      "why": "MAPS states three different response times for the same RFP: SF 33 Block 9 shows 11:59 AM local time 14DEC2026; Section L.1 requires submission NLT 1200 Eastern Time on 22 June 2026; and Section L.2.3.2.5 dates CPARS/recency calculations from '22 June 2026'. The eCFR version of 52.215-1 (and the MAPS-listed 52.215-1 omission from Section I) makes the solicitation's stated time the sole control, so an SF 33 date inconsistent with Section L can mislead bidders into a late submission.",
+      "reg_quote_null": false,
+      "maps_quote_null": false,
+      "quotes": {
+        "maps_quote": "no",
+        "reg_quote": "strict"
+      },
+      "rag_matched": false
+    },
+    {
+      "id": "C2",
+      "reg_clause": "52.219-14",
+      "maps_clauses": [
+        "52.219-14 (Deviation 2026-O0038)",
+        "52.219-14 (DEVIATION 2021-O0008)"
+      ],
+      "why": "MAPS incorporates the same clause number (52.219-14) twice with conflicting text: the 2026-O0038 version (mirroring the eCFR) and the older 2021-O0008 deviation, which permits excluding 'other direct costs' and certain work performed outside the United States from the 50 percent computation. The two versions impose different compliance measures on the same task orders, and no priority is stated between them.",
+      "reg_quote_null": false,
+      "maps_quote_null": false,
+      "quotes": {
+        "maps_quote": "strict",
+        "reg_quote": "strict"
+      },
+      "rag_matched": false
+    },
+    {
+      "id": "C3",
+      "reg_clause": "225.872-1",
+      "maps_clauses": [
+        "252.225-7001",
+        "252.225-7002"
+      ],
+      "why": "MAPS 252.225-7001/7002 quote of the 'qualifying country' list includes Austria, but DFARS 225.872-1(a) places Austria in the purchase-by-purchase waiver category (225.872-1(b)), not in the full-exemption list; MAPS' 252.225-7001 clause text combines both lists. A contracting officer relying on the MAPS clause would treat Austrian end products as automatically exempt, bypassing the needed determination under 225.872-4.",
+      "reg_quote_null": false,
+      "maps_quote_null": false,
+      "quotes": {
+        "maps_quote": "wrong_source",
+        "reg_quote": "strict"
+      },
+      "rag_matched": false
+    },
+    {
+      "id": "C4",
+      "reg_clause": "232.501-1",
+      "maps_clauses": [
+        "252.232-7004"
+      ],
+      "why": "MAPS lists 252.232-7004 as an eCFR clause yet annotates it with 'DEVIATION 2020-O0010', meaning the incorporated text is a deviation from the DFARS baseline. The eCFR clause (OCT 2014) sets 90 percent only for small business; the deviation version is what is actually in the contract, so a reader of the eCFR alone would misstate the applicable progress payment rates.",
+      "reg_quote_null": false,
+      "maps_quote_null": false,
+      "quotes": {
+        "maps_quote": "strict",
+        "reg_quote": "strict"
+      },
+      "rag_matched": false
+    },
+    {
+      "id": "C5",
+      "reg_clause": "204.7203",
+      "maps_clauses": [
+        "252.204-7004",
+        "52.204-9"
+      ],
+      "why": "MAPS includes 252.204-7004 while the IDIQ's place of performance is not known (Section F.2), meaning routine physical access is not yet established; the eCFR requires the clause only when such access is required, and MAPS also imposes 'AT Level 1 awareness training within 30 calendar days' (Section C 4.2.1) as a condition even where no access is anticipated. This makes AT training an unconditional requirement rather than a contract-specific one.",
+      "reg_quote_null": false,
+      "maps_quote_null": false,
+      "quotes": {
+        "maps_quote": "no",
+        "reg_quote": "strict"
+      },
+      "rag_matched": false
+    },
+    {
+      "id": "C6",
+      "reg_clause": "15.305(a)(2)(iii)",
+      "maps_clauses": [
+        "L.2.3.2.5 A (JV past performance)"
+      ],
+      "why": "FAR 15.305(a)(2)(iii) expressly permits consideration of subcontractors' past performance for major or critical aspects, and FAR 15.305(a)(2)(vi) permits joint venture members' performance; MAPS bars SBTA first-tier subcontractors from using parent/affiliate past performance even where the affiliate is the actual performing entity, which is more restrictive than the FAR guidance and could exclude the most relevant experience.",
+      "reg_quote_null": false,
+      "maps_quote_null": false,
+      "quotes": {
+        "maps_quote": "strict",
+        "reg_quote": "strict"
+      },
+      "rag_matched": false
+    },
+    {
+      "id": "C7",
+      "reg_clause": "52.215-1(d)",
+      "maps_clauses": [
+        "L.2.3.4 (proposal validity)",
+        "SF 33 Block 12"
+      ],
+      "why": "SF 33 Block 12 defaults to 60 calendar days, while Section L.2.3.4 requires 360 calendar days and rejects shorter offers; the two documents contain inconsistent acceptance periods for the same proposals, and 52.215-1 does not appear in the MAPS clause list to reconcile them.",
+      "reg_quote_null": false,
+      "maps_quote_null": false,
+      "quotes": {
+        "maps_quote": "strict",
+        "reg_quote": "strict"
+      },
+      "rag_matched": false
+    },
+    {
+      "id": "C8",
+      "reg_clause": "15.101-2",
+      "maps_clauses": [
+        "Section M.1",
+        "52.215-1"
+      ],
+      "why": "MAPS M.1 describes a 'highest technically rated' (best-value tradeoff-like) selection, but the FAR 52.215-1 alternate (Alternate II, not listed) and FAR 15.101-2 require, for LPTA, that award be made on lowest evaluated price of acceptable proposals. MAPS' approach uses price only as a reasonableness screen, not as an evaluation factor in the ranking, which is consistent with neither the LPTA nor the tradeoff process (which requires documented tradeoffs under 15.101-1(c)).",
+      "reg_quote_null": false,
+      "maps_quote_null": false,
+      "quotes": {
+        "maps_quote": "strict",
+        "reg_quote": "strict"
+      },
+      "rag_matched": false
+    },
+    {
+      "id": "C9",
+      "reg_clause": "252.225-7012",
+      "maps_clauses": [
+        "252.225-7012"
+      ],
+      "why": "No textual conflict; however, MAPS incorporates the clause at the base level while the eCFR clause (c)(2) restrictions for tents and structural components apply at the task-order level where the item is defined; the base IDIQ does not identify the items, so the applicability of 10 U.S.C. 4862 cannot be assessed at award. This is a scoping ambiguity rather than a textual conflict.",
+      "reg_quote_null": false,
+      "maps_quote_null": false,
+      "quotes": {
+        "maps_quote": "wrong_source",
+        "reg_quote": "strict"
+      },
+      "rag_matched": false
+    },
+    {
+      "id": "C10",
+      "reg_clause": "204.7503",
+      "maps_clauses": [
+        "252.204-7021"
+      ],
+      "why": "MAPS requires CMMC Level 2 (Self) yet its Section M.2 allows a 'Conditional' status (per 204.7502(b)(2) conditional levels are awardable for only 180 days), while H.5.2 off-ramp states a contractor who 'does not receive the required CMMC assessment within the required timeframes may be off-ramped'. The interplay means an awardee at Conditional level can be off-ramped from the IDIQ entirely for failure to close out a plan of action and milestones, a remedy beyond the eCFR clause's payment-withholding scheme.",
+      "reg_quote_null": false,
+      "maps_quote_null": false,
+      "quotes": {
+        "maps_quote": "strict",
+        "reg_quote": "strict"
+      },
+      "rag_matched": false
+    }
+  ],
+  "rag_conflicts": {
+    "20": [
+      {
+        "id": "C1",
+        "reg_clause": "52.244-6",
+        "maps_clauses": [
+          "52.244-6"
+        ],
+        "why": "The same FAR clause is incorporated twice under two different class deviations with two different dates (2025-O0003, variation date 2025-03, and 2026-O0038, shown at 2026-04). Each version of 52.244-6 defines a different set of clauses that must be flowed down to commercial subcontracts, so a subcontractor could be given a flowdown list that omits mandatory items (e.g., 52.204-21, 52.219-8, 52.222-54) depending on which entry the subcontract drafter reads. The solicitation gives no rule for choosing between the two entries.",
+        "reg_quote_null": false,
+        "maps_quote_null": false
+      },
+      {
+        "id": "C2",
+        "reg_clause": "52.249-12",
+        "maps_clauses": [
+          "52.249-12"
+        ],
+        "why": "The PWS expressly states that personal services are outside scope (\"2. Personal Services as defined in RFO 2.101\"), yet Section I incorporates by reference the FAR termination clause written specifically for personal services contracts. If a task order were characterized as personal services, 52.249-12 would govern termination, contradicting the scope limitation; if it is not personal services, incorporating 52.249-12 is surplusage that can still be argued to apply on termination.",
+        "reg_quote_null": true,
+        "maps_quote_null": false
+      }
+    ],
+    "100": [
+      {
+        "id": "C1",
+        "reg_clause": "52.204-8",
+        "maps_clauses": [
+          "52.204-7",
+          "52.204-8"
+        ],
+        "why": "MAPS lists 52.204-7 in Section K, so 52.204-8(b)(1) makes paragraph (d) applicable. The checked box at (b)(2)(ii) is only available when 52.204-7 is not included. The checked box therefore contradicts the condition in (b)(1).",
+        "reg_quote_null": false,
+        "maps_quote_null": false
+      },
+      {
+        "id": "C2",
+        "reg_clause": "52.244-6",
+        "maps_clauses": [
+          "52.244-6"
+        ],
+        "why": "MAPS incorporates the same FAR clause twice under two different deviations and effective dates: DEVIATION 2025-O0003 effective 2026-02 and Deviation 2026-O0038 effective 2026-04. The eCFR baseline supplied is the OCT 2025 clause. It is ambiguous which version governs subcontract flowdown obligations.",
+        "reg_quote_null": false,
+        "maps_quote_null": false
+      },
+      {
+        "id": "C3",
+        "reg_clause": "52.223-23",
+        "maps_clauses": [
+          "52.223-23",
+          "52.213-4"
+        ],
+        "why": "MAPS 52.213-4 incorporates 52.223-23 as MAR 2025 under DEVIATION 2025-O0004, while Section I lists the same clause under DEVIATION 2025-O0004 with an effective date of 2026-02. The eCFR baseline is MAY 2024. The operative version and date are ambiguous.",
+        "reg_quote_null": false,
+        "maps_quote_null": false
+      }
+    ]
+  },
+  "coverage": {
+    "20": {
+      "conflicts": {
+        "full": 13,
+        "rag": 2,
+        "shared": 0,
+        "only_full": 13,
+        "only_rag": 2
+      },
+      "class_deviations": {
+        "full": 48,
+        "rag": 12,
+        "shared": 0,
+        "only_full": 48,
+        "only_rag": 12
+      },
+      "flowdowns": {
+        "full": 52,
+        "rag": 18,
+        "shared": 12,
+        "only_full": 40,
+        "only_rag": 6
+      },
+      "silent_ibr": {
+        "full": 15,
+        "rag": 10,
+        "shared": 3,
+        "only_full": 12,
+        "only_rag": 7
+      }
+    },
+    "100": {
+      "conflicts": {
+        "full": 13,
+        "rag": 5,
+        "shared": 0,
+        "only_full": 13,
+        "only_rag": 5
+      },
+      "class_deviations": {
+        "full": 48,
+        "rag": 14,
+        "shared": 8,
+        "only_full": 40,
+        "only_rag": 6
+      },
+      "flowdowns": {
+        "full": 52,
+        "rag": 19,
+        "shared": 13,
+        "only_full": 39,
+        "only_rag": 6
+      },
+      "silent_ibr": {
+        "full": 15,
+        "rag": 12,
+        "shared": 3,
+        "only_full": 12,
+        "only_rag": 9
+      }
+    }
+  },
+  "caveats": [
+    {
+      "id": "unverified-numbers",
+      "text": "Full context cites 3 clause numbers that are not a section heading in the FAR or DFARS text used for this check and do not appear in the MAPS text: 252.235-8015, 252.240-1, 52.232-7006."
+    },
+    {
+      "id": "quote-shape",
+      "text": "A quote counts as strict when it is a substring of the named source after whitespace and dash normalization. Full context has 106 strict matches out of 153 non-null quotes. 25 more match only after non-alphanumerics are removed, which is how a table line reassembled across a break still counts. 18 were not found, and 4 were found only in a different corpus than the one named. RAG k=20 left 11 quotes null and matched 46 of 46 non-null quotes strictly."
+    },
+    {
+      "id": "warm-cache",
+      "text": "The calls streamed. Cached prompt tokens were 2,214,144 of 2,214,150 for full context, 23,424 of 23,506 for k=20, and 96,512 of 96,565 for k=100. The recorded times (322.49 s, 419.49 s, 479.75 s) are warm-cache completions after that streaming switch, not a cold load of the corpus. First content arrived at 44.5 s, 327.31 s, and 376.72 s."
+    },
+    {
+      "id": "rag-only",
+      "text": "RAG k=20 reported 2 conflicts that are not in the full-context conflict list: 52.244-6, 52.249-12. None of them share a clause with full context's 10 conflicts. RAG k=100 reported 3 conflicts (52.204-8, 52.244-6, 52.223-23), also with no shared conflict clause."
+    }
+  ]
+}

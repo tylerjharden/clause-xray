@@ -1,0 +1,177 @@
+{
+  "rules": [
+    {
+      "id": "conflict-commercial-data-rights",
+      "kind": "conflict",
+      "severity": "high",
+      "title": "Commercial terms and noncommercial technical-data rights are both incorporated",
+      "summary": "FAR 52.212-4 is the commercial products terms clause. Its order of precedence ranks the schedule, selected paragraphs of that clause, and FAR 52.212-5 ahead of other documents. DFARS 252.227-7013 states unlimited rights in technical data for other than commercial products. A solicitation that cites both has two data-rights regimes in one contract.",
+      "requires": ["52.212-4", "252.227-7013"],
+      "quotes": [
+        {"clause": "52.212-4", "anchor": "Order of precedence."},
+        {"clause": "252.227-7013", "anchor": "Unlimited rights means"}
+      ]
+    },
+    {
+      "id": "conflict-data-rights",
+      "kind": "conflict",
+      "severity": "high",
+      "title": "Three DFARS data-rights clauses cover different kinds of items",
+      "summary": "DFARS 252.227-7013 governs technical data for other than commercial products. DFARS 252.227-7014 governs other than commercial computer software. DFARS 252.227-7015 governs technical data for a commercial product or commercial service developed exclusively at private expense. The license depends on whether the item is commercial and who paid for development.",
+      "requires": ["252.227-7013", "252.227-7014", "252.227-7015"],
+      "quotes": [
+        {"clause": "252.227-7013", "anchor": "This clause governs all technical data pertaining to other than commercial products"},
+        {"clause": "252.227-7014", "anchor": "This clause governs all other than commercial computer software"},
+        {"clause": "252.227-7015", "anchor": "This clause governs the technical data pertaining to any portion of a commercial product or commercial service that was developed exclusively at private expense."}
+      ]
+    },
+    {
+      "id": "conflict-cyber-stack",
+      "kind": "conflict",
+      "severity": "high",
+      "title": "Basic safeguarding, NIST SP 800-171, and CMMC are separate duties",
+      "summary": "FAR 52.204-21 requires basic safeguarding when Federal contract information is on a contractor information system. DFARS 252.204-7012 requires covered contractor information systems to meet NIST SP 800-171 and requires a cyber incident report within 72 hours. DFARS 252.204-7021 requires a current CMMC status and an annual affirmation. Satisfying 52.204-21 leaves the DFARS duties in place.",
+      "requires": ["52.204-21", "252.204-7012", "252.204-7021"],
+      "quotes": [
+        {"clause": "52.204-21", "anchor": "The Contractor shall apply the following basic safeguarding requirements"},
+        {"clause": "252.204-7012", "anchor": "the covered contractor information system shall be subject to the security requirements in National Institute of Standards and Technology (NIST) Special Publication (SP) 800-171"},
+        {"clause": "252.204-7012", "anchor": "Rapidly report means within 72 hours of discovery of any cyber incident."},
+        {"clause": "252.204-7021", "anchor": "Complete on an annual basis, and maintain as current, an affirmation"}
+      ]
+    },
+    {
+      "id": "conflict-buy-american-taa",
+      "kind": "conflict",
+      "severity": "high",
+      "title": "Buy American supplies and Trade Agreements are alternative prescriptions",
+      "summary": "FAR 52.225-1 requires delivery of domestic end products. FAR 52.225-5 requires delivery of U.S.-made or designated country end products. FAR 25.1101(a) inserts 52.225-1 when paragraph (c) does not apply. FAR 25.1101(c) inserts 52.225-5 at $174,000 or more when the acquisition is covered by the WTO GPA and the agency has determined that Buy American restrictions do not apply to U.S.-made end products. Citing both clauses puts those prescriptions in the same solicitation.",
+      "requires": ["52.225-1", "52.225-5"],
+      "quotes": [
+        {"clause": "52.225-1", "anchor": "The Contractor shall deliver only domestic end products"},
+        {"clause": "52.225-5", "anchor": "The Contractor shall deliver under this contract only U.S.-made or designated country end products"},
+        {"clause": "25.1101", "anchor": "Insert the clause at 52.225-5, Trade Agreements, in solicitations and contracts valued at $174,000 or more"}
+      ]
+    },
+    {
+      "id": "flowdown-52.204-21",
+      "kind": "flowdown",
+      "severity": "medium",
+      "title": "Basic safeguarding flows down when the subcontractor holds Federal contract information",
+      "summary": "FAR 52.204-21(c) requires the substance of the clause in subcontracts, including commercial subcontracts other than commercially available off-the-shelf items, when the subcontractor may have Federal contract information on its information system.",
+      "requires": ["52.204-21"],
+      "obligation": "conditional",
+      "trigger": "The subcontract may place Federal contract information on the subcontractor's information system, and the subcontract is not for commercially available off-the-shelf items.",
+      "threshold_usd": null,
+      "prescription": "52.204-21(c)",
+      "quotes": [
+        {"clause": "52.204-21", "anchor": "The Contractor shall include the substance of this clause, including this paragraph (c), in subcontracts under this contract"}
+      ]
+    },
+    {
+      "id": "flowdown-252.204-7012",
+      "kind": "flowdown",
+      "severity": "high",
+      "title": "Covered defense information safeguarding flows to certain subcontracts",
+      "summary": "DFARS 252.204-7012(m) requires the clause in subcontracts for operationally critical support, or for which subcontract performance will involve covered defense information, including subcontracts for commercial products or commercial services.",
+      "requires": ["252.204-7012"],
+      "obligation": "conditional",
+      "trigger": "The subcontract is for operationally critical support, or subcontract performance will involve covered defense information.",
+      "threshold_usd": null,
+      "prescription": "252.204-7012(m)",
+      "quotes": [
+        {"clause": "252.204-7012", "anchor": "Include this clause, including this paragraph (m), in subcontracts, or similar contractual instruments, for operationally critical support"}
+      ]
+    },
+    {
+      "id": "flowdown-252.204-7021",
+      "kind": "flowdown",
+      "severity": "high",
+      "title": "CMMC level flows to subcontracts",
+      "summary": "DFARS 252.204-7021 requires the contractor to consult 32 CFR 170.23 and flow down the CMMC level to subcontracts and other contractual instruments.",
+      "requires": ["252.204-7021"],
+      "obligation": "conditional",
+      "trigger": "A subcontract or other contractual instrument will involve FCI or CUI at the CMMC level required by the clause.",
+      "threshold_usd": null,
+      "prescription": "252.204-7021 and 32 CFR 170.23",
+      "quotes": [
+        {"clause": "252.204-7021", "anchor": "flow down the correct CMMC level to subcontracts and other contractual instruments"}
+      ]
+    },
+    {
+      "id": "flowdown-52.203-13",
+      "kind": "flowdown",
+      "severity": "medium",
+      "title": "Ethics code flows down above the FAR 3.1004 threshold",
+      "summary": "FAR 3.1004(a), as of the 19 November 2026 eCFR, inserts FAR 52.203-13 when the contract is expected to exceed $7.5 million and the performance period is 120 days or more. The clause then flows down to subcontracts above the threshold in FAR 3.1004(a) with a performance period of more than 120 days.",
+      "requires": ["52.203-13"],
+      "obligation": "conditional",
+      "trigger": "The subcontract exceeds the threshold in FAR 3.1004(a) and the performance period is more than 120 days.",
+      "threshold_usd": 7500000,
+      "prescription": "FAR 3.1004(a)",
+      "quotes": [
+        {"clause": "3.1004", "anchor": "Insert the clause at FAR 52.203-13, Contractor Code of Business Ethics and Conduct, in solicitations and contracts if the value of the contract is expected to exceed $7.5 million"},
+        {"clause": "52.203-13", "anchor": "exceed the threshold specified in FAR 3.1004(a) on the date of subcontract award and a performance period of more than 120 days."}
+      ]
+    },
+    {
+      "id": "flowdown-52.222-50",
+      "kind": "flowdown",
+      "severity": "high",
+      "title": "Trafficking clause substance goes into every subcontract",
+      "summary": "FAR 52.222-50(i) requires the substance of the clause in all subcontracts and in all contracts with agents. Paragraph (h) of that clause applies only to the portion of a subcontract for non-COTS supplies acquired outside the United States, or services performed outside the United States, with an estimated value above $700,000.",
+      "requires": ["52.222-50"],
+      "obligation": "mandatory",
+      "trigger": "Every subcontract and every contract with an agent. Paragraph (h) is limited to the $700,000 offshore portion described in the clause.",
+      "threshold_usd": null,
+      "prescription": "52.222-50(i)",
+      "quotes": [
+        {"clause": "52.222-50", "anchor": "The Contractor shall include the substance of this clause, including this paragraph (i), in all subcontracts and in all contracts with agents."},
+        {"clause": "52.222-50", "anchor": "Has an estimated value that exceeds $700,000."}
+      ]
+    },
+    {
+      "id": "silent-7012-72-hours",
+      "kind": "silent_ibr",
+      "severity": "high",
+      "title": "The 72-hour cyber incident report is not in the clause title",
+      "summary": "DFARS 252.204-7012 is incorporated by reference. The title names safeguarding and cyber incident reporting. The definition of rapidly report sets the deadline at 72 hours after discovery.",
+      "requires": ["252.204-7012"],
+      "quotes": [
+        {"clause": "252.204-7012", "anchor": "Rapidly report means within 72 hours of discovery of any cyber incident."}
+      ]
+    },
+    {
+      "id": "silent-52.215-2",
+      "kind": "silent_ibr",
+      "severity": "medium",
+      "title": "Negotiation audit rights are not in the clause title",
+      "summary": "FAR 52.215-2 is incorporated by reference under the title Audit and Records, Negotiation. The clause gives the Comptroller General access to directly pertinent records and permission to interview current employees about transactions under the contract.",
+      "requires": ["52.215-2"],
+      "quotes": [
+        {"clause": "52.215-2", "anchor": "Comptroller General of the United States, or an authorized representative, shall have access to and the right to examine"}
+      ]
+    },
+    {
+      "id": "silent-7021-affirmation",
+      "kind": "silent_ibr",
+      "severity": "high",
+      "title": "The annual CMMC affirmation is not in the clause title",
+      "summary": "DFARS 252.204-7021 is incorporated by reference. The title names CMMC level compliance. The clause also requires an annual affirmation of continuous compliance by the affirming official.",
+      "requires": ["252.204-7021"],
+      "quotes": [
+        {"clause": "252.204-7021", "anchor": "Complete on an annual basis, and maintain as current, an affirmation"}
+      ]
+    },
+    {
+      "id": "silent-7020-scores",
+      "kind": "silent_ibr",
+      "severity": "medium",
+      "title": "NIST assessment score submission is not in the clause title",
+      "summary": "DFARS 252.204-7020 is incorporated by reference. The title names NIST SP 800-171 DoD assessment requirements. The clause posts summary level scores in the Supplier Performance Risk System.",
+      "requires": ["252.204-7020"],
+      "quotes": [
+        {"clause": "252.204-7020", "anchor": "Summary level scores for all assessments will be posted in the Supplier Performance Risk System (SPRS)"}
+      ]
+    }
+  ]
+}

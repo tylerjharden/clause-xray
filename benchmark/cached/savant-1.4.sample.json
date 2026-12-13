@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "provenance": "fixture",
+  "model": "subq-savant-1.4",
+  "temperature": 1,
+  "reasoning_effort": "high",
+  "note": "Schema sample for this file's shape. The Army MAPS runs are the other JSON files in this directory.",
+  "request": {
+    "url": "https://api.subq.ai/v1/chat/completions",
+    "model": "subq-savant-1.4",
+    "temperature": 1,
+    "reasoning_effort": "high"
+  },
+  "response": null,
+  "usage": null,
+  "findings": null,
+  "metrics": null
+}

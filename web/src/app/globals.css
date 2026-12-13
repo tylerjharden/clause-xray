@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --background: #f6f3ec;
+  --foreground: #1c1915;
+  --card: #fffdf9;
+  --card-foreground: #1c1915;
+  --muted: #4e4942;
+  --border: #ddd4c6;
+  --accent: #efe7db;
+  --accent-foreground: #1c1915;
+  --primary: #7a3e16;
+  --primary-foreground: #fffaf4;
+  --ring: #7a3e16;
+  --far: #7a3e16;
+  --dfars: #1a5346;
+  --solicitation: #243e6e;
+  --headroom: #d7cec1;
+  --danger: #7d2424;
+  --ok: #1a5346;
+  color-scheme: light;
+}
+
+.dark {
+  --background: #12110f;
+  --foreground: #f4efe6;
+  --card: #1c1a17;
+  --card-foreground: #f4efe6;
+  --muted: #d2c8bb;
+  --border: #3d3832;
+  --accent: #2a2622;
+  --accent-foreground: #f4efe6;
+  --primary: #e7b089;
+  --primary-foreground: #1c140e;
+  --ring: #e7b089;
+  --far: #e7b089;
+  --dfars: #9ed8c4;
+  --solicitation: #b7cdf2;
+  --headroom: #3a3530;
+  --danger: #f3c1bc;
+  --ok: #9ed8c4;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-ring: var(--ring);
+  --color-far: var(--far);
+  --color-dfars: var(--dfars);
+  --color-solicitation: var(--solicitation);
+  --color-headroom: var(--headroom);
+  --color-danger: var(--danger);
+  --color-ok: var(--ok);
+  --font-sans: var(--font-ibm), "IBM Plex Sans", sans-serif;
+  --font-mono: var(--font-ibm-mono), ui-monospace, monospace;
+  --font-display: var(--font-newsreader), Georgia, serif;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), sans-serif;
+}
+
+.font-display {
+  font-family: var(--font-newsreader), Georgia, serif;
+}
