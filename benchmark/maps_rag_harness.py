@@ -40,6 +40,9 @@ URL = "https://api.subq.ai/v1/chat/completions"
 MODEL = "subq-savant-1.4"
 TEMPERATURE = 1
 MAX_TOKENS = 64000
+# Sent explicitly on every call. The cached n=3 runs (2026-12-13) omitted this field and ran on the
+# API default; a probe of explicit "high" vs omitted on small prompts showed no measurable difference.
+REASONING_EFFORT = "high"
 ENC = tiktoken.get_encoding("o200k_base")
 
 LABELS = {
@@ -280,7 +283,7 @@ def usage_row(d: dict) -> dict:
 def stream_call(prompt: str, timeout: int) -> dict:
     key = os.environ["SUBQ_API_KEY"]
     body = {"model": MODEL, "messages": [{"role": "user", "content": prompt}], "temperature": TEMPERATURE,
-            "max_tokens": MAX_TOKENS, "stream": True, "stream_options": {"include_usage": True}}
+            "max_tokens": MAX_TOKENS, "reasoning_effort": REASONING_EFFORT, "stream": True, "stream_options": {"include_usage": True}}
     rec: dict = {}
     t = time.time()
     try:
@@ -357,7 +360,7 @@ def run_arm(args) -> None:
         desc = ("Complete MAPS Amend 0013 + every FAR/DFARS section cited in MAPS + their prescription sections + "
                 "%d reranked related sections (clause-boundary chunks)" % len(retrieval["reranked_selected"]))
     rec = {"arm": args.arm, "run": args.run, "endpoint": URL, "model": MODEL, "temperature": TEMPERATURE,
-           "max_tokens": MAX_TOKENS, "stream": True, "context_description": desc, "corpus": LABELS,
+           "max_tokens": MAX_TOKENS, "reasoning_effort": REASONING_EFFORT, "stream": True, "context_description": desc, "corpus": LABELS,
            "prompt_chars": len(prompt), "prompt_o200k_tokens_local": ntok(prompt),
            "started_at_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "attempts": []}
     print("arm=%s run=%d local_tokens=%d" % (args.arm, args.run, rec["prompt_o200k_tokens_local"]), flush=True)

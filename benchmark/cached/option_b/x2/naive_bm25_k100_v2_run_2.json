@@ -1,0 +1,1352 @@
+{
+ "arm": "naive_bm25_k100_v2",
+ "run": 2,
+ "model": "subq-savant-1.4",
+ "temperature": 1,
+ "max_tokens": 64000,
+ "reasoning_effort": "high",
+ "prompt_version": "updated (maps_rag_harness.TASK)",
+ "prompt_chars": 351563,
+ "prompt_o200k_tokens_local": 82869,
+ "retrieval": {
+  "pool_chunks": 2659,
+  "per_query": 25,
+  "unique_chunks": 86,
+  "chunks": [
+   {
+    "query": "conflicts",
+    "chunk": 2618,
+    "source": "MAPS",
+    "bm25": 32.567,
+    "o200k": 879,
+    "first_line": "in part, or derivatives of such fuel, that is sourced from nations or regions prohibited from selling"
+   },
+   {
+    "query": "conflicts",
+    "chunk": 1232,
+    "source": "FAR",
+    "bm25": 31.519,
+    "o200k": 877,
+    "first_line": "(d) If any portion of a facsimile proposal received by the Contracting Officer is unreadable to the degree that conforma"
+   },
+   {
+    "query": "conflicts",
+    "chunk": 1693,
+    "source": "FAR",
+    "bm25": 29.386,
+    "o200k": 886,
+    "first_line": "The Contracting Officer may issue the Contractor an authorization to obtain interagency fleet management system vehicles"
+   },
+   {
+    "query": "conflicts",
+    "chunk": 2565,
+    "source": "MAPS",
+    "bm25": 29.359,
+    "o200k": 1412,
+    "first_line": "in accordance with TO terms and conditions and must be approved in writing by the TO KO. An"
+   },
+   {
+    "query": "conflicts",
+    "chunk": 1107,
+    "source": "FAR",
+    "bm25": 29.242,
+    "o200k": 905,
+    "first_line": "(1) If part 14 (Sealed Bidding) of the X Agency Acquisition Regulation, published in the Federal Register and codified a"
+   },
+   {
+    "query": "conflicts",
+    "chunk": 1106,
+    "source": "FAR",
+    "bm25": 28.389,
+    "o200k": 811,
+    "first_line": "(3) Require modification or the insertion by the Government of fill-in material (see 52.104); or"
+   },
+   {
+    "query": "conflicts",
+    "chunk": 1566,
+    "source": "FAR",
+    "bm25": 26.639,
+    "o200k": 742,
+    "first_line": "(c) Procedures. The Contractor shall search SAM at https://www.sam.gov for the FASC-maintained list of American Security"
+   },
+   {
+    "query": "conflicts",
+    "chunk": 1108,
+    "source": "FAR",
+    "bm25": 26.539,
+    "o200k": 870,
+    "first_line": "(b) The contracting officer shall insert the clause at 52.252-2, Clauses Incorporated by Reference, in solicitations and"
+   },
+   {
+    "query": "conflicts",
+    "chunk": 2038,
+    "source": "DFARS",
+    "bm25": 26.405,
+    "o200k": 1022,
+    "first_line": "(l) \u201cTuition\u201d means the amount of money charged by an educational institution for instruction, not including fees."
+   },
+   {
+    "query": "conflicts",
+    "chunk": 2555,
+    "source": "MAPS",
+    "bm25": 24.567,
+    "o200k": 1013,
+    "first_line": "orders shall be prepared using standardized Data Item Descriptions (DID) listed in the DoD"
+   },
+   {
+    "query": "conflicts",
+    "chunk": 1694,
+    "source": "FAR",
+    "bm25": 24.0,
+    "o200k": 939,
+    "first_line": "52.252-6 Authorized Deviations in Clauses."
+   },
+   {
+    "query": "conflicts",
+    "chunk": 2640,
+    "source": "MAPS",
+    "bm25": 23.23,
+    "o200k": 1068,
+    "first_line": "Proposal RequirementsCommercial Acquisition."
+   },
+   {
+    "query": "conflicts",
+    "chunk": 2568,
+    "source": "MAPS",
+    "bm25": 22.909,
+    "o200k": 1407,
+    "first_line": "Deferred Ordering of Technical"
+   },
+   {
+    "query": "conflicts",
+    "chunk": 33,
+    "source": "FAR",
+    "bm25": 22.447,
+    "o200k": 826,
+    "first_line": "(1) A Multiple Award Schedule contract issued by GSA (e.g., GSA Schedule Contract) or agencies granted Multiple Award Sc"
+   },
+   {
+    "query": "conflicts",
+    "chunk": 2598,
+    "source": "MAPS",
+    "bm25": 22.089,
+    "o200k": 1044,
+    "first_line": "(ii) To make these arrangements, the following points of contact apply:"
+   },
+   {
+    "query": "conflicts",
+    "chunk": 1766,
+    "source": "DFARS",
+    "bm25": 22.008,
+    "o200k": 745,
+    "first_line": "(ii) $55 million."
+   },
+   {
+    "query": "conflicts",
+    "chunk": 2642,
+    "source": "MAPS",
+    "bm25": 21.573,
+    "o200k": 864,
+    "first_line": "Companies List maintained by the Office of Foreign Assets Control of the Department of the"
+   },
+   {
+    "query": "conflicts",
+    "chunk": 1105,
+    "source": "FAR",
+    "bm25": 21.569,
+    "o200k": 908,
+    "first_line": "(A) If it is included in an agency acquisition regulation that is published in the Federal Register and is codified in T"
+   },
+   {
+    "query": "conflicts",
+    "chunk": 1225,
+    "source": "FAR",
+    "bm25": 21.492,
+    "o200k": 1045,
+    "first_line": "(b) Unless an exception under FAR 15.403-1(b) applies, the Contractor shall require the subcontractor to submit certifie"
+   },
+   {
+    "query": "conflicts",
+    "chunk": 229,
+    "source": "FAR",
+    "bm25": 21.054,
+    "o200k": 738,
+    "first_line": "Marketing consultant, as used in this subpart, means any independent contractor who furnishes advice, information, direc"
+   },
+   {
+    "query": "conflicts",
+    "chunk": 2639,
+    "source": "MAPS",
+    "bm25": 20.624,
+    "o200k": 897,
+    "first_line": "None if Attachment 0003 \"Qualifying Project Form\" includes appropriate Government or Private"
+   },
+   {
+    "query": "conflicts",
+    "chunk": 2556,
+    "source": "MAPS",
+    "bm25": 19.924,
+    "o200k": 899,
+    "first_line": "when Contractor assets are transferred; or, recognizes a change in a Contractor's name; or,"
+   },
+   {
+    "query": "conflicts",
+    "chunk": 1405,
+    "source": "FAR",
+    "bm25": 19.525,
+    "o200k": 1117,
+    "first_line": "(3) If the Government determines that a particular exception requested in accordance with paragraph (c) of FAR clause 52"
+   },
+   {
+    "query": "conflicts",
+    "chunk": 2567,
+    "source": "MAPS",
+    "bm25": 19.252,
+    "o200k": 1444,
+    "first_line": "DFARS Clauses Incorporated by Reference"
+   },
+   {
+    "query": "conflicts",
+    "chunk": 2124,
+    "source": "DFARS",
+    "bm25": 18.65,
+    "o200k": 805,
+    "first_line": "(c) Agreement. The Contractor agrees that during performance of this contract it will not acquire any direct financial i"
+   },
+   {
+    "query": "class_deviations",
+    "chunk": 2565,
+    "source": "MAPS",
+    "bm25": 57.617,
+    "o200k": 1412,
+    "first_line": "in accordance with TO terms and conditions and must be approved in writing by the TO KO. An"
+   },
+   {
+    "query": "class_deviations",
+    "chunk": 2640,
+    "source": "MAPS",
+    "bm25": 48.524,
+    "o200k": 1068,
+    "first_line": "Proposal RequirementsCommercial Acquisition."
+   },
+   {
+    "query": "class_deviations",
+    "chunk": 2566,
+    "source": "MAPS",
+    "bm25": 46.874,
+    "o200k": 1568,
+    "first_line": "Notice and Assistance Regarding"
+   },
+   {
+    "query": "class_deviations",
+    "chunk": 2598,
+    "source": "MAPS",
+    "bm25": 45.614,
+    "o200k": 1044,
+    "first_line": "(ii) To make these arrangements, the following points of contact apply:"
+   },
+   {
+    "query": "class_deviations",
+    "chunk": 1709,
+    "source": "DFARS",
+    "bm25": 43.818,
+    "o200k": 980,
+    "first_line": "(iv) State whether the deviation will have a significant effect beyond the internal operating procedures of the agency a"
+   },
+   {
+    "query": "class_deviations",
+    "chunk": 1708,
+    "source": "DFARS",
+    "bm25": 40.406,
+    "o200k": 1007,
+    "first_line": "(2) In accordance with 41 U.S.C. 1304, a new requirement for a certification by a contractor or offeror may not be inclu"
+   },
+   {
+    "query": "class_deviations",
+    "chunk": 2601,
+    "source": "MAPS",
+    "bm25": 38.605,
+    "o200k": 923,
+    "first_line": "Any changes provided by the offeror are applicable to this solicitation only, and do not result in"
+   },
+   {
+    "query": "class_deviations",
+    "chunk": 1693,
+    "source": "FAR",
+    "bm25": 37.233,
+    "o200k": 886,
+    "first_line": "The Contracting Officer may issue the Contractor an authorization to obtain interagency fleet management system vehicles"
+   },
+   {
+    "query": "class_deviations",
+    "chunk": 2639,
+    "source": "MAPS",
+    "bm25": 36.863,
+    "o200k": 897,
+    "first_line": "None if Attachment 0003 \"Qualifying Project Form\" includes appropriate Government or Private"
+   },
+   {
+    "query": "class_deviations",
+    "chunk": 2568,
+    "source": "MAPS",
+    "bm25": 36.533,
+    "o200k": 1407,
+    "first_line": "Deferred Ordering of Technical"
+   },
+   {
+    "query": "class_deviations",
+    "chunk": 2577,
+    "source": "MAPS",
+    "bm25": 35.272,
+    "o200k": 907,
+    "first_line": "Alternate I (Feb 2026) (Deviation 2026-O0038). As prescribed in 19.101(a)(2)(iii)(B), substitute"
+   },
+   {
+    "query": "class_deviations",
+    "chunk": 2567,
+    "source": "MAPS",
+    "bm25": 34.838,
+    "o200k": 1444,
+    "first_line": "DFARS Clauses Incorporated by Reference"
+   },
+   {
+    "query": "class_deviations",
+    "chunk": 2555,
+    "source": "MAPS",
+    "bm25": 33.994,
+    "o200k": 1013,
+    "first_line": "orders shall be prepared using standardized Data Item Descriptions (DID) listed in the DoD"
+   },
+   {
+    "query": "class_deviations",
+    "chunk": 1706,
+    "source": "DFARS",
+    "bm25": 33.468,
+    "o200k": 862,
+    "first_line": "(d)(i) Departments and agencies process proposed revisions of FAR or DFARS through channels to the Director of the DAR C"
+   },
+   {
+    "query": "class_deviations",
+    "chunk": 10,
+    "source": "FAR",
+    "bm25": 33.327,
+    "o200k": 905,
+    "first_line": "(d) The use of a solicitation provision or contract clause prescribed by the FAR on a substantially as follows or substa"
+   },
+   {
+    "query": "class_deviations",
+    "chunk": 2658,
+    "source": "MAPS",
+    "bm25": 32.798,
+    "o200k": 185,
+    "first_line": "For a Large Business, if the Government determines that the potential Offeror is not responsible,"
+   },
+   {
+    "query": "class_deviations",
+    "chunk": 2614,
+    "source": "MAPS",
+    "bm25": 31.319,
+    "o200k": 831,
+    "first_line": "(Sensitive Compartmented Information Nondisclosure Agreement), or any other form issued by"
+   },
+   {
+    "query": "class_deviations",
+    "chunk": 2595,
+    "source": "MAPS",
+    "bm25": 31.301,
+    "o200k": 906,
+    "first_line": "(3) Provide, to Contractor and subcontractor personnel, antiterrorism/force protection"
+   },
+   {
+    "query": "class_deviations",
+    "chunk": 1108,
+    "source": "FAR",
+    "bm25": 31.062,
+    "o200k": 870,
+    "first_line": "(b) The contracting officer shall insert the clause at 52.252-2, Clauses Incorporated by Reference, in solicitations and"
+   },
+   {
+    "query": "class_deviations",
+    "chunk": 2578,
+    "source": "MAPS",
+    "bm25": 30.796,
+    "o200k": 911,
+    "first_line": "women-owned, or women-owned small business set-aside or sole-source award regardless of"
+   },
+   {
+    "query": "class_deviations",
+    "chunk": 2617,
+    "source": "MAPS",
+    "bm25": 29.588,
+    "o200k": 842,
+    "first_line": "represented in the provision at 252.204-7016, Covered Defense Telecommunications"
+   },
+   {
+    "query": "class_deviations",
+    "chunk": 2574,
+    "source": "MAPS",
+    "bm25": 29.469,
+    "o200k": 881,
+    "first_line": "complaints with the Contracting Officer for resolution. When requested by the Contractor, the"
+   },
+   {
+    "query": "class_deviations",
+    "chunk": 1694,
+    "source": "FAR",
+    "bm25": 28.918,
+    "o200k": 939,
+    "first_line": "52.252-6 Authorized Deviations in Clauses."
+   },
+   {
+    "query": "class_deviations",
+    "chunk": 2585,
+    "source": "MAPS",
+    "bm25": 28.69,
+    "o200k": 829,
+    "first_line": "(b) After ____[insert date], either party may request a change in rates or terms and conditions"
+   },
+   {
+    "query": "class_deviations",
+    "chunk": 2573,
+    "source": "MAPS",
+    "bm25": 26.929,
+    "o200k": 859,
+    "first_line": "(b) Maximum order. The Contractor is not obligated to honor(1) Any order for a single item in excess of ____[insert doll"
+   },
+   {
+    "query": "flowdown",
+    "chunk": 1585,
+    "source": "FAR",
+    "bm25": 53.11,
+    "o200k": 1181,
+    "first_line": "(iii) 52.203-17, Contractor Employee Whistleblower Rights (NOV 2023) (41 U.S.C. 4712); this clause does not apply to con"
+   },
+   {
+    "query": "flowdown",
+    "chunk": 1207,
+    "source": "FAR",
+    "bm25": 37.86,
+    "o200k": 1190,
+    "first_line": "(e)(1) Notwithstanding the requirements of the clauses in paragraphs (a), (b), (c), and (d) of this clause, the Contract"
+   },
+   {
+    "query": "flowdown",
+    "chunk": 1208,
+    "source": "FAR",
+    "bm25": 33.281,
+    "o200k": 1114,
+    "first_line": "(xxv) 52.232-40, Providing Accelerated Payments to Small Business Subcontractors (MAR 2023) (31 U.S.C. 3903 and 10 U.S.C"
+   },
+   {
+    "query": "flowdown",
+    "chunk": 2485,
+    "source": "DFARS",
+    "bm25": 32.09,
+    "o200k": 816,
+    "first_line": "(h) If this contract exceeds the simplified acquisition threshold and the final invoice does not include the required re"
+   },
+   {
+    "query": "flowdown",
+    "chunk": 2483,
+    "source": "DFARS",
+    "bm25": 31.489,
+    "o200k": 825,
+    "first_line": "(4) Ocean transportation was used and some or all of the shipments were made on foreign-flag vessels without the written"
+   },
+   {
+    "query": "flowdown",
+    "chunk": 2487,
+    "source": "DFARS",
+    "bm25": 29.497,
+    "o200k": 956,
+    "first_line": "(h) If this contract exceeds the simplified acquisition threshold and the final invoice does not include the required re"
+   },
+   {
+    "query": "flowdown",
+    "chunk": 2645,
+    "source": "MAPS",
+    "bm25": 27.238,
+    "o200k": 832,
+    "first_line": "with proposal updates. Closing or cutoff dates applicable to the certified cost or pricing data"
+   },
+   {
+    "query": "flowdown",
+    "chunk": 2141,
+    "source": "DFARS",
+    "bm25": 25.903,
+    "o200k": 808,
+    "first_line": "(2) As soon as practicable after agreement on price, but before contract award (except for unpriced actions such as lett"
+   },
+   {
+    "query": "flowdown",
+    "chunk": 1209,
+    "source": "FAR",
+    "bm25": 24.851,
+    "o200k": 1088,
+    "first_line": "(L) 52.222-36, Equal Opportunity for Workers with Disabilities (JUN 2020) (29 U.S.C. 793)."
+   },
+   {
+    "query": "flowdown",
+    "chunk": 1222,
+    "source": "FAR",
+    "bm25": 24.749,
+    "o200k": 845,
+    "first_line": "(1) The proposal for the modification;"
+   },
+   {
+    "query": "flowdown",
+    "chunk": 2144,
+    "source": "DFARS",
+    "bm25": 24.523,
+    "o200k": 925,
+    "first_line": "(3) If the Offeror redacts data that identifies the customer (see DFARS 234.7002(e)(2)), then the Offeror shall include,"
+   },
+   {
+    "query": "flowdown",
+    "chunk": 965,
+    "source": "FAR",
+    "bm25": 24.521,
+    "o200k": 809,
+    "first_line": "(1) Cost-reimbursement subcontracts if the fee exceeds the fee limitations of 15.404-4(c)(4)(i);"
+   },
+   {
+    "query": "flowdown",
+    "chunk": 268,
+    "source": "FAR",
+    "bm25": 23.356,
+    "o200k": 860,
+    "first_line": "Imprest fund means a cash fund of a fixed amount established by an advance of funds, without charge to an appropriation,"
+   },
+   {
+    "query": "flowdown",
+    "chunk": 2646,
+    "source": "MAPS",
+    "bm25": 23.297,
+    "o200k": 883,
+    "first_line": "or Pricing Data, of this solicitation, the Offeror shall require the subcontractor to submit a subset"
+   },
+   {
+    "query": "flowdown",
+    "chunk": 2325,
+    "source": "DFARS",
+    "bm25": 23.072,
+    "o200k": 848,
+    "first_line": "252.225-7062 Restriction on Acquisition of Large Medium-Speed Diesel Engines."
+   },
+   {
+    "query": "flowdown",
+    "chunk": 1244,
+    "source": "FAR",
+    "bm25": 22.712,
+    "o200k": 836,
+    "first_line": "No or negligible value means the Contractor or subcontractor cannot demonstrate to the Contracting Officer that its effo"
+   },
+   {
+    "query": "flowdown",
+    "chunk": 1428,
+    "source": "FAR",
+    "bm25": 22.628,
+    "o200k": 874,
+    "first_line": "(d) Subcontracts. The Contractor shall insert the substance of this clause, including this paragraph (d), in all subcont"
+   },
+   {
+    "query": "flowdown",
+    "chunk": 2117,
+    "source": "DFARS",
+    "bm25": 22.484,
+    "o200k": 816,
+    "first_line": "Plan of action and milestones means a document that identifies tasks to be accomplished. It details resources required t"
+   },
+   {
+    "query": "flowdown",
+    "chunk": 361,
+    "source": "FAR",
+    "bm25": 22.341,
+    "o200k": 400,
+    "first_line": "H. As soon as practicable after final agreement on price or an earlier date agreed to by the parties, but before the awa"
+   },
+   {
+    "query": "flowdown",
+    "chunk": 123,
+    "source": "FAR",
+    "bm25": 22.191,
+    "o200k": 873,
+    "first_line": "(e) Public-private competitions under OMB Circular A-76. (1) The contracting officer shall make a formal public announce"
+   },
+   {
+    "query": "flowdown",
+    "chunk": 1071,
+    "source": "FAR",
+    "bm25": 21.995,
+    "o200k": 809,
+    "first_line": "(c) Subcontracts. The prime contractor may find the clause at 52.249-6, Termination (Cost-Reimbursement), suitable for u"
+   },
+   {
+    "query": "flowdown",
+    "chunk": 2096,
+    "source": "DFARS",
+    "bm25": 21.315,
+    "o200k": 1003,
+    "first_line": "(d) 10 U.S.C. 4656 provides that the Contractor shall be subject to a criminal penalty of not more than $500,000 if conv"
+   },
+   {
+    "query": "flowdown",
+    "chunk": 963,
+    "source": "FAR",
+    "bm25": 21.231,
+    "o200k": 716,
+    "first_line": "(a) If the contractor has an approved purchasing system, consent is required for subcontracts specifically identified by"
+   },
+   {
+    "query": "flowdown",
+    "chunk": 2589,
+    "source": "MAPS",
+    "bm25": 20.929,
+    "o200k": 913,
+    "first_line": "(7) Final Level 3 (DIBCAC)."
+   },
+   {
+    "query": "flowdown",
+    "chunk": 270,
+    "source": "FAR",
+    "bm25": 20.908,
+    "o200k": 1112,
+    "first_line": "(5) 22 U.S.C. 2593e, Measures Against Persons Involved in Activities that Violate Arms Control Treaties or Agreements wi"
+   },
+   {
+    "query": "ibr_traps",
+    "chunk": 1778,
+    "source": "DFARS",
+    "bm25": 59.24,
+    "o200k": 1073,
+    "first_line": "(D) Use the clause at 252.204-7012, Safeguarding Covered Defense Information and Cyber Incident Reporting, as prescribed"
+   },
+   {
+    "query": "ibr_traps",
+    "chunk": 1735,
+    "source": "DFARS",
+    "bm25": 55.321,
+    "o200k": 841,
+    "first_line": "Covered defense information means unclassified controlled technical information or other information (as described in th"
+   },
+   {
+    "query": "ibr_traps",
+    "chunk": 2640,
+    "source": "MAPS",
+    "bm25": 52.936,
+    "o200k": 1068,
+    "first_line": "Proposal RequirementsCommercial Acquisition."
+   },
+   {
+    "query": "ibr_traps",
+    "chunk": 2112,
+    "source": "DFARS",
+    "bm25": 49.286,
+    "o200k": 904,
+    "first_line": "(d) Reporting. (1) In the event the Contractor identifies covered defense telecommunications equipment or services used "
+   },
+   {
+    "query": "ibr_traps",
+    "chunk": 2568,
+    "source": "MAPS",
+    "bm25": 49.055,
+    "o200k": 1407,
+    "first_line": "Deferred Ordering of Technical"
+   },
+   {
+    "query": "ibr_traps",
+    "chunk": 1784,
+    "source": "DFARS",
+    "bm25": 48.195,
+    "o200k": 1038,
+    "first_line": "(D) Use the provision at 252.247-7026, Evaluation Preference for Use of Domestic Shipyards\u2014Applicable to Acquisition of "
+   },
+   {
+    "query": "ibr_traps",
+    "chunk": 2100,
+    "source": "DFARS",
+    "bm25": 46.095,
+    "o200k": 850,
+    "first_line": "____(i) 252.209-7002, Disclosure of Ownership or Control by a Foreign Government."
+   },
+   {
+    "query": "ibr_traps",
+    "chunk": 2113,
+    "source": "DFARS",
+    "bm25": 43.65,
+    "o200k": 921,
+    "first_line": "(A) Cybersecurity standard assessed (e.g., NIST SP 800-171 Rev 1)."
+   },
+   {
+    "query": "ibr_traps",
+    "chunk": 2114,
+    "source": "DFARS",
+    "bm25": 41.758,
+    "o200k": 861,
+    "first_line": "Covered contractor information system has the meaning given in the clause 252.204-7012, Safeguarding Covered Defense Inf"
+   },
+   {
+    "query": "ibr_traps",
+    "chunk": 2588,
+    "source": "MAPS",
+    "bm25": 40.364,
+    "o200k": 1024,
+    "first_line": "on a cost-plus-a-percentage-of-cost basis, and any fee payable under cost-reimbursement type"
+   },
+   {
+    "query": "ibr_traps",
+    "chunk": 2115,
+    "source": "DFARS",
+    "bm25": 36.402,
+    "o200k": 910,
+    "first_line": "(ii) Organization conducting the assessment, e.g., DCMA, or a specific organization (identified by Department of Defense"
+   },
+   {
+    "query": "ibr_traps",
+    "chunk": 1740,
+    "source": "DFARS",
+    "bm25": 36.263,
+    "o200k": 811,
+    "first_line": "(b) Award. Contracting officers shall check SPRS and not award a contract, task order, or delivery order to an offeror t"
+   },
+   {
+    "query": "ibr_traps",
+    "chunk": 2105,
+    "source": "DFARS",
+    "bm25": 35.746,
+    "o200k": 714,
+    "first_line": "(1) For covered contractor information systems that are part of an information technology (IT) service or system operate"
+   },
+   {
+    "query": "ibr_traps",
+    "chunk": 1736,
+    "source": "DFARS",
+    "bm25": 35.243,
+    "o200k": 790,
+    "first_line": "(2) Contracting officers shall refer to PGI 204.7303-4(c) for instructions on contractor submissions of media and malici"
+   },
+   {
+    "query": "ibr_traps",
+    "chunk": 2120,
+    "source": "DFARS",
+    "bm25": 34.756,
+    "o200k": 824,
+    "first_line": "(d) SPRS risk assessments are generated daily. Quoters or Offerors are able to access their risk assessments by followin"
+   },
+   {
+    "query": "ibr_traps",
+    "chunk": 1142,
+    "source": "FAR",
+    "bm25": 34.344,
+    "o200k": 802,
+    "first_line": "(2) The Contractor shall report the following information pursuant to paragraph (c)(1) of this clause:"
+   },
+   {
+    "query": "ibr_traps",
+    "chunk": 2101,
+    "source": "DFARS",
+    "bm25": 33.975,
+    "o200k": 730,
+    "first_line": "(A) Why a particular security requirement is not applicable; or"
+   },
+   {
+    "query": "ibr_traps",
+    "chunk": 2116,
+    "source": "DFARS",
+    "bm25": 33.557,
+    "o200k": 868,
+    "first_line": "252.204-7021 Contractor Compliance With the Cybersecurity Maturity Model Certification Level Requirements."
+   },
+   {
+    "query": "ibr_traps",
+    "chunk": 1211,
+    "source": "FAR",
+    "bm25": 33.189,
+    "o200k": 1119,
+    "first_line": "52.213-4 Terms and Conditions\u2014Simplified Acquisitions (Other Than Commercial Products and Commercial Services)."
+   },
+   {
+    "query": "ibr_traps",
+    "chunk": 110,
+    "source": "FAR",
+    "bm25": 32.92,
+    "o200k": 809,
+    "first_line": "(B) Within 30 days of award, notify the ODNI and the FASC of the waiver issued under emergency conditions in addition to"
+   },
+   {
+    "query": "ibr_traps",
+    "chunk": 1728,
+    "source": "DFARS",
+    "bm25": 32.491,
+    "o200k": 829,
+    "first_line": "(ii) If an offeror selects \u201cwill\u201d in paragraph (d) of the provision at DFARS 252.204-7017, the offeror must provide the "
+   },
+   {
+    "query": "ibr_traps",
+    "chunk": 2598,
+    "source": "MAPS",
+    "bm25": 30.132,
+    "o200k": 1044,
+    "first_line": "(ii) To make these arrangements, the following points of contact apply:"
+   },
+   {
+    "query": "ibr_traps",
+    "chunk": 2614,
+    "source": "MAPS",
+    "bm25": 30.053,
+    "o200k": 831,
+    "first_line": "(Sensitive Compartmented Information Nondisclosure Agreement), or any other form issued by"
+   },
+   {
+    "query": "ibr_traps",
+    "chunk": 2631,
+    "source": "MAPS",
+    "bm25": 28.804,
+    "o200k": 889,
+    "first_line": "Federal Executive Agent other than DCSA, then the Offeror shall provide an equivalent document"
+   },
+   {
+    "query": "ibr_traps",
+    "chunk": 1737,
+    "source": "DFARS",
+    "bm25": 28.759,
+    "o200k": 775,
+    "first_line": "(c) Use the clause at 252.204-7012, Safeguarding Covered Defense Information and Cyber Incident Reporting, in all solici"
+   }
+  ],
+  "queries": {
+   "conflicts": "order of precedence clauses conflict inconsistency solicitation contract schedule 52.215-8 52.214-? deviation supersedes controlling incorporated by reference clause date version conflict",
+   "class_deviations": "class deviation DFARS 2026-O0038 2022-O0001 deviation clause prescribed Army DoD deviation replaces clause system for award management maintenance 52.204-7 252.204",
+   "flowdown": "subcontracts flowdown include this clause in all subcontracts exceeding threshold simplified acquisition threshold subcontractor flow down paragraph 252.204-7012 52.204-21 252.225-7001 52.222-50",
+   "ibr_traps": "incorporated by reference full text clause cybersecurity covered defense information NIST SP 800-171 CMMC 252.204-7021 Section 889 telecommunications 52.204-25 supply chain representation certification"
+  },
+  "header_chars": 12000
+ },
+ "started_at_utc": "2026-12-13T16:54:58+00:00",
+ "finish_reason": "stop",
+ "response_id": "chatcmpl-mxm33sv9_kew2wm",
+ "usage": {
+  "prompt_tokens": 84139,
+  "completion_tokens": 32109,
+  "reasoning_tokens": 23694,
+  "cached_tokens": 84096,
+  "total_tokens": 116248
+ },
+ "latency_s": 317.75,
+ "reasoning_present": true,
+ "attempts": [
+  {
+   "attempt": 1,
+   "http_status": 200,
+   "latency_s": 317.75,
+   "finish_reason": "stop"
+  }
+ ],
+ "request": {
+  "model": "subq-savant-1.4",
+  "temperature": 1,
+  "max_tokens": 64000,
+  "stream": true,
+  "stream_options": {
+   "include_usage": true
+  },
+  "reasoning_effort": "high"
+ },
+ "content": "{\n  \"cross_clause_conflicts\": [\n    {\n      \"id\": \"C1\",\n      \"maps_clauses\": [\"52.244-6\"],\n      \"reg_clause\": \"52.244-6\",\n      \"reg_source\": \"FAR\",\n      \"maps_quote\": \"52.244-6\\n\\nSubcontracts for Commercial\\nProducts and Commercial\\nServices. (DEVIATION 2025-\\nO0003)\\n\\n2026-02\\n\\nDeviation\\n2025O0003\\n\\n2025-03\\n\\n52.244-6\\n\\nSubcontracts for Commercial\\nProducts and Commercial\\nServices. (Deviation 2026-O0038)\\n\\n2026-04\",\n      \"reg_quote\": null,\n      \"why_conflict\": \"The same FAR clause, 52.244-6, is listed twice in Section I under two different deviations and two different effective dates. An offeror cannot tell from the table which version governs subcontracts for commercial products and commercial services.\",\n      \"resolution_precedence\": \"FAR 52.215-8 (Order of Precedence) does not rank one contract clause against another, so it does not resolve this duplicate. The later effective date (2026-04) and the specific 2026-O0038 deviation should be treated as controlling over the earlier 2025-O0003 version, but the Contracting Officer should clarify by amendment.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"maps_clauses\": [\"52.216-22\"],\n      \"reg_clause\": \"52.216-22\",\n      \"reg_source\": \"FAR\",\n      \"maps_quote\": \"52.216-22\\n\\nIndefinite Quantity. (Deviation\\n2026-O0038) (Alternate II)\\n\\n2026-02\",\n      \"reg_quote\": null,\n      \"why_conflict\": \"Section I identifies 52.216-22 with Alternate II, but the reproduced text later in the MAPS excerpt is headed 'Indefinite Quantity (Feb 2026) (Deviation 2026-O0038)' and sets out the basic clause paragraphs without any Alternate II text. The incorporated version and the printed text do not match.\",\n      \"resolution_precedence\": \"FAR 52.215-8 does not address a conflict between a clause table entry and the clause text. Because the table specifically selects Alternate II, that specific designation should control over the generic reproduced text, but the Contracting Officer should confirm which text is intended.\"\n    }\n  ],\n  \"class_deviations_non_ecfr\": [\n    {\n      \"maps_clause\": \"52.213-4\",\n      \"maps_title_as_written\": \"Terms and Conditions-Simplified Acquisitions (Other Than Commercial Products and Commercial Services) (MAR 2025) (DEVIATION 2025-O0003 and 2025-O0004)\",\n      \"deviation_id\": \"2025-O0003 and 2025-O0004\",\n      \"baseline_ecfr_clause\": \"52.213-4\",\n      \"difference_vs_ecfr\": \"MAPS incorporates a MAR 2025 deviation text for simplified acquisitions, while the supplied eCFR baseline is the MAR 2026 version and does not carry these deviations. The full paragraph-level differences are not visible in the excerpt.\",\n      \"maps_quote\": \"Terms and Conditions-Simplified Acquisitions (Other Than Commercial Products and\\nCommercial Services) (MAR 2025) (DEVIATION 2025-O0003 and 2025-O0004)\",\n      \"ecfr_quote\": \"Terms and Conditions\u00e2\u0080\u0094Simplified Acquisitions (Other Than Commercial Products and Commercial Services) (MAR 2026)\"\n    },\n    {\n      \"maps_clause\": \"252.204-7012\",\n      \"maps_title_as_written\": \"Safeguarding Covered Defense Information and Cyber Incident Reporting. (DEVIATION 2024-O0013 REVISION 1)\",\n      \"deviation_id\": \"2024-O0013 REVISION 1\",\n      \"baseline_ecfr_clause\": \"252.204-7012\",\n      \"difference_vs_ecfr\": \"MAPS lists a revised deviation to the DFARS safeguarding and cyber incident reporting clause. The supplied eCFR text is the baseline clause; the exact paragraph changes in the deviation are not reproduced in the excerpt.\",\n      \"maps_quote\": \"Information and Cyber Incident\\nReporting. (DEVIATION 2024-\\nO0013 REVISION 1)\",\n      \"ecfr_quote\": \"The Contractor shall implement NIST SP 800-171, as soon as practical, but not later than December 31, 2017.\"\n    },\n    {\n      \"maps_clause\": \"252.215-7010\",\n      \"maps_title_as_written\": \"Requirements for Certified Cost or Pricing Data and Data Other Than Certified Cost or Pricing Data. (DEVIATION 2024-O0007)\",\n      \"deviation_id\": \"2024-O0007\",\n      \"baseline_ecfr_clause\": \"252.215-7010\",\n      \"difference_vs_ecfr\": \"The MAPS deviation text cites FAR 15.403-1(c)(1) and DFARS 215.402(a)(i) and 215.404-1(b). The supplied eCFR baseline cites FAR 15.403-1(c)(1)(i), adds DFARS 234.7002(e), and includes a differently worded redaction certification.\",\n      \"maps_quote\": \"The Offeror is responsible for determining whether a subcontractor qualifies for an\\nexception from the requirement for submission of certified cost or pricing data on the basis of\\nadequate price competition, i.e., two or more responsible offerors, competing independently,\\nsubmit priced offers that satisfy the Government's expressed requirement in accordance with\\nFAR 15.403-1(c)(1).\",\n      \"ecfr_quote\": \"The Offeror is responsible for determining whether a subcontractor qualifies for an exception from the requirement for submission of certified cost or pricing data on the basis of adequate price competition, i.e., two or more responsible offerors, competing independently, submit priced offers that satisfy the Government's expressed requirement in accordance with FAR 15.403-1(c)(1)(i).\"\n    },\n    {\n      \"maps_clause\": \"252.234-7999\",\n      \"maps_title_as_written\": \"Earned Value Management System. (DEVIATION 2026-O0011)\",\n      \"deviation_id\": \"2026-O0011\",\n      \"baseline_ecfr_clause\": null,\n      \"difference_vs_ecfr\": \"New DFARS 7999-series clause issued under a class deviation. No eCFR baseline for 252.234-7999 appears in the supplied text.\",\n      \"maps_quote\": \"EARNED VALUE MANAGEMENT SYSTEM (FEB 2026) (DEVIATION 2026-O0011)\",\n      \"ecfr_quote\": null\n    },\n    {\n      \"maps_clause\": \"252.227-7990\",\n      \"maps_title_as_written\": \"Technical Data--Commercial Products and Commercial Services. (DEVIATION 2026-O0036)\",\n      \"deviation_id\": \"2026-O0036\",\n      \"baseline_ecfr_clause\": null,\n      \"difference_vs_ecfr\": \"7990-series technical data deviation. The exact relationship to the eCFR technical data clauses is not shown in the supplied excerpt.\",\n      \"maps_quote\": \"Technical Data--Commercial\\nProducts and Commercial\\nServices. (DEVIATION 2026-\\nO0036)\",\n      \"ecfr_quote\": null\n    },\n    {\n      \"maps_clause\": \"252.242-7997\",\n      \"maps_title_as_written\": \"Material Management and Accounting System. (DEVIATION 2026-O0050)\",\n      \"deviation_id\": \"2026-O0050\",\n      \"baseline_ecfr_clause\": null,\n      \"difference_vs_ecfr\": \"7997-series business-system clause issued under a class deviation. No eCFR baseline for this number is supplied.\",\n      \"maps_quote\": \"Material Management and\\nAccounting System.\\n(DEVIATION 2026-O0050)\",\n      \"ecfr_quote\": null\n    },\n    {\n      \"maps_clause\": \"252.244-7999\",\n      \"maps_title_as_written\": \"Subcontracts for Commercial Products or Commercial Services. (DEVIATION 2026-O0015)\",\n      \"deviation_id\": \"2026-O0015\",\n      \"baseline_ecfr_clause\": null,\n      \"difference_vs_ecfr\": \"7999-series DFARS supplement for commercial subcontracts. No eCFR baseline for 252.244-7999 is supplied.\",\n      \"maps_quote\": \"Subcontracts for Commercial\\nProducts or Commercial\\nServices. (DEVIATION 2026-\\nO0015)\",\n      \"ecfr_quote\": null\n    },\n    {\n      \"maps_clause\": \"252.225-7972\",\n      \"maps_title_as_written\": \"Prohibition on the Procurement of Foreign-Made Unmanned Aircraft Systems. (DEVIATION 2024-O0014)\",\n      \"deviation_id\": \"2024-O0014\",\n      \"baseline_ecfr_clause\": null,\n      \"difference_vs_ecfr\": \"Foreign-made unmanned aircraft system prohibition deviation. The exact delta from the eCFR DFARS text is not reproduced.\",\n      \"maps_quote\": \"Prohibition on the Procurement\\nof Foreign-Made Unmanned\\nAircraft Systems. (DEVIATION\\n2024-O0014)\",\n      \"ecfr_quote\": null\n    },\n    {\n      \"maps_clause\": \"252.240-7997\",\n      \"maps_title_as_written\": \"NIST SP 800-171 DoD Assessment Requirements. (DEVIATION 2026-O0025)\",\n      \"deviation_id\": \"2026-O0025\",\n      \"baseline_ecfr_clause\": \"252.204-7020\",\n      \"difference_vs_ecfr\": \"MAPS uses a 252.240-7997 deviation for NIST SP 800-171 assessment requirements instead of the eCFR 252.204-7020 clause. The exact paragraph differences are not supplied.\",\n      \"maps_quote\": \"NIST SP 800-171 DoD\\nAssessment Requirements.\\n(DEVIATION 2026-O0025)\",\n      \"ecfr_quote\": \"252.204-7020 NIST SP 800-171 DoD Assessment Requirements.\"\n    },\n    {\n      \"maps_clause\": \"252.232-7004\",\n      \"maps_title_as_written\": \"DoD Progress Payment Rates (DEVIATION 2020-O0010)\",\n      \"deviation_id\": \"2020-O0010\",\n      \"baseline_ecfr_clause\": null,\n      \"difference_vs_ecfr\": \"Progress payment rate deviation. The actual rate change is not reproduced in the supplied text.\",\n      \"maps_quote\": \"DoD Progress Payment Rates\\n(DEVIATION 2020-O0010)\",\n      \"ecfr_quote\": null\n    }\n  ],\n  \"flowdown_matrix\": [\n    {\n      \"clause\": \"52.204-21\",\n      \"title\": \"Basic Safeguarding of Covered Contractor Information Systems\",\n      \"type\": \"conditional\",\n      \"trigger_or_threshold\": \"Subcontracts other than commercially available off-the-shelf items, if flowdown is required by 52.204-21(c).\",\n      \"flowdown_paragraph_reference\": \"52.204-21(c)\",\n      \"source\": \"FAR\",\n      \"quote\": \"(v) 52.204-21, Basic Safeguarding of Covered Contractor Information Systems (NOV 2021), other than subcontracts for commercially available off-the-shelf items, if flow down is required in accordance with paragraph (c) of FAR clause 52.204-21.\"\n    },\n    {\n      \"clause\": \"52.219-8\",\n      \"title\": \"Utilization of Small Business Concerns\",\n      \"type\": \"conditional\",\n      \"trigger_or_threshold\": \"Subcontracts that offer further subcontracting opportunities; if the subcontract exceeds the FAR 19.702(a) threshold, include in lower-tier subcontracts.\",\n      \"flowdown_paragraph_reference\": \"52.219-8\",\n      \"source\": \"FAR\",\n      \"quote\": \"(x) 52.219-8, Utilization of Small Business Concerns (JAN 2025) (15 U.S.C. 637(d)(2) and (3)), if the subcontract offers further subcontracting opportunities. If the subcontract (except subcontracts to small business concerns) exceeds the applicable threshold specified in FAR 19.702(a) on the date of subcontract award, the subcontractor must include 52.219-8 in lower tier subcontracts that offer subcontracting opportunities.\"\n    },\n    {\n      \"clause\": \"52.225-13\",\n      \"title\": \"Restrictions on Certain Foreign Purchases\",\n      \"type\": \"mandatory\",\n      \"trigger_or_threshold\": \"All subcontracts.\",\n      \"flowdown_paragraph_reference\": \"52.225-13(c)\",\n      \"source\": \"FAR\",\n      \"quote\": \"(c) The Contractor shall insert this clause, including this paragraph (c), in all subcontracts.\"\n    },\n    {\n      \"clause\": \"52.227-1\",\n      \"title\": \"Authorization and Consent\",\n      \"type\": \"conditional\",\n      \"trigger_or_threshold\": \"Subcontracts expected to exceed the simplified acquisition threshold.\",\n      \"flowdown_paragraph_reference\": \"52.227-1(b)\",\n      \"source\": \"FAR\",\n      \"quote\": \"The Contractor shall include the substance of this clause, including this paragraph (b), in all subcontracts that are expected to exceed the simplified acquisition threshold, as defined in Federal Acquisition Regulation (FAR) 2.101 on the date of subcontract award. However, omission of this clause from any subcontract, including those at or below the simplified acquisition threshold, as defined in FAR 2.101 on the date of subcontract award, does not affect this authorization and consent.\"\n    },\n    {\n      \"clause\": \"52.232-40\",\n      \"title\": \"Providing Accelerated Payments to Small Business Subcontractors\",\n      \"type\": \"conditional\",\n      \"trigger_or_threshold\": \"Flowdown required in accordance with 52.232-40(c), generally for small business subcontractors.\",\n      \"flowdown_paragraph_reference\": \"52.232-40(c)\",\n      \"source\": \"FAR\",\n      \"quote\": \"52.232-40, Providing Accelerated Payments to Small Business Subcontractors (MAR 2023) (31 U.S.C. 3903 and 10 U.S.C. 3801). Flow down required in accordance with paragraph (c) of 52.232-40.\"\n    },\n    {\n      \"clause\": \"52.247-64\",\n      \"title\": \"Preference for Privately Owned U.S.-Flag Commercial Vessels\",\n      \"type\": \"conditional\",\n      \"trigger_or_threshold\": \"Flowdown required in accordance with 52.247-64(d).\",\n      \"flowdown_paragraph_reference\": \"52.247-64(d)\",\n      \"source\": \"FAR\",\n      \"quote\": \"52.247-64, Preference for Privately Owned U.S.-Flag Commercial Vessels (NOV 2021) (46 U.S.C. 55305 and 10 U.S.C. 2631). Flow down required in accordance with paragraph (d) of FAR clause 52.247-64.\"\n    },\n    {\n      \"clause\": \"252.203-7002\",\n      \"title\": \"Requirement to Inform Employees of Whistleblower Rights\",\n      \"type\": \"mandatory\",\n      \"trigger_or_threshold\": \"All subcontracts.\",\n      \"flowdown_paragraph_reference\": \"252.203-7002(b)\",\n      \"source\": \"DFARS\",\n      \"quote\": \"The Contractor shall include the substance of this clause, including this paragraph (b), in all subcontracts.\"\n    },\n    {\n      \"clause\": \"252.204-7018\",\n      \"title\": \"Prohibition on the Acquisition of Covered Defense Telecommunications Equipment or Services\",\n      \"type\": \"mandatory\",\n      \"trigger_or_threshold\": \"All subcontracts and other contractual instruments, including commercial products or commercial services.\",\n      \"flowdown_paragraph_reference\": \"252.204-7018(e)\",\n      \"source\": \"DFARS\",\n      \"quote\": \"The Contractor shall insert the substance of this clause, including this paragraph (e), in all subcontracts and other contractual instruments, including subcontracts for the acquisition of commercial products or commercial services.\"\n    },\n    {\n      \"clause\": \"252.204-7020\",\n      \"title\": \"NIST SP 800-171 DoD Assessment Requirements\",\n      \"type\": \"mandatory\",\n      \"trigger_or_threshold\": \"All subcontracts and other contractual instruments, including commercial, excluding COTS items.\",\n      \"flowdown_paragraph_reference\": \"252.204-7020(g)\",\n      \"source\": \"DFARS\",\n      \"quote\": \"The Contractor shall insert the substance of this clause, including this paragraph (g), in all subcontracts and other contractual instruments, including subcontracts for the acquisition of commercial products or commercial services (excluding commercially available off-the-shelf items).\"\n    },\n    {\n      \"clause\": \"252.204-7021\",\n      \"title\": \"Contractor Compliance with the Cybersecurity Maturity Model Certification Level Requirements\",\n      \"type\": \"conditional\",\n      \"trigger_or_threshold\": \"Subcontracts and other contractual instruments; flow down the correct CMMC level after consulting 32 CFR 170.23.\",\n      \"flowdown_paragraph_reference\": \"252.204-7021(d)(1)(ii)\",\n      \"source\": \"MAPS\",\n      \"quote\": \"(ii) Consult 32 CFR 170.23 related to the flowdown of the CMMC requirements,\\nand flow down the correct CMMC level to subcontracts and other contractual instruments;\"\n    },\n    {\n      \"clause\": \"252.225-7062\",\n      \"title\": \"Restriction on Acquisition of Large Medium-Speed Diesel Engines\",\n      \"type\": \"conditional\",\n      \"trigger_or_threshold\": \"Subcontracts exceeding the simplified acquisition threshold that require large medium-speed diesel engines for new construction of auxiliary ships.\",\n      \"flowdown_paragraph_reference\": \"252.225-7062(c)\",\n      \"source\": \"DFARS\",\n      \"quote\": \"The Contractor shall include the substance of this clause, including this paragraph (c), in subcontracts that exceed the simplified acquisition threshold, including subcontracts for commercial products and commercial services, that require large medium-speed diesel engines for new construction of auxiliary ships.\"\n    },\n    {\n      \"clause\": \"252.225-7063\",\n      \"title\": \"Restriction on Acquisition of Components of T-AO 205 and T-ARC Class Vessels\",\n      \"type\": \"conditional\",\n      \"trigger_or_threshold\": \"Subcontracts for covered components exceeding the simplified acquisition threshold.\",\n      \"flowdown_paragraph_reference\": \"252.225-7063(b)\",\n      \"source\": \"DFARS\",\n      \"quote\": \"The Contractor shall insert the substance of this clause, including this paragraph (b), in subcontracts for the components described in paragraph (a)(1) of this clause that exceed the simplified acquisition threshold, including subcontracts for commercial products and commercial services.\"\n    },\n    {\n      \"clause\": \"252.225-7064\",\n      \"title\": \"Restriction on Acquisition of Certain Satellite Components\",\n      \"type\": \"conditional\",\n      \"trigger_or_threshold\": \"Subcontracts for star trackers exceeding the simplified acquisition threshold.\",\n      \"flowdown_paragraph_reference\": \"252.225-7064(c)\",\n      \"source\": \"DFARS\",\n      \"quote\": \"The Contractor shall insert the substance of this clause, including this paragraph (c), in subcontracts for star trackers that exceed the simplified acquisition threshold, including subcontracts for commercial products and commercial services.\"\n    },\n    {\n      \"clause\": \"252.247-7023\",\n      \"title\": \"Transportation of Supplies by Sea\",\n      \"type\": \"conditional\",\n      \"trigger_or_threshold\": \"Subcontracts exceeding the simplified acquisition threshold: insert the substance including (j); at or below the threshold: insert paragraphs (a) through (f) and (j).\",\n      \"flowdown_paragraph_reference\": \"252.247-7023(j)\",\n      \"source\": \"DFARS\",\n      \"quote\": \"(j) Subcontracts. In the award of subcontracts for the types of supplies described in paragraph (c)(2) of this clause, including subcontracts for commercial products, the Contractor shall flow down the requirements of this clause as follows:\\n(1) The Contractor shall insert the substance of this clause, including this paragraph (j), in subcontracts that exceed the simplified acquisition threshold in part 2 of the Federal Acquisition Regulation.\\n(2) The Contractor shall insert the substance of paragraphs (a) through (f) of this clause, and this paragraph (j), in subcontracts that are at or below the simplified acquisition threshold in part 2 of the Federal Acquisition Regulation.\"\n    },\n    {\n      \"clause\": \"52.204-23\",\n      \"title\": \"Prohibition on Contracting for Hardware, Software, and Services Developed or Provided by Kaspersky Lab Covered Entities\",\n      \"type\": \"mandatory\",\n      \"trigger_or_threshold\": \"Commercial products or commercial services subcontracts under 52.244-6(e)(1).\",\n      \"flowdown_paragraph_reference\": \"52.244-6(e)(1)(iv)\",\n      \"source\": \"FAR\",\n      \"quote\": \"(iv) 52.204-23, Prohibition on Contracting for Hardware, Software, and Services Developed or Provided by Kaspersky Lab Covered Entities (DEC 2023) (Section 1634 of Pub. L. 115-91).\"\n    },\n    {\n      \"clause\": \"52.204-25\",\n      \"title\": \"Prohibition on Contracting for Certain Telecommunications and Video Surveillance Services or Equipment\",\n      \"type\": \"mandatory\",\n      \"trigger_or_threshold\": \"Commercial products or commercial services subcontracts under 52.244-6(e)(1).\",\n      \"flowdown_paragraph_reference\": \"52.244-6(e)(1)(v)\",\n      \"source\": \"FAR\",\n      \"quote\": \"(v) 52.204-25, Prohibition on Contracting for Certain Telecommunications and Video Surveillance Services or Equipment. (NOV 2021) (Section 889(a)(1)(A) of Pub. L. 115-232).\"\n    },\n    {\n      \"clause\": \"52.204-27\",\n      \"title\": \"Prohibition on a ByteDance Covered Application\",\n      \"type\": \"mandatory\",\n      \"trigger_or_threshold\": \"Commercial products or commercial services subcontracts under 52.244-6(e)(1).\",\n      \"flowdown_paragraph_reference\": \"52.244-6(e)(1)(vi)\",\n      \"source\": \"FAR\",\n      \"quote\": \"(vi) 52.204-27, Prohibition on a ByteDance Covered Application (JUN 2023) (Section 102 of Division R of Pub. L. 117-328).\"\n    },\n    {\n      \"clause\": \"52.222-41\",\n      \"title\": \"Service Contract Labor Standards\",\n      \"type\": \"mandatory\",\n      \"trigger_or_threshold\": \"Commercial products or commercial services subcontracts under 52.244-6(e)(1), when applicable.\",\n      \"flowdown_paragraph_reference\": \"52.244-6(e)(1)(xv)\",\n      \"source\": \"FAR\",\n      \"quote\": \"(xv) 52.222-41, Service Contract Labor Standards (AUG 2018)(41 U.S.C. chapter 67).\"\n    },\n    {\n      \"clause\": \"52.222-54\",\n      \"title\": \"Employment Eligibility Verification\",\n      \"type\": \"mandatory\",\n      \"trigger_or_threshold\": \"Commercial products or commercial services subcontracts under 52.244-6(e)(1).\",\n      \"flowdown_paragraph_reference\": \"52.244-6(e)(1)(xix)\",\n      \"source\": \"FAR\",\n      \"quote\": \"(xix) 52.222-54, Employment Eligibility Verification (JAN 2025) (E.O. 12989).\"\n    },\n    {\n      \"clause\": \"52.224-3\",\n      \"title\": \"Privacy Training\",\n      \"type\": \"mandatory\",\n      \"trigger_or_threshold\": \"Commercial products or commercial services subcontracts under 52.244-6(e)(1).\",\n      \"flowdown_paragraph_reference\": \"52.244-6(e)(1)(xxii)(A)\",\n      \"source\": \"FAR\",\n      \"quote\": \"(xxii)(A) 52.224-3, Privacy Training (JAN 2017) (5 U.S.C. 552a).\"\n    },\n    {\n      \"clause\": \"52.225-26\",\n      \"title\": \"Contractors Performing Private Security Functions Outside the United States\",\n      \"type\": \"mandatory\",\n      \"trigger_or_threshold\": \"Commercial products or commercial services subcontracts under 52.244-6(e)(1).\",\n      \"flowdown_paragraph_reference\": \"52.244-6(e)(1)(xxiii)\",\n      \"source\": \"FAR\",\n      \"quote\": \"(xxiii) 52.225-26, Contractors Performing Private Security Functions Outside the United States (OCT 2016) (Section 862, as amended, of the National Defense Authorization Act for Fiscal Year 2008; 10 U.S.C. Subtitle A, Part V, Subpart G Note).\"\n    },\n    {\n      \"clause\": \"52.240-1\",\n      \"title\": \"Prohibition on Unmanned Aircraft Systems Manufactured or Assembled by American Security Drone Act\u00e2\u0080\u0094Covered Foreign Entities\",\n      \"type\": \"mandatory\",\n      \"trigger_or_threshold\": \"Commercial products or commercial services subcontracts under 52.244-6(e)(1).\",\n      \"flowdown_paragraph_reference\": \"52.244-6(e)(1)(xxvi)\",\n      \"source\": \"FAR\",\n      \"quote\": \"(xxvi) 52.240-1, Prohibition on Unmanned Aircraft Systems Manufactured or Assembled by American Security Drone Act\u00e2\u0080\u0094Covered Foreign Entities (NOV 2024) (Sections 1821-1826, Pub. L. 118-31, 41 U.S.C. 3901 note prec.).\"\n    }\n  ],\n  \"silent_ibr_traps\": [\n    {\n      \"clause\": \"52.252-1\",\n      \"source\": \"FAR\",\n      \"quote\": \"The offeror is cautioned that the listed provisions may include blocks that must be completed by the offeror and submitted with its quotation or offer.\",\n      \"trap\": \"Clauses incorporated by reference are not inert: the offeror still must identify them by paragraph and supply required fill-in information or complete the blocks.\",\n      \"risk\": \"high\"\n    },\n    {\n      \"clause\": \"252.204-7012\",\n      \"source\": \"DFARS\",\n      \"quote\": \"Rapidly report means within 72 hours of discovery of any cyber incident.\",\n      \"trap\": \"The IBR cyber clause imposes a 72-hour incident report to DoD, media preservation, and subcontract flowdown; MAPS also incorporates a deviation to this clause.\",\n      \"risk\": \"high\"\n    },\n    {\n      \"clause\": \"252.204-7019\",\n      \"source\": \"DFARS\",\n      \"quote\": \"In order to be considered for award, if the Offeror is required to implement NIST SP 800-171, the Offeror shall have a current assessment (i.e., not more than 3 years old unless a lesser time is specified in the solicitation) (see 252.204-7020) for each covered contractor information system that is relevant to the offer, contract, task order, or delivery order.\",\n      \"trap\": \"Award eligibility depends on a current NIST SP 800-171 assessment being posted in SPRS, not merely on making a representation.\",\n      \"risk\": \"high\"\n    },\n    {\n      \"clause\": \"252.204-7020\",\n      \"source\": \"DFARS\",\n      \"quote\": \"The Contractor shall not award a subcontract or other contractual instrument, that is subject to the implementation of NIST SP 800-171 security requirements, in accordance with DFARS clause 252.204-7012 of this contract, unless the subcontractor has completed, within the last 3 years, at least a Basic NIST SP 800-171 DoD Assessment\",\n      \"trap\": \"The prime must verify a subcontractor Basic Assessment before subcontract award and must also allow Medium or High assessment access to its facilities and systems.\",\n      \"risk\": \"high\"\n    },\n    {\n      \"clause\": \"252.204-7021\",\n      \"source\": \"MAPS\",\n      \"quote\": \"(3) Complete on an annual basis, and maintain as current, an affirmation, by the\\naffirming official (see 32 CFR 170.4), of continuous compliance with the requirements\\nassociated with the CMMC level required in paragraph (d)(1) of this clause in the Supplier\\nPerformance Risk System (SPRS) (https://piee.eb.mil) for each CMMC UID applicable to each\\nof the contractor information systems that process, store, or transmit FCI or CUI and that are\\nused in performance of the contract;\",\n      \"trap\": \"CMMC compliance is not just an award-time self-score: the contractor must maintain CMMC UIDs and an annual SPRS affirmation and must flow down the correct level.\",\n      \"risk\": \"high\"\n    },\n    {\n      \"clause\": \"52.216-22\",\n      \"source\": \"FAR\",\n      \"quote\": \"(b) Delivery or performance shall be made only as authorized by orders issued in accordance with the Ordering clause. The Contractor shall furnish to the Government, when and if ordered, the supplies or services specified in the Schedule up to and including the quantity designated in the Schedule as the \\\"maximum.\\\" The Government shall order at least the quantity of supplies or services designated in the Schedule as the \\\"minimum.\\\"\",\n      \"trap\": \"IDIQ obligations: the contractor must honor orders up to the maximum, but the Government is obligated only for the minimum.\",\n      \"risk\": \"medium\"\n    },\n    {\n      \"clause\": \"52.216-32\",\n      \"source\": \"FAR\",\n      \"quote\": \"(b) Consulting an ombudsman does not alter or postpone the timeline for any other process (e.g., protests).\",\n      \"trap\": \"Ombudsman consultation is not a stay and does not extend protest deadlines.\",\n      \"risk\": \"medium\"\n    },\n    {\n      \"clause\": \"52.215-6\",\n      \"source\": \"FAR\",\n      \"quote\": \"(a) The offeror or respondent, in the performance of any contract resulting from this solicitation, \u00e2\u0096\u00a1 intends, \u00e2\u0096\u00a1 does not intend [check applicable block] to use one or more plants or facilities located at a different address from the address of the offeror or respondent as indicated in this proposal or response to request for information.\",\n      \"trap\": \"The offeror must check the block and, if it intends to use another facility, fill in the place of performance and owner/operator information.\",\n      \"risk\": \"medium\"\n    },\n    {\n      \"clause\": \"52.243-7\",\n      \"source\": \"FAR\",\n      \"quote\": \"Except for\\nchanges identified in writing and signed by the Contracting Officer, the Contractor shall notify\\nthe Administrative Contracting Officer in writing promptly, within ____ (to be negotiated)\\ncalendar days from the date that the Contractor identifies any Government conduct that the\\nContractor regards as a change to the contract terms and conditions.\",\n      \"trap\": \"Constructive-change notice deadlines are short, the blank must be filled, and continued performance is required after notice.\",\n      \"risk\": \"high\"\n    },\n    {\n      \"clause\": \"52.219-28\",\n      \"source\": \"FAR\",\n      \"quote\": \"(b) If the Contractor represented that it was a small business concern, a small disadvantaged\\nbusiness concern, or a joint venture that was any of the small business concerns identified in\\n19.000(a)(3) prior to award of this contract, the Contractor shall rerepresent its size and\\nsocioeconomic status according to paragraph (e) of this clause or, if applicable, paragraph (g)\\nof this clause, upon occurrence of any of the following:\",\n      \"trap\": \"Postaward rerepresentation is triggered by novation, merger or acquisition, and for long-term contracts at the fifth year and before options, not just by annual SAM updates.\",\n      \"risk\": \"medium\"\n    },\n    {\n      \"clause\": \"52.222-2\",\n      \"source\": \"FAR\",\n      \"quote\": \"(a) The use of overtime is authorized under this contract if the overtime premium cost does not exceed * ____\",\n      \"trap\": \"Overtime premium is reimbursable only within the blank amount or for the listed emergency/indirect-labor reasons; the blank must be filled.\",\n      \"risk\": \"medium\"\n    },\n    {\n      \"clause\": \"52.225-13\",\n      \"source\": \"FAR\",\n      \"quote\": \"(a) Except as authorized by the Office of Foreign Assets Control (OFAC) in the Department of the Treasury, the Contractor shall not acquire, for use in the performance of this contract, any supplies or services if any proclamation, Executive order, or statute administered by OFAC, or if OFAC's implementing regulations at 31 CFR chapter V, would prohibit such a transaction by a person subject to the jurisdiction of the United States.\",\n      \"trap\": \"OFAC restrictions apply to subcontract acquisitions and must be flowed down; they are easy to overlook in commercial sourcing.\",\n      \"risk\": \"high\"\n    },\n    {\n      \"clause\": \"52.204-24\",\n      \"source\": \"FAR\",\n      \"quote\": \"(2) The Offeror represents that(i) It [ ] does, [ ] does not provide covered telecommunications equipment or services as a part\\nof its offered products or services to the Government in the performance of any contract,\\nsubcontract, or other contractual instrument.\",\n      \"trap\": \"The offeror must review SAM exclusions and complete the covered telecommunications representation; an incomplete or inaccurate answer can affect award.\",\n      \"risk\": \"high\"\n    },\n    {\n      \"clause\": \"52.230-1\",\n      \"source\": \"FAR\",\n      \"quote\": \"Note: This notice does not apply to small businesses or foreign governments. This notice is in\\nthree parts, identified by Roman numerals I through III.\",\n      \"trap\": \"CAS notices and certification are incorporated by reference; small businesses are exempt, but large businesses must complete the applicable parts.\",\n      \"risk\": \"medium\"\n    }\n  ],\n  \"notes\": [\n    {\n      \"id\": \"N1\",\n      \"clauses\": [\"252.204-7025\", \"252.204-7021\"],\n      \"observation\": \"Both the MAPS provision and clause state CMMC Level 2 (Self). This is a consistent fill-in, not a conflict.\"\n    },\n    {\n      \"id\": \"N2\",\n      \"clauses\": [\"52.215-8\"],\n      \"observation\": \"MAPS incorporates FAR 52.215-8 with Deviation 2026-O0038. The baseline order is Schedule (excluding specifications), representations and other instructions, contract clauses, other documents/exhibits/attachments, and specifications.\"\n    },\n    {\n      \"id\": \"N3\",\n      \"clauses\": [\"52.227-14\"],\n      \"observation\": \"MAPS lists the basic Rights in Data-General clause and Alternates I through V. Multiple alternates are permissible only when each is separately prescribed, so the Contracting Officer should confirm which apply.\"\n    },\n    {\n      \"id\": \"N4\",\n      \"clauses\": [\"52.219-4\", \"52.219-31\"],\n      \"observation\": \"The HUBZone price evaluation preference and the Notice of Small Business Reserve coexist in the MAPS clause list; the supplied excerpts do not show a textual conflict.\"\n    },\n    {\n      \"id\": \"N5\",\n      \"clauses\": [\"252.204-7012\", \"252.204-7021\"],\n      \"observation\": \"The NIST SP 800-171/CMMC cybersecurity obligations are separate from the cyber incident reporting clause; both can apply to the same systems.\"\n    },\n    {\n      \"id\": \"N6\",\n      \"clauses\": [\"52.240-1\", \"252.225-7972\"],\n      \"observation\": \"The FAR and DFARS unmanned aircraft prohibitions overlap in subject matter, but the supplied text does not show a direct textual conflict.\"\n    },\n    {\n      \"id\": \"N7\",\n      \"clauses\": [\"52.204-24\", \"52.204-25\", \"252.204-7016\", \"252.204-7017\", \"252.204-7018\"],\n      \"observation\": \"FAR covered telecommunications and DFARS covered defense telecommunications are separate regimes; each representation and flowdown must be checked independently.\"\n    },\n    {\n      \"id\": \"N8\",\n      \"clauses\": [\"52.213-4\", \"52.244-6\"],\n      \"observation\": \"Both clauses contain commercial subcontract flowdown lists. The overlap is not itself a conflict, but the contractor should apply the more specific and current clause.\"\n    },\n    {\n      \"id\": \"N9\",\n      \"clauses\": [\"252.215-7010\"],\n      \"observation\": \"The MAPS deviation also omits the eCFR reference to DFARS 234.7002(e) in paragraph (d)(1); this is captured in the class deviation entry.\"\n    }\n  ],\n  \"limitations\": \"The supplied materials are only 86 BM25-retrieved chunks plus the first 12,000 characters of the MAPS solicitation. I could not verify the complete MAPS solicitation, Section L or M in full, attachments, fill-in blanks, or the full text of most incorporated clauses. Many class deviations are visible only as table entries with titles and dates, so paragraph-level differences from the eCFR baseline cannot be determined for those entries. The FAR and DFARS text is also partial, and I could not confirm whether each deviation was properly approved or whether later amendments change the cited clause versions.\"\n}",
+ "http_status": 200,
+ "analysis": {
+  "cross_clause_conflicts": [
+   {
+    "id": "C1",
+    "maps_clauses": [
+     "52.244-6"
+    ],
+    "reg_clause": "52.244-6",
+    "reg_source": "FAR",
+    "maps_quote": "52.244-6\n\nSubcontracts for Commercial\nProducts and Commercial\nServices. (DEVIATION 2025-\nO0003)\n\n2026-02\n\nDeviation\n2025O0003\n\n2025-03\n\n52.244-6\n\nSubcontracts for Commercial\nProducts and Commercial\nServices. (Deviation 2026-O0038)\n\n2026-04",
+    "reg_quote": null,
+    "why_conflict": "The same FAR clause, 52.244-6, is listed twice in Section I under two different deviations and two different effective dates. An offeror cannot tell from the table which version governs subcontracts for commercial products and commercial services.",
+    "resolution_precedence": "FAR 52.215-8 (Order of Precedence) does not rank one contract clause against another, so it does not resolve this duplicate. The later effective date (2026-04) and the specific 2026-O0038 deviation should be treated as controlling over the earlier 2025-O0003 version, but the Contracting Officer should clarify by amendment."
+   },
+   {
+    "id": "C2",
+    "maps_clauses": [
+     "52.216-22"
+    ],
+    "reg_clause": "52.216-22",
+    "reg_source": "FAR",
+    "maps_quote": "52.216-22\n\nIndefinite Quantity. (Deviation\n2026-O0038) (Alternate II)\n\n2026-02",
+    "reg_quote": null,
+    "why_conflict": "Section I identifies 52.216-22 with Alternate II, but the reproduced text later in the MAPS excerpt is headed 'Indefinite Quantity (Feb 2026) (Deviation 2026-O0038)' and sets out the basic clause paragraphs without any Alternate II text. The incorporated version and the printed text do not match.",
+    "resolution_precedence": "FAR 52.215-8 does not address a conflict between a clause table entry and the clause text. Because the table specifically selects Alternate II, that specific designation should control over the generic reproduced text, but the Contracting Officer should confirm which text is intended."
+   }
+  ],
+  "class_deviations_non_ecfr": [
+   {
+    "maps_clause": "52.213-4",
+    "maps_title_as_written": "Terms and Conditions-Simplified Acquisitions (Other Than Commercial Products and Commercial Services) (MAR 2025) (DEVIATION 2025-O0003 and 2025-O0004)",
+    "deviation_id": "2025-O0003 and 2025-O0004",
+    "baseline_ecfr_clause": "52.213-4",
+    "difference_vs_ecfr": "MAPS incorporates a MAR 2025 deviation text for simplified acquisitions, while the supplied eCFR baseline is the MAR 2026 version and does not carry these deviations. The full paragraph-level differences are not visible in the excerpt.",
+    "maps_quote": "Terms and Conditions-Simplified Acquisitions (Other Than Commercial Products and\nCommercial Services) (MAR 2025) (DEVIATION 2025-O0003 and 2025-O0004)",
+    "ecfr_quote": "Terms and Conditions\u00e2\u0080\u0094Simplified Acquisitions (Other Than Commercial Products and Commercial Services) (MAR 2026)"
+   },
+   {
+    "maps_clause": "252.204-7012",
+    "maps_title_as_written": "Safeguarding Covered Defense Information and Cyber Incident Reporting. (DEVIATION 2024-O0013 REVISION 1)",
+    "deviation_id": "2024-O0013 REVISION 1",
+    "baseline_ecfr_clause": "252.204-7012",
+    "difference_vs_ecfr": "MAPS lists a revised deviation to the DFARS safeguarding and cyber incident reporting clause. The supplied eCFR text is the baseline clause; the exact paragraph changes in the deviation are not reproduced in the excerpt.",
+    "maps_quote": "Information and Cyber Incident\nReporting. (DEVIATION 2024-\nO0013 REVISION 1)",
+    "ecfr_quote": "The Contractor shall implement NIST SP 800-171, as soon as practical, but not later than December 31, 2017."
+   },
+   {
+    "maps_clause": "252.215-7010",
+    "maps_title_as_written": "Requirements for Certified Cost or Pricing Data and Data Other Than Certified Cost or Pricing Data. (DEVIATION 2024-O0007)",
+    "deviation_id": "2024-O0007",
+    "baseline_ecfr_clause": "252.215-7010",
+    "difference_vs_ecfr": "The MAPS deviation text cites FAR 15.403-1(c)(1) and DFARS 215.402(a)(i) and 215.404-1(b). The supplied eCFR baseline cites FAR 15.403-1(c)(1)(i), adds DFARS 234.7002(e), and includes a differently worded redaction certification.",
+    "maps_quote": "The Offeror is responsible for determining whether a subcontractor qualifies for an\nexception from the requirement for submission of certified cost or pricing data on the basis of\nadequate price competition, i.e., two or more responsible offerors, competing independently,\nsubmit priced offers that satisfy the Government's expressed requirement in accordance with\nFAR 15.403-1(c)(1).",
+    "ecfr_quote": "The Offeror is responsible for determining whether a subcontractor qualifies for an exception from the requirement for submission of certified cost or pricing data on the basis of adequate price competition, i.e., two or more responsible offerors, competing independently, submit priced offers that satisfy the Government's expressed requirement in accordance with FAR 15.403-1(c)(1)(i)."
+   },
+   {
+    "maps_clause": "252.234-7999",
+    "maps_title_as_written": "Earned Value Management System. (DEVIATION 2026-O0011)",
+    "deviation_id": "2026-O0011",
+    "baseline_ecfr_clause": null,
+    "difference_vs_ecfr": "New DFARS 7999-series clause issued under a class deviation. No eCFR baseline for 252.234-7999 appears in the supplied text.",
+    "maps_quote": "EARNED VALUE MANAGEMENT SYSTEM (FEB 2026) (DEVIATION 2026-O0011)",
+    "ecfr_quote": null
+   },
+   {
+    "maps_clause": "252.227-7990",
+    "maps_title_as_written": "Technical Data--Commercial Products and Commercial Services. (DEVIATION 2026-O0036)",
+    "deviation_id": "2026-O0036",
+    "baseline_ecfr_clause": null,
+    "difference_vs_ecfr": "7990-series technical data deviation. The exact relationship to the eCFR technical data clauses is not shown in the supplied excerpt.",
+    "maps_quote": "Technical Data--Commercial\nProducts and Commercial\nServices. (DEVIATION 2026-\nO0036)",
+    "ecfr_quote": null
+   },
+   {
+    "maps_clause": "252.242-7997",
+    "maps_title_as_written": "Material Management and Accounting System. (DEVIATION 2026-O0050)",
+    "deviation_id": "2026-O0050",
+    "baseline_ecfr_clause": null,
+    "difference_vs_ecfr": "7997-series business-system clause issued under a class deviation. No eCFR baseline for this number is supplied.",
+    "maps_quote": "Material Management and\nAccounting System.\n(DEVIATION 2026-O0050)",
+    "ecfr_quote": null
+   },
+   {
+    "maps_clause": "252.244-7999",
+    "maps_title_as_written": "Subcontracts for Commercial Products or Commercial Services. (DEVIATION 2026-O0015)",
+    "deviation_id": "2026-O0015",
+    "baseline_ecfr_clause": null,
+    "difference_vs_ecfr": "7999-series DFARS supplement for commercial subcontracts. No eCFR baseline for 252.244-7999 is supplied.",
+    "maps_quote": "Subcontracts for Commercial\nProducts or Commercial\nServices. (DEVIATION 2026-\nO0015)",
+    "ecfr_quote": null
+   },
+   {
+    "maps_clause": "252.225-7972",
+    "maps_title_as_written": "Prohibition on the Procurement of Foreign-Made Unmanned Aircraft Systems. (DEVIATION 2024-O0014)",
+    "deviation_id": "2024-O0014",
+    "baseline_ecfr_clause": null,
+    "difference_vs_ecfr": "Foreign-made unmanned aircraft system prohibition deviation. The exact delta from the eCFR DFARS text is not reproduced.",
+    "maps_quote": "Prohibition on the Procurement\nof Foreign-Made Unmanned\nAircraft Systems. (DEVIATION\n2024-O0014)",
+    "ecfr_quote": null
+   },
+   {
+    "maps_clause": "252.240-7997",
+    "maps_title_as_written": "NIST SP 800-171 DoD Assessment Requirements. (DEVIATION 2026-O0025)",
+    "deviation_id": "2026-O0025",
+    "baseline_ecfr_clause": "252.204-7020",
+    "difference_vs_ecfr": "MAPS uses a 252.240-7997 deviation for NIST SP 800-171 assessment requirements instead of the eCFR 252.204-7020 clause. The exact paragraph differences are not supplied.",
+    "maps_quote": "NIST SP 800-171 DoD\nAssessment Requirements.\n(DEVIATION 2026-O0025)",
+    "ecfr_quote": "252.204-7020 NIST SP 800-171 DoD Assessment Requirements."
+   },
+   {
+    "maps_clause": "252.232-7004",
+    "maps_title_as_written": "DoD Progress Payment Rates (DEVIATION 2020-O0010)",
+    "deviation_id": "2020-O0010",
+    "baseline_ecfr_clause": null,
+    "difference_vs_ecfr": "Progress payment rate deviation. The actual rate change is not reproduced in the supplied text.",
+    "maps_quote": "DoD Progress Payment Rates\n(DEVIATION 2020-O0010)",
+    "ecfr_quote": null
+   }
+  ],
+  "flowdown_matrix": [
+   {
+    "clause": "52.204-21",
+    "title": "Basic Safeguarding of Covered Contractor Information Systems",
+    "type": "conditional",
+    "trigger_or_threshold": "Subcontracts other than commercially available off-the-shelf items, if flowdown is required by 52.204-21(c).",
+    "flowdown_paragraph_reference": "52.204-21(c)",
+    "source": "FAR",
+    "quote": "(v) 52.204-21, Basic Safeguarding of Covered Contractor Information Systems (NOV 2021), other than subcontracts for commercially available off-the-shelf items, if flow down is required in accordance with paragraph (c) of FAR clause 52.204-21."
+   },
+   {
+    "clause": "52.219-8",
+    "title": "Utilization of Small Business Concerns",
+    "type": "conditional",
+    "trigger_or_threshold": "Subcontracts that offer further subcontracting opportunities; if the subcontract exceeds the FAR 19.702(a) threshold, include in lower-tier subcontracts.",
+    "flowdown_paragraph_reference": "52.219-8",
+    "source": "FAR",
+    "quote": "(x) 52.219-8, Utilization of Small Business Concerns (JAN 2025) (15 U.S.C. 637(d)(2) and (3)), if the subcontract offers further subcontracting opportunities. If the subcontract (except subcontracts to small business concerns) exceeds the applicable threshold specified in FAR 19.702(a) on the date of subcontract award, the subcontractor must include 52.219-8 in lower tier subcontracts that offer subcontracting opportunities."
+   },
+   {
+    "clause": "52.225-13",
+    "title": "Restrictions on Certain Foreign Purchases",
+    "type": "mandatory",
+    "trigger_or_threshold": "All subcontracts.",
+    "flowdown_paragraph_reference": "52.225-13(c)",
+    "source": "FAR",
+    "quote": "(c) The Contractor shall insert this clause, including this paragraph (c), in all subcontracts."
+   },
+   {
+    "clause": "52.227-1",
+    "title": "Authorization and Consent",
+    "type": "conditional",
+    "trigger_or_threshold": "Subcontracts expected to exceed the simplified acquisition threshold.",
+    "flowdown_paragraph_reference": "52.227-1(b)",
+    "source": "FAR",
+    "quote": "The Contractor shall include the substance of this clause, including this paragraph (b), in all subcontracts that are expected to exceed the simplified acquisition threshold, as defined in Federal Acquisition Regulation (FAR) 2.101 on the date of subcontract award. However, omission of this clause from any subcontract, including those at or below the simplified acquisition threshold, as defined in FAR 2.101 on the date of subcontract award, does not affect this authorization and consent."
+   },
+   {
+    "clause": "52.232-40",
+    "title": "Providing Accelerated Payments to Small Business Subcontractors",
+    "type": "conditional",
+    "trigger_or_threshold": "Flowdown required in accordance with 52.232-40(c), generally for small business subcontractors.",
+    "flowdown_paragraph_reference": "52.232-40(c)",
+    "source": "FAR",
+    "quote": "52.232-40, Providing Accelerated Payments to Small Business Subcontractors (MAR 2023) (31 U.S.C. 3903 and 10 U.S.C. 3801). Flow down required in accordance with paragraph (c) of 52.232-40."
+   },
+   {
+    "clause": "52.247-64",
+    "title": "Preference for Privately Owned U.S.-Flag Commercial Vessels",
+    "type": "conditional",
+    "trigger_or_threshold": "Flowdown required in accordance with 52.247-64(d).",
+    "flowdown_paragraph_reference": "52.247-64(d)",
+    "source": "FAR",
+    "quote": "52.247-64, Preference for Privately Owned U.S.-Flag Commercial Vessels (NOV 2021) (46 U.S.C. 55305 and 10 U.S.C. 2631). Flow down required in accordance with paragraph (d) of FAR clause 52.247-64."
+   },
+   {
+    "clause": "252.203-7002",
+    "title": "Requirement to Inform Employees of Whistleblower Rights",
+    "type": "mandatory",
+    "trigger_or_threshold": "All subcontracts.",
+    "flowdown_paragraph_reference": "252.203-7002(b)",
+    "source": "DFARS",
+    "quote": "The Contractor shall include the substance of this clause, including this paragraph (b), in all subcontracts."
+   },
+   {
+    "clause": "252.204-7018",
+    "title": "Prohibition on the Acquisition of Covered Defense Telecommunications Equipment or Services",
+    "type": "mandatory",
+    "trigger_or_threshold": "All subcontracts and other contractual instruments, including commercial products or commercial services.",
+    "flowdown_paragraph_reference": "252.204-7018(e)",
+    "source": "DFARS",
+    "quote": "The Contractor shall insert the substance of this clause, including this paragraph (e), in all subcontracts and other contractual instruments, including subcontracts for the acquisition of commercial products or commercial services."
+   },
+   {
+    "clause": "252.204-7020",
+    "title": "NIST SP 800-171 DoD Assessment Requirements",
+    "type": "mandatory",
+    "trigger_or_threshold": "All subcontracts and other contractual instruments, including commercial, excluding COTS items.",
+    "flowdown_paragraph_reference": "252.204-7020(g)",
+    "source": "DFARS",
+    "quote": "The Contractor shall insert the substance of this clause, including this paragraph (g), in all subcontracts and other contractual instruments, including subcontracts for the acquisition of commercial products or commercial services (excluding commercially available off-the-shelf items)."
+   },
+   {
+    "clause": "252.204-7021",
+    "title": "Contractor Compliance with the Cybersecurity Maturity Model Certification Level Requirements",
+    "type": "conditional",
+    "trigger_or_threshold": "Subcontracts and other contractual instruments; flow down the correct CMMC level after consulting 32 CFR 170.23.",
+    "flowdown_paragraph_reference": "252.204-7021(d)(1)(ii)",
+    "source": "MAPS",
+    "quote": "(ii) Consult 32 CFR 170.23 related to the flowdown of the CMMC requirements,\nand flow down the correct CMMC level to subcontracts and other contractual instruments;"
+   },
+   {
+    "clause": "252.225-7062",
+    "title": "Restriction on Acquisition of Large Medium-Speed Diesel Engines",
+    "type": "conditional",
+    "trigger_or_threshold": "Subcontracts exceeding the simplified acquisition threshold that require large medium-speed diesel engines for new construction of auxiliary ships.",
+    "flowdown_paragraph_reference": "252.225-7062(c)",
+    "source": "DFARS",
+    "quote": "The Contractor shall include the substance of this clause, including this paragraph (c), in subcontracts that exceed the simplified acquisition threshold, including subcontracts for commercial products and commercial services, that require large medium-speed diesel engines for new construction of auxiliary ships."
+   },
+   {
+    "clause": "252.225-7063",
+    "title": "Restriction on Acquisition of Components of T-AO 205 and T-ARC Class Vessels",
+    "type": "conditional",
+    "trigger_or_threshold": "Subcontracts for covered components exceeding the simplified acquisition threshold.",
+    "flowdown_paragraph_reference": "252.225-7063(b)",
+    "source": "DFARS",
+    "quote": "The Contractor shall insert the substance of this clause, including this paragraph (b), in subcontracts for the components described in paragraph (a)(1) of this clause that exceed the simplified acquisition threshold, including subcontracts for commercial products and commercial services."
+   },
+   {
+    "clause": "252.225-7064",
+    "title": "Restriction on Acquisition of Certain Satellite Components",
+    "type": "conditional",
+    "trigger_or_threshold": "Subcontracts for star trackers exceeding the simplified acquisition threshold.",
+    "flowdown_paragraph_reference": "252.225-7064(c)",
+    "source": "DFARS",
+    "quote": "The Contractor shall insert the substance of this clause, including this paragraph (c), in subcontracts for star trackers that exceed the simplified acquisition threshold, including subcontracts for commercial products and commercial services."
+   },
+   {
+    "clause": "252.247-7023",
+    "title": "Transportation of Supplies by Sea",
+    "type": "conditional",
+    "trigger_or_threshold": "Subcontracts exceeding the simplified acquisition threshold: insert the substance including (j); at or below the threshold: insert paragraphs (a) through (f) and (j).",
+    "flowdown_paragraph_reference": "252.247-7023(j)",
+    "source": "DFARS",
+    "quote": "(j) Subcontracts. In the award of subcontracts for the types of supplies described in paragraph (c)(2) of this clause, including subcontracts for commercial products, the Contractor shall flow down the requirements of this clause as follows:\n(1) The Contractor shall insert the substance of this clause, including this paragraph (j), in subcontracts that exceed the simplified acquisition threshold in part 2 of the Federal Acquisition Regulation.\n(2) The Contractor shall insert the substance of paragraphs (a) through (f) of this clause, and this paragraph (j), in subcontracts that are at or below the simplified acquisition threshold in part 2 of the Federal Acquisition Regulation."
+   },
+   {
+    "clause": "52.204-23",
+    "title": "Prohibition on Contracting for Hardware, Software, and Services Developed or Provided by Kaspersky Lab Covered Entities",
+    "type": "mandatory",
+    "trigger_or_threshold": "Commercial products or commercial services subcontracts under 52.244-6(e)(1).",
+    "flowdown_paragraph_reference": "52.244-6(e)(1)(iv)",
+    "source": "FAR",
+    "quote": "(iv) 52.204-23, Prohibition on Contracting for Hardware, Software, and Services Developed or Provided by Kaspersky Lab Covered Entities (DEC 2023) (Section 1634 of Pub. L. 115-91)."
+   },
+   {
+    "clause": "52.204-25",
+    "title": "Prohibition on Contracting for Certain Telecommunications and Video Surveillance Services or Equipment",
+    "type": "mandatory",
+    "trigger_or_threshold": "Commercial products or commercial services subcontracts under 52.244-6(e)(1).",
+    "flowdown_paragraph_reference": "52.244-6(e)(1)(v)",
+    "source": "FAR",
+    "quote": "(v) 52.204-25, Prohibition on Contracting for Certain Telecommunications and Video Surveillance Services or Equipment. (NOV 2021) (Section 889(a)(1)(A) of Pub. L. 115-232)."
+   },
+   {
+    "clause": "52.204-27",
+    "title": "Prohibition on a ByteDance Covered Application",
+    "type": "mandatory",
+    "trigger_or_threshold": "Commercial products or commercial services subcontracts under 52.244-6(e)(1).",
+    "flowdown_paragraph_reference": "52.244-6(e)(1)(vi)",
+    "source": "FAR",
+    "quote": "(vi) 52.204-27, Prohibition on a ByteDance Covered Application (JUN 2023) (Section 102 of Division R of Pub. L. 117-328)."
+   },
+   {
+    "clause": "52.222-41",
+    "title": "Service Contract Labor Standards",
+    "type": "mandatory",
+    "trigger_or_threshold": "Commercial products or commercial services subcontracts under 52.244-6(e)(1), when applicable.",
+    "flowdown_paragraph_reference": "52.244-6(e)(1)(xv)",
+    "source": "FAR",
+    "quote": "(xv) 52.222-41, Service Contract Labor Standards (AUG 2018)(41 U.S.C. chapter 67)."
+   },
+   {
+    "clause": "52.222-54",
+    "title": "Employment Eligibility Verification",
+    "type": "mandatory",
+    "trigger_or_threshold": "Commercial products or commercial services subcontracts under 52.244-6(e)(1).",
+    "flowdown_paragraph_reference": "52.244-6(e)(1)(xix)",
+    "source": "FAR",
+    "quote": "(xix) 52.222-54, Employment Eligibility Verification (JAN 2025) (E.O. 12989)."
+   },
+   {
+    "clause": "52.224-3",
+    "title": "Privacy Training",
+    "type": "mandatory",
+    "trigger_or_threshold": "Commercial products or commercial services subcontracts under 52.244-6(e)(1).",
+    "flowdown_paragraph_reference": "52.244-6(e)(1)(xxii)(A)",
+    "source": "FAR",
+    "quote": "(xxii)(A) 52.224-3, Privacy Training (JAN 2017) (5 U.S.C. 552a)."
+   },
+   {
+    "clause": "52.225-26",
+    "title": "Contractors Performing Private Security Functions Outside the United States",
+    "type": "mandatory",
+    "trigger_or_threshold": "Commercial products or commercial services subcontracts under 52.244-6(e)(1).",
+    "flowdown_paragraph_reference": "52.244-6(e)(1)(xxiii)",
+    "source": "FAR",
+    "quote": "(xxiii) 52.225-26, Contractors Performing Private Security Functions Outside the United States (OCT 2016) (Section 862, as amended, of the National Defense Authorization Act for Fiscal Year 2008; 10 U.S.C. Subtitle A, Part V, Subpart G Note)."
+   },
+   {
+    "clause": "52.240-1",
+    "title": "Prohibition on Unmanned Aircraft Systems Manufactured or Assembled by American Security Drone Act\u00e2\u0080\u0094Covered Foreign Entities",
+    "type": "mandatory",
+    "trigger_or_threshold": "Commercial products or commercial services subcontracts under 52.244-6(e)(1).",
+    "flowdown_paragraph_reference": "52.244-6(e)(1)(xxvi)",
+    "source": "FAR",
+    "quote": "(xxvi) 52.240-1, Prohibition on Unmanned Aircraft Systems Manufactured or Assembled by American Security Drone Act\u00e2\u0080\u0094Covered Foreign Entities (NOV 2024) (Sections 1821-1826, Pub. L. 118-31, 41 U.S.C. 3901 note prec.)."
+   }
+  ],
+  "silent_ibr_traps": [
+   {
+    "clause": "52.252-1",
+    "source": "FAR",
+    "quote": "The offeror is cautioned that the listed provisions may include blocks that must be completed by the offeror and submitted with its quotation or offer.",
+    "trap": "Clauses incorporated by reference are not inert: the offeror still must identify them by paragraph and supply required fill-in information or complete the blocks.",
+    "risk": "high"
+   },
+   {
+    "clause": "252.204-7012",
+    "source": "DFARS",
+    "quote": "Rapidly report means within 72 hours of discovery of any cyber incident.",
+    "trap": "The IBR cyber clause imposes a 72-hour incident report to DoD, media preservation, and subcontract flowdown; MAPS also incorporates a deviation to this clause.",
+    "risk": "high"
+   },
+   {
+    "clause": "252.204-7019",
+    "source": "DFARS",
+    "quote": "In order to be considered for award, if the Offeror is required to implement NIST SP 800-171, the Offeror shall have a current assessment (i.e., not more than 3 years old unless a lesser time is specified in the solicitation) (see 252.204-7020) for each covered contractor information system that is relevant to the offer, contract, task order, or delivery order.",
+    "trap": "Award eligibility depends on a current NIST SP 800-171 assessment being posted in SPRS, not merely on making a representation.",
+    "risk": "high"
+   },
+   {
+    "clause": "252.204-7020",
+    "source": "DFARS",
+    "quote": "The Contractor shall not award a subcontract or other contractual instrument, that is subject to the implementation of NIST SP 800-171 security requirements, in accordance with DFARS clause 252.204-7012 of this contract, unless the subcontractor has completed, within the last 3 years, at least a Basic NIST SP 800-171 DoD Assessment",
+    "trap": "The prime must verify a subcontractor Basic Assessment before subcontract award and must also allow Medium or High assessment access to its facilities and systems.",
+    "risk": "high"
+   },
+   {
+    "clause": "252.204-7021",
+    "source": "MAPS",
+    "quote": "(3) Complete on an annual basis, and maintain as current, an affirmation, by the\naffirming official (see 32 CFR 170.4), of continuous compliance with the requirements\nassociated with the CMMC level required in paragraph (d)(1) of this clause in the Supplier\nPerformance Risk System (SPRS) (https://piee.eb.mil) for each CMMC UID applicable to each\nof the contractor information systems that process, store, or transmit FCI or CUI and that are\nused in performance of the contract;",
+    "trap": "CMMC compliance is not just an award-time self-score: the contractor must maintain CMMC UIDs and an annual SPRS affirmation and must flow down the correct level.",
+    "risk": "high"
+   },
+   {
+    "clause": "52.216-22",
+    "source": "FAR",
+    "quote": "(b) Delivery or performance shall be made only as authorized by orders issued in accordance with the Ordering clause. The Contractor shall furnish to the Government, when and if ordered, the supplies or services specified in the Schedule up to and including the quantity designated in the Schedule as the \"maximum.\" The Government shall order at least the quantity of supplies or services designated in the Schedule as the \"minimum.\"",
+    "trap": "IDIQ obligations: the contractor must honor orders up to the maximum, but the Government is obligated only for the minimum.",
+    "risk": "medium"
+   },
+   {
+    "clause": "52.216-32",
+    "source": "FAR",
+    "quote": "(b) Consulting an ombudsman does not alter or postpone the timeline for any other process (e.g., protests).",
+    "trap": "Ombudsman consultation is not a stay and does not extend protest deadlines.",
+    "risk": "medium"
+   },
+   {
+    "clause": "52.215-6",
+    "source": "FAR",
+    "quote": "(a) The offeror or respondent, in the performance of any contract resulting from this solicitation, \u00e2\u0096\u00a1 intends, \u00e2\u0096\u00a1 does not intend [check applicable block] to use one or more plants or facilities located at a different address from the address of the offeror or respondent as indicated in this proposal or response to request for information.",
+    "trap": "The offeror must check the block and, if it intends to use another facility, fill in the place of performance and owner/operator information.",
+    "risk": "medium"
+   },
+   {
+    "clause": "52.243-7",
+    "source": "FAR",
+    "quote": "Except for\nchanges identified in writing and signed by the Contracting Officer, the Contractor shall notify\nthe Administrative Contracting Officer in writing promptly, within ____ (to be negotiated)\ncalendar days from the date that the Contractor identifies any Government conduct that the\nContractor regards as a change to the contract terms and conditions.",
+    "trap": "Constructive-change notice deadlines are short, the blank must be filled, and continued performance is required after notice.",
+    "risk": "high"
+   },
+   {
+    "clause": "52.219-28",
+    "source": "FAR",
+    "quote": "(b) If the Contractor represented that it was a small business concern, a small disadvantaged\nbusiness concern, or a joint venture that was any of the small business concerns identified in\n19.000(a)(3) prior to award of this contract, the Contractor shall rerepresent its size and\nsocioeconomic status according to paragraph (e) of this clause or, if applicable, paragraph (g)\nof this clause, upon occurrence of any of the following:",
+    "trap": "Postaward rerepresentation is triggered by novation, merger or acquisition, and for long-term contracts at the fifth year and before options, not just by annual SAM updates.",
+    "risk": "medium"
+   },
+   {
+    "clause": "52.222-2",
+    "source": "FAR",
+    "quote": "(a) The use of overtime is authorized under this contract if the overtime premium cost does not exceed * ____",
+    "trap": "Overtime premium is reimbursable only within the blank amount or for the listed emergency/indirect-labor reasons; the blank must be filled.",
+    "risk": "medium"
+   },
+   {
+    "clause": "52.225-13",
+    "source": "FAR",
+    "quote": "(a) Except as authorized by the Office of Foreign Assets Control (OFAC) in the Department of the Treasury, the Contractor shall not acquire, for use in the performance of this contract, any supplies or services if any proclamation, Executive order, or statute administered by OFAC, or if OFAC's implementing regulations at 31 CFR chapter V, would prohibit such a transaction by a person subject to the jurisdiction of the United States.",
+    "trap": "OFAC restrictions apply to subcontract acquisitions and must be flowed down; they are easy to overlook in commercial sourcing.",
+    "risk": "high"
+   },
+   {
+    "clause": "52.204-24",
+    "source": "FAR",
+    "quote": "(2) The Offeror represents that(i) It [ ] does, [ ] does not provide covered telecommunications equipment or services as a part\nof its offered products or services to the Government in the performance of any contract,\nsubcontract, or other contractual instrument.",
+    "trap": "The offeror must review SAM exclusions and complete the covered telecommunications representation; an incomplete or inaccurate answer can affect award.",
+    "risk": "high"
+   },
+   {
+    "clause": "52.230-1",
+    "source": "FAR",
+    "quote": "Note: This notice does not apply to small businesses or foreign governments. This notice is in\nthree parts, identified by Roman numerals I through III.",
+    "trap": "CAS notices and certification are incorporated by reference; small businesses are exempt, but large businesses must complete the applicable parts.",
+    "risk": "medium"
+   }
+  ],
+  "notes": [
+   {
+    "id": "N1",
+    "clauses": [
+     "252.204-7025",
+     "252.204-7021"
+    ],
+    "observation": "Both the MAPS provision and clause state CMMC Level 2 (Self). This is a consistent fill-in, not a conflict."
+   },
+   {
+    "id": "N2",
+    "clauses": [
+     "52.215-8"
+    ],
+    "observation": "MAPS incorporates FAR 52.215-8 with Deviation 2026-O0038. The baseline order is Schedule (excluding specifications), representations and other instructions, contract clauses, other documents/exhibits/attachments, and specifications."
+   },
+   {
+    "id": "N3",
+    "clauses": [
+     "52.227-14"
+    ],
+    "observation": "MAPS lists the basic Rights in Data-General clause and Alternates I through V. Multiple alternates are permissible only when each is separately prescribed, so the Contracting Officer should confirm which apply."
+   },
+   {
+    "id": "N4",
+    "clauses": [
+     "52.219-4",
+     "52.219-31"
+    ],
+    "observation": "The HUBZone price evaluation preference and the Notice of Small Business Reserve coexist in the MAPS clause list; the supplied excerpts do not show a textual conflict."
+   },
+   {
+    "id": "N5",
+    "clauses": [
+     "252.204-7012",
+     "252.204-7021"
+    ],
+    "observation": "The NIST SP 800-171/CMMC cybersecurity obligations are separate from the cyber incident reporting clause; both can apply to the same systems."
+   },
+   {
+    "id": "N6",
+    "clauses": [
+     "52.240-1",
+     "252.225-7972"
+    ],
+    "observation": "The FAR and DFARS unmanned aircraft prohibitions overlap in subject matter, but the supplied text does not show a direct textual conflict."
+   },
+   {
+    "id": "N7",
+    "clauses": [
+     "52.204-24",
+     "52.204-25",
+     "252.204-7016",
+     "252.204-7017",
+     "252.204-7018"
+    ],
+    "observation": "FAR covered telecommunications and DFARS covered defense telecommunications are separate regimes; each representation and flowdown must be checked independently."
+   },
+   {
+    "id": "N8",
+    "clauses": [
+     "52.213-4",
+     "52.244-6"
+    ],
+    "observation": "Both clauses contain commercial subcontract flowdown lists. The overlap is not itself a conflict, but the contractor should apply the more specific and current clause."
+   },
+   {
+    "id": "N9",
+    "clauses": [
+     "252.215-7010"
+    ],
+    "observation": "The MAPS deviation also omits the eCFR reference to DFARS 234.7002(e) in paragraph (d)(1); this is captured in the class deviation entry."
+   }
+  ],
+  "limitations": "The supplied materials are only 86 BM25-retrieved chunks plus the first 12,000 characters of the MAPS solicitation. I could not verify the complete MAPS solicitation, Section L or M in full, attachments, fill-in blanks, or the full text of most incorporated clauses. Many class deviations are visible only as table entries with titles and dates, so paragraph-level differences from the eCFR baseline cannot be determined for those entries. The FAR and DFARS text is also partial, and I could not confirm whether each deviation was properly approved or whether later amendments change the cited clause versions."
+ }
+}

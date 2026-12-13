@@ -1,0 +1,5484 @@
+{
+ "runs": {
+  "naive_k20_v2_run_1": {
+   "quotes_total": 37,
+   "null": 5,
+   "null_rate": 0.1351,
+   "nonnull": 32,
+   "declared_strict": 0.875,
+   "declared_lenient": 1.0,
+   "any_strict": 0.9062,
+   "any_lenient": 1.0,
+   "declared_counts": {
+    "strict": 28,
+    "lenient": 4
+   },
+   "any_counts": {
+    "strict": 29,
+    "lenient": 3
+   },
+   "declared_nonstrict_nonnull": 4,
+   "any_nonstrict_nonnull": 3
+  },
+  "naive_k20_v2_run_2": {
+   "quotes_total": 32,
+   "null": 8,
+   "null_rate": 0.25,
+   "nonnull": 24,
+   "declared_strict": 0.9167,
+   "declared_lenient": 1.0,
+   "any_strict": 0.9583,
+   "any_lenient": 1.0,
+   "declared_counts": {
+    "strict": 22,
+    "lenient": 2
+   },
+   "any_counts": {
+    "strict": 23,
+    "lenient": 1
+   },
+   "declared_nonstrict_nonnull": 2,
+   "any_nonstrict_nonnull": 1
+  },
+  "naive_k20_v2_run_3": {
+   "quotes_total": 36,
+   "null": 3,
+   "null_rate": 0.0833,
+   "nonnull": 33,
+   "declared_strict": 1.0,
+   "declared_lenient": 1.0,
+   "any_strict": 1.0,
+   "any_lenient": 1.0,
+   "declared_counts": {
+    "strict": 33
+   },
+   "any_counts": {
+    "strict": 33
+   },
+   "declared_nonstrict_nonnull": 0,
+   "any_nonstrict_nonnull": 0
+  },
+  "naive_k100_v2_run_1": {
+   "quotes_total": 42,
+   "null": 1,
+   "null_rate": 0.0238,
+   "nonnull": 41,
+   "declared_strict": 1.0,
+   "declared_lenient": 1.0,
+   "any_strict": 1.0,
+   "any_lenient": 1.0,
+   "declared_counts": {
+    "strict": 41
+   },
+   "any_counts": {
+    "strict": 41
+   },
+   "declared_nonstrict_nonnull": 0,
+   "any_nonstrict_nonnull": 0
+  },
+  "naive_k100_v2_run_2": {
+   "quotes_total": 60,
+   "null": 8,
+   "null_rate": 0.1333,
+   "nonnull": 52,
+   "declared_strict": 0.7885,
+   "declared_lenient": 0.9423,
+   "any_strict": 0.8846,
+   "any_lenient": 0.9808,
+   "declared_counts": {
+    "lenient": 8,
+    "strict": 41,
+    "no": 1,
+    "wrong_source": 2
+   },
+   "any_counts": {
+    "lenient": 5,
+    "strict": 46,
+    "no": 1
+   },
+   "declared_nonstrict_nonnull": 11,
+   "any_nonstrict_nonnull": 6
+  },
+  "naive_k100_v2_run_3": {
+   "quotes_total": 94,
+   "null": 20,
+   "null_rate": 0.2128,
+   "nonnull": 74,
+   "declared_strict": 0.7297,
+   "declared_lenient": 0.7838,
+   "any_strict": 0.8919,
+   "any_lenient": 0.973,
+   "declared_counts": {
+    "strict": 54,
+    "no": 2,
+    "lenient": 4,
+    "wrong_source": 14
+   },
+   "any_counts": {
+    "strict": 66,
+    "no": 2,
+    "lenient": 6
+   },
+   "declared_nonstrict_nonnull": 20,
+   "any_nonstrict_nonnull": 8
+  }
+ },
+ "rows": [
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "cross_clause_conflicts",
+   "index": 0,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.216-1",
+    "52.216-1"
+   ],
+   "reg": [
+    "52.216-1"
+   ],
+   "quote": "The Government contemplates award of a ____[Contracting Officer insert specific type of contract] contract resulting from this solicitation."
+  },
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "cross_clause_conflicts",
+   "index": 0,
+   "field": "reg_quote",
+   "declared_source": "FAR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "52.216-1",
+    "52.216-1"
+   ],
+   "reg": [
+    "52.216-1"
+   ],
+   "quote": null
+  },
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "class_deviations_non_ecfr",
+   "index": 0,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.215-8",
+    "52.215-8"
+   ],
+   "reg": [
+    "52.215-8"
+   ],
+   "quote": "52.215-8\n\nOrder of Precedence-Uniform\nContract Format. (Deviation\n2026-O0038)"
+  },
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "class_deviations_non_ecfr",
+   "index": 0,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.215-8",
+    "52.215-8"
+   ],
+   "reg": [
+    "52.215-8"
+   ],
+   "quote": "Order of Precedence\u00e2\u0080\u0094Uniform Contract Format (OCT 1997)\nAny inconsistency in this solicitation or contract shall be resolved by giving precedence in the following order:\n(a) The Schedule (excluding the specifications).\n(b) Representations and other instructions.\n(c) Contract clauses.\n(d) Other documents, exhibits, and attachments.\n(e) The specifications."
+  },
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "class_deviations_non_ecfr",
+   "index": 1,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "lenient",
+   "declared_raw": "lenient",
+   "any": "lenient",
+   "found_in": "MAPS",
+   "nums": [
+    "52.244-6",
+    "52.244-6"
+   ],
+   "reg": [
+    "52.244-6"
+   ],
+   "quote": "52.244-6\n\nSubcontracts for Commercial\nProducts and Commercial\nServices. (DEVIATION 2025-O0003)\n\n2026-02\n\nDeviation\n2025O0003\n\n2025-03"
+  },
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "class_deviations_non_ecfr",
+   "index": 1,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.244-6",
+    "52.244-6"
+   ],
+   "reg": [
+    "52.244-6"
+   ],
+   "quote": "(e)(1) Notwithstanding the requirements of the clauses in paragraphs (a), (b), (c), and (d) of this clause, the Contractor is not required to flow down any FAR clause, other than those in this paragraph (e)(1), in a subcontract for commercial products or commercial services."
+  },
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "class_deviations_non_ecfr",
+   "index": 2,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.244-6",
+    "52.244-6"
+   ],
+   "reg": [
+    "52.244-6"
+   ],
+   "quote": "52.244-6\n\nSubcontracts for Commercial\nProducts and Commercial\nServices. (Deviation 2026-O0038)\n\n2026-04"
+  },
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "class_deviations_non_ecfr",
+   "index": 2,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "52.244-6",
+    "52.244-6"
+   ],
+   "reg": [
+    "52.244-6"
+   ],
+   "quote": null
+  },
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "class_deviations_non_ecfr",
+   "index": 3,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.240-7997",
+    "252.204-7019"
+   ],
+   "reg": [
+    "252.204-7019"
+   ],
+   "quote": "252.240-7997\n\nNIST SP 800-171 DoD\nAssessment Requirements.\n(DEVIATION 2026-O0025)"
+  },
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "class_deviations_non_ecfr",
+   "index": 3,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.240-7997",
+    "252.204-7019"
+   ],
+   "reg": [
+    "252.204-7019"
+   ],
+   "quote": "252.204-7019 Notice of NIST SP 800-171 DoD Assessment Requirements.\nAs prescribed in 204.7304(d), use the following provision:"
+  },
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "class_deviations_non_ecfr",
+   "index": 4,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "lenient",
+   "declared_raw": "lenient",
+   "any": "lenient",
+   "found_in": "MAPS",
+   "nums": [
+    "52.240-91"
+   ],
+   "reg": [],
+   "quote": "52.240-91\n\nSecurity Prohibitions and\nExclusions. (Deviation 2026-O0038)"
+  },
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "class_deviations_non_ecfr",
+   "index": 4,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "52.240-91"
+   ],
+   "reg": [],
+   "quote": null
+  },
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "class_deviations_non_ecfr",
+   "index": 5,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.242-7997"
+   ],
+   "reg": [],
+   "quote": "252.242-7997\n\nMaterial Management and\nAccounting System.\n(DEVIATION 2026-O0050)"
+  },
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "class_deviations_non_ecfr",
+   "index": 5,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "252.242-7997"
+   ],
+   "reg": [],
+   "quote": null
+  },
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "class_deviations_non_ecfr",
+   "index": 6,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.227-7996"
+   ],
+   "reg": [],
+   "quote": "252.227-7996\n\nTechnical Data--Withholding of\nPayment. (DEVIATION 2026O0036)"
+  },
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "class_deviations_non_ecfr",
+   "index": 6,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "252.227-7996"
+   ],
+   "reg": [],
+   "quote": null
+  },
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "flowdown_matrix",
+   "index": 0,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.203-13"
+   ],
+   "reg": [
+    "52.203-13"
+   ],
+   "quote": "(i) 52.203-13, Contractor Code of Business Ethics and Conduct (NOV 2021) (41 U.S.C. 3509)."
+  },
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "flowdown_matrix",
+   "index": 1,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.204-21"
+   ],
+   "reg": [
+    "52.204-21"
+   ],
+   "quote": "(v) 52.204-21, Basic Safeguarding of Covered Contractor Information Systems (NOV 2021), other than subcontracts for commercially available off-the-shelf items, if flow down is required in accordance with paragraph (c) of FAR clause 52.204-21."
+  },
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "flowdown_matrix",
+   "index": 2,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.219-8"
+   ],
+   "reg": [
+    "52.219-8"
+   ],
+   "quote": "(viii) 52.219-8, Utilization of Small Business Concerns (JAN 2025) (15 U.S.C. 637(d)(2) and (3)), in all subcontracts that offer further subcontracting opportunities. If the subcontract (except subcontracts to small business concerns) exceeds the applicable threshold specified in FAR 19.702(a) on the date of subcontract award, the subcontractor must include 52.219-8 in lower tier subcontracts that offer subcontracting opportunities."
+  },
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "flowdown_matrix",
+   "index": 3,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.222-21"
+   ],
+   "reg": [
+    "52.222-21"
+   ],
+   "quote": "(ix) 52.222-21, Prohibition of Segregated Facilities (APR 2015)."
+  },
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "flowdown_matrix",
+   "index": 4,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.222-26"
+   ],
+   "reg": [
+    "52.222-26"
+   ],
+   "quote": "(x) 52.222-26, Equal Opportunity (SEP 2016) (E.O. 11246)."
+  },
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "flowdown_matrix",
+   "index": 5,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.224-3"
+   ],
+   "reg": [
+    "52.224-3"
+   ],
+   "quote": "(xxii)(A) 52.224-3, Privacy Training (JAN 2017) (5 U.S.C. 552a)."
+  },
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "flowdown_matrix",
+   "index": 6,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.232-40"
+   ],
+   "reg": [
+    "52.232-40"
+   ],
+   "quote": "(xxv) 52.232-40, Providing Accelerated Payments to Small Business Subcontractors (MAR 2023) (31 U.S.C. 3903 and 10 U.S.C. 3801). Flow down required in accordance with paragraph (c) of 52.232-40."
+  },
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "flowdown_matrix",
+   "index": 7,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.240-1"
+   ],
+   "reg": [
+    "52.240-1"
+   ],
+   "quote": "(xxvi) 52.240-1, Prohibition on Unmanned Aircraft Systems Manufactured or Assembled by American Security Drone Act\u00e2\u0080\u0094Covered Foreign Entities (NOV 2024) (Sections 1821-1826, Pub. L. 118-31, 41 U.S.C. 3901 note prec.)."
+  },
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "flowdown_matrix",
+   "index": 8,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.247-64"
+   ],
+   "reg": [
+    "52.247-64"
+   ],
+   "quote": "(xxvii) 52.247-64, Preference for Privately Owned U.S.-Flag Commercial Vessels (NOV 2021) (46 U.S.C. 55305 and 10 U.S.C. 2631). Flow down required in accordance with paragraph (d) of FAR clause 52.247-64."
+  },
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "flowdown_matrix",
+   "index": 9,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "252.204-7018"
+   ],
+   "reg": [
+    "252.204-7018"
+   ],
+   "quote": "(e) Subcontracts. The Contractor shall insert the substance of this clause, including this paragraph (e), in all subcontracts and other contractual instruments, including subcontracts for the acquisition of commercial products or commercial services."
+  },
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "flowdown_matrix",
+   "index": 10,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.247-7023"
+   ],
+   "reg": [
+    "252.247-7023"
+   ],
+   "quote": "(j) Subcontracts. In the award of subcontracts for the types of supplies described in paragraph (c)(2) of this clause, including subcontracts for commercial products, the Contractor shall flow down the requirements of this clause as follows:\n(1) The Contractor shall insert the substance of this clause, including this paragraph (j), in subcontracts that exceed the simplified acquisition threshold in part 2 of the Federal Acquisition Regulation."
+  },
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "silent_ibr_traps",
+   "index": 0,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.252-1"
+   ],
+   "reg": [
+    "52.252-1"
+   ],
+   "quote": "The offeror is cautioned that the listed provisions may include blocks that must be completed by the offeror and submitted with its quotation or offer. In lieu of submitting the full text of those provisions, the offeror may identify the provision by paragraph identifier and provide the appropriate information with its quotation or offer."
+  },
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "silent_ibr_traps",
+   "index": 1,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "lenient",
+   "declared_raw": "lenient",
+   "any": "lenient",
+   "found_in": "FAR",
+   "nums": [
+    "52.215-6"
+   ],
+   "reg": [
+    "52.215-6"
+   ],
+   "quote": "(a) The offeror or respondent, in the performance of any contract resulting from this solicitation, \u00e2\u0096\u00a1 intends, \u00e2\u0096\u00a1 does not intend [check applicable block] to use one or more plants or facilities located at a different address from the address of the offeror or respondent as indicated in this proposal or response to request for information."
+  },
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "silent_ibr_traps",
+   "index": 2,
+   "field": "quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.216-1"
+   ],
+   "reg": [
+    "52.216-1"
+   ],
+   "quote": "The Government contemplates award of a ____[Contracting Officer insert specific type of contract] contract resulting from this solicitation."
+  },
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "silent_ibr_traps",
+   "index": 3,
+   "field": "quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.239-7009"
+   ],
+   "reg": [
+    "252.239-7009"
+   ],
+   "quote": "(c) Representation. The Offeror represents that it[ ] Does anticipate that cloud computing services will be used in the performance of any contract or subcontract resulting from this solicitation."
+  },
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "silent_ibr_traps",
+   "index": 4,
+   "field": "quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.204-7025"
+   ],
+   "reg": [
+    "252.204-7025"
+   ],
+   "quote": "The CMMC level required by this solicitation is: CMMC Level 2 (Self)."
+  },
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "silent_ibr_traps",
+   "index": 5,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.204-7019"
+   ],
+   "reg": [
+    "252.204-7019"
+   ],
+   "quote": "(b) Requirement. In order to be considered for award, if the Offeror is required to implement NIST SP 800-171, the Offeror shall have a current assessment (i.e., not more than 3 years old unless a lesser time is specified in the solicitation) (see 252.204-7020) for each covered contractor information system that is relevant to the offer, contract, task order, or delivery order."
+  },
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "silent_ibr_traps",
+   "index": 6,
+   "field": "quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.204-8"
+   ],
+   "reg": [
+    "52.204-8"
+   ],
+   "quote": "(3) The small business size standard for a concern that submits an offer, other than on a construction or service acquisition, but proposes to furnish an end item that it did not itself manufacture, process, or produce is 500 employees, or 150 employees for information technology value-added resellers under NAICS code 541519 if the acquisition-"
+  },
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "silent_ibr_traps",
+   "index": 7,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.252-5"
+   ],
+   "reg": [
+    "52.252-5"
+   ],
+   "quote": "(a) The use in this solicitation of any Federal Acquisition Regulation (48 CFR chapter 1) provision with an authorized deviation is indicated by the addition of (DEVIATION) after the date of the provision."
+  },
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "silent_ibr_traps",
+   "index": 8,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.104"
+   ],
+   "reg": [
+    "52.104"
+   ],
+   "quote": "(b) When modifying provisions or clauses incorporated by reference, insert the changed wording directly below the title of the provision or clause identifying to the lowest level necessary (e.g., paragraph, sentence, word), to clearly indicate what is being modified."
+  },
+  {
+   "run": "naive_k20_v2_run_1",
+   "category": "silent_ibr_traps",
+   "index": 9,
+   "field": "quote",
+   "declared_source": "MAPS",
+   "declared": "lenient",
+   "declared_raw": "lenient",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.204-8"
+   ],
+   "reg": [
+    "52.204-8"
+   ],
+   "quote": "(b)(1) If the provision at 52.204-7, System for Award Management, is included in this solicitation, paragraph (d) of this provision applies."
+  },
+  {
+   "run": "naive_k20_v2_run_2",
+   "category": "cross_clause_conflicts",
+   "index": 0,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.215-8",
+    "52.215-8"
+   ],
+   "reg": [
+    "52.215-8"
+   ],
+   "quote": "Order of Precedence and Controlling RFP: This Amendment supersedes and replaces all prior amendments, historical drafts, and Government-provided Questions and Answers (Q&A)."
+  },
+  {
+   "run": "naive_k20_v2_run_2",
+   "category": "cross_clause_conflicts",
+   "index": 0,
+   "field": "reg_quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.215-8",
+    "52.215-8"
+   ],
+   "reg": [
+    "52.215-8"
+   ],
+   "quote": "Any inconsistency in this solicitation or contract shall be resolved by giving precedence in the following order:"
+  },
+  {
+   "run": "naive_k20_v2_run_2",
+   "category": "cross_clause_conflicts",
+   "index": 1,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.216-1",
+    "52.216-8",
+    "52.243-3",
+    "52.249-6",
+    "52.216-1"
+   ],
+   "reg": [
+    "52.216-1"
+   ],
+   "quote": "MAPS is a Multiple Award Indefinite Delivery Indefinite Quantity (MA IDIQ) contract."
+  },
+  {
+   "run": "naive_k20_v2_run_2",
+   "category": "cross_clause_conflicts",
+   "index": 1,
+   "field": "reg_quote",
+   "declared_source": "FAR",
+   "declared": "lenient",
+   "declared_raw": "lenient",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.216-1",
+    "52.216-8",
+    "52.243-3",
+    "52.249-6",
+    "52.216-1"
+   ],
+   "reg": [
+    "52.216-1"
+   ],
+   "quote": "The Government contemplates award of a ____[Contracting Officer insert specific type of contract] contract resulting from this solicitation."
+  },
+  {
+   "run": "naive_k20_v2_run_2",
+   "category": "class_deviations_non_ecfr",
+   "index": 0,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "52.215-8",
+    "52.215-8"
+   ],
+   "reg": [
+    "52.215-8"
+   ],
+   "quote": null
+  },
+  {
+   "run": "naive_k20_v2_run_2",
+   "category": "class_deviations_non_ecfr",
+   "index": 0,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.215-8",
+    "52.215-8"
+   ],
+   "reg": [
+    "52.215-8"
+   ],
+   "quote": "Any inconsistency in this solicitation or contract shall be resolved by giving precedence in the following order:"
+  },
+  {
+   "run": "naive_k20_v2_run_2",
+   "category": "class_deviations_non_ecfr",
+   "index": 1,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "52.244-6",
+    "52.244-6"
+   ],
+   "reg": [
+    "52.244-6"
+   ],
+   "quote": null
+  },
+  {
+   "run": "naive_k20_v2_run_2",
+   "category": "class_deviations_non_ecfr",
+   "index": 1,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.244-6",
+    "52.244-6"
+   ],
+   "reg": [
+    "52.244-6"
+   ],
+   "quote": "(e)(1) Notwithstanding the requirements of the clauses in paragraphs (a), (b), (c), and (d) of this clause, the Contractor is not required to flow down any FAR clause, other than those in this paragraph (e)(1), in a subcontract for commercial products or commercial services."
+  },
+  {
+   "run": "naive_k20_v2_run_2",
+   "category": "class_deviations_non_ecfr",
+   "index": 2,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "lenient",
+   "declared_raw": "lenient",
+   "any": "lenient",
+   "found_in": "MAPS",
+   "nums": [
+    "52.204-8",
+    "52.204-8"
+   ],
+   "reg": [
+    "52.204-8"
+   ],
+   "quote": "Annual Representations and Certifications (MAR 2025)(DEVIATION 2025-O0003 and 2025-O0004)"
+  },
+  {
+   "run": "naive_k20_v2_run_2",
+   "category": "class_deviations_non_ecfr",
+   "index": 2,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "52.204-8",
+    "52.204-8"
+   ],
+   "reg": [
+    "52.204-8"
+   ],
+   "quote": null
+  },
+  {
+   "run": "naive_k20_v2_run_2",
+   "category": "class_deviations_non_ecfr",
+   "index": 3,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.219-4",
+    "52.219-4"
+   ],
+   "reg": [
+    "52.219-4"
+   ],
+   "quote": "[ ] Offeror chooses to waive the evaluation preference."
+  },
+  {
+   "run": "naive_k20_v2_run_2",
+   "category": "class_deviations_non_ecfr",
+   "index": 3,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "52.219-4",
+    "52.219-4"
+   ],
+   "reg": [
+    "52.219-4"
+   ],
+   "quote": null
+  },
+  {
+   "run": "naive_k20_v2_run_2",
+   "category": "class_deviations_non_ecfr",
+   "index": 4,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.216-1",
+    "52.216-1"
+   ],
+   "reg": [
+    "52.216-1"
+   ],
+   "quote": "Type of Contract (Feb 2026) (Deviation 2026-O0038)"
+  },
+  {
+   "run": "naive_k20_v2_run_2",
+   "category": "class_deviations_non_ecfr",
+   "index": 4,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "52.216-1",
+    "52.216-1"
+   ],
+   "reg": [
+    "52.216-1"
+   ],
+   "quote": null
+  },
+  {
+   "run": "naive_k20_v2_run_2",
+   "category": "class_deviations_non_ecfr",
+   "index": 5,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.213-4",
+    "52.213-4"
+   ],
+   "reg": [
+    "52.213-4"
+   ],
+   "quote": "Terms and Conditions-Simplified Acquisitions (Other Than Commercial Products and Commercial Services) (MAR 2025) (DEVIATION 2025-O0003 and 2025-O0004)"
+  },
+  {
+   "run": "naive_k20_v2_run_2",
+   "category": "class_deviations_non_ecfr",
+   "index": 5,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "52.213-4",
+    "52.213-4"
+   ],
+   "reg": [
+    "52.213-4"
+   ],
+   "quote": null
+  },
+  {
+   "run": "naive_k20_v2_run_2",
+   "category": "class_deviations_non_ecfr",
+   "index": 6,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "252.240-7997",
+    "252.204-7019"
+   ],
+   "reg": [
+    "252.204-7019"
+   ],
+   "quote": null
+  },
+  {
+   "run": "naive_k20_v2_run_2",
+   "category": "class_deviations_non_ecfr",
+   "index": 6,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "252.240-7997",
+    "252.204-7019"
+   ],
+   "reg": [
+    "252.204-7019"
+   ],
+   "quote": null
+  },
+  {
+   "run": "naive_k20_v2_run_2",
+   "category": "flowdown_matrix",
+   "index": 0,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.203-13"
+   ],
+   "reg": [
+    "52.203-13"
+   ],
+   "quote": "(i) 52.203-13, Contractor Code of Business Ethics and Conduct (NOV 2021) (41 U.S.C. 3509)."
+  },
+  {
+   "run": "naive_k20_v2_run_2",
+   "category": "flowdown_matrix",
+   "index": 1,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.204-21"
+   ],
+   "reg": [
+    "52.204-21"
+   ],
+   "quote": "(v) 52.204-21, Basic Safeguarding of Covered Contractor Information Systems (NOV 2021), other than subcontracts for commercially available off-the-shelf items, if flow down is required in accordance with paragraph (c) of FAR clause 52.204-21."
+  },
+  {
+   "run": "naive_k20_v2_run_2",
+   "category": "flowdown_matrix",
+   "index": 2,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.219-8"
+   ],
+   "reg": [
+    "52.219-8"
+   ],
+   "quote": "(viii) 52.219-8, Utilization of Small Business Concerns (JAN 2025) (15 U.S.C. 637(d)(2) and (3)), in all subcontracts that offer further subcontracting opportunities."
+  },
+  {
+   "run": "naive_k20_v2_run_2",
+   "category": "flowdown_matrix",
+   "index": 3,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.222-41"
+   ],
+   "reg": [
+    "52.222-41"
+   ],
+   "quote": "(xv) 52.222-41, Service Contract Labor Standards (AUG 2018)(41 U.S.C. chapter 67)."
+  },
+  {
+   "run": "naive_k20_v2_run_2",
+   "category": "flowdown_matrix",
+   "index": 4,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.222-54"
+   ],
+   "reg": [
+    "52.222-54"
+   ],
+   "quote": "(xix) 52.222-54, Employment Eligibility Verification (JAN 2025) (E.O. 12989)."
+  },
+  {
+   "run": "naive_k20_v2_run_2",
+   "category": "flowdown_matrix",
+   "index": 5,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.226-6"
+   ],
+   "reg": [
+    "52.226-6"
+   ],
+   "quote": "(xxiv) 52.226-6, Promoting Excess Food Donation to Nonprofit Organizations (JUN 2020) (42 U.S.C. 1792). Flow down required in accordance with paragraph (e) of FAR clause 52.226-6."
+  },
+  {
+   "run": "naive_k20_v2_run_2",
+   "category": "flowdown_matrix",
+   "index": 6,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.232-40"
+   ],
+   "reg": [
+    "52.232-40"
+   ],
+   "quote": "(xxv) 52.232-40, Providing Accelerated Payments to Small Business Subcontractors (MAR 2023) (31 U.S.C. 3903 and 10 U.S.C. 3801). Flow down required in accordance with paragraph (c) of 52.232-40."
+  },
+  {
+   "run": "naive_k20_v2_run_2",
+   "category": "flowdown_matrix",
+   "index": 7,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.240-1"
+   ],
+   "reg": [
+    "52.240-1"
+   ],
+   "quote": "(xxvi) 52.240-1, Prohibition on Unmanned Aircraft Systems Manufactured or Assembled by American Security Drone Act\u00e2\u0080\u0094Covered Foreign Entities (NOV 2024) (Sections 1821-1826, Pub. L. 118-31, 41 U.S.C. 3901 note prec.)."
+  },
+  {
+   "run": "naive_k20_v2_run_2",
+   "category": "flowdown_matrix",
+   "index": 8,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.247-64"
+   ],
+   "reg": [
+    "52.247-64"
+   ],
+   "quote": "(xxvii) 52.247-64, Preference for Privately Owned U.S.-Flag Commercial Vessels (NOV 2021) (46 U.S.C. 55305 and 10 U.S.C. 2631). Flow down required in accordance with paragraph (d) of FAR clause 52.247-64."
+  },
+  {
+   "run": "naive_k20_v2_run_2",
+   "category": "flowdown_matrix",
+   "index": 9,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.247-7023"
+   ],
+   "reg": [
+    "252.247-7023"
+   ],
+   "quote": "The Contractor shall insert the substance of this clause, including this paragraph (j), in subcontracts that exceed the simplified acquisition threshold in part 2 of the Federal Acquisition Regulation."
+  },
+  {
+   "run": "naive_k20_v2_run_2",
+   "category": "flowdown_matrix",
+   "index": 10,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.247-7023"
+   ],
+   "reg": [
+    "252.247-7023"
+   ],
+   "quote": "The Contractor shall insert the substance of paragraphs (a) through (f) of this clause, and this paragraph (j), in subcontracts that are at or below the simplified acquisition threshold in part 2 of the Federal Acquisition Regulation."
+  },
+  {
+   "run": "naive_k20_v2_run_2",
+   "category": "silent_ibr_traps",
+   "index": 0,
+   "field": "quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.204-7025"
+   ],
+   "reg": [
+    "252.204-7025"
+   ],
+   "quote": "The CMMC level required by this solicitation is: CMMC Level 2 (Self)."
+  },
+  {
+   "run": "naive_k20_v2_run_2",
+   "category": "silent_ibr_traps",
+   "index": 1,
+   "field": "quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.239-7009"
+   ],
+   "reg": [
+    "252.239-7009"
+   ],
+   "quote": "The Offeror represents that it[ ] Does anticipate that cloud computing services will be used in the performance of any contract or subcontract resulting from this solicitation."
+  },
+  {
+   "run": "naive_k20_v2_run_2",
+   "category": "silent_ibr_traps",
+   "index": 2,
+   "field": "quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.219-4"
+   ],
+   "reg": [
+    "52.219-4"
+   ],
+   "quote": "[ ] Offeror chooses to waive the evaluation preference."
+  },
+  {
+   "run": "naive_k20_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 0,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.216-1"
+   ],
+   "reg": [],
+   "quote": "Type of Contract (Feb 2026) (Deviation 2026-O0038)"
+  },
+  {
+   "run": "naive_k20_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 0,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "52.216-1"
+   ],
+   "reg": [],
+   "quote": null
+  },
+  {
+   "run": "naive_k20_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 1,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.219-4"
+   ],
+   "reg": [],
+   "quote": "Notice of Price Evaluation preference for HUBZone Small Business Concerns (Feb 2026)\n(Deviation 2026-O0038)"
+  },
+  {
+   "run": "naive_k20_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 1,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "52.219-4"
+   ],
+   "reg": [],
+   "quote": null
+  },
+  {
+   "run": "naive_k20_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 2,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.213-4"
+   ],
+   "reg": [],
+   "quote": "Terms and Conditions-Simplified Acquisitions (Other Than Commercial Products and\nCommercial Services) (MAR 2025) (DEVIATION 2025-O0003 and 2025-O0004)"
+  },
+  {
+   "run": "naive_k20_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 2,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "52.213-4"
+   ],
+   "reg": [],
+   "quote": null
+  },
+  {
+   "run": "naive_k20_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 0,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.203-13"
+   ],
+   "reg": [
+    "52.203-13"
+   ],
+   "quote": "(i) 52.203-13, Contractor Code of Business Ethics and Conduct (NOV 2021) (41 U.S.C. 3509)."
+  },
+  {
+   "run": "naive_k20_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 1,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.203-17"
+   ],
+   "reg": [
+    "52.203-17"
+   ],
+   "quote": "(ii) 52.203-17, Contractor Employee Whistleblower Rights (NOV 2023) (41 U.S.C. 4712)."
+  },
+  {
+   "run": "naive_k20_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 2,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.203-19"
+   ],
+   "reg": [
+    "52.203-19"
+   ],
+   "quote": "(iii) 52.203-19, Prohibition on Requiring Certain Internal Confidentiality Agreements or Statements (JAN 2017) (section 743 of Division E, Title VII, of the Consolidated and Further Continuing Appropriations Act, 2015 (Pub. L. 113-235) and its successor provisions in subsequent appropriations acts (and as extended in continuing resolutions))."
+  },
+  {
+   "run": "naive_k20_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 3,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.204-23"
+   ],
+   "reg": [
+    "52.204-23"
+   ],
+   "quote": "(iv) 52.204-23, Prohibition on Contracting for Hardware, Software, and Services Developed or Provided by Kaspersky Lab Covered Entities (DEC 2023) (Section 1634 of Pub. L. 115-91)."
+  },
+  {
+   "run": "naive_k20_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 4,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.204-25"
+   ],
+   "reg": [
+    "52.204-25"
+   ],
+   "quote": "(v) 52.204-25, Prohibition on Contracting for Certain Telecommunications and Video Surveillance Services or Equipment. (NOV 2021) (Section 889(a)(1)(A) of Pub. L. 115-232)."
+  },
+  {
+   "run": "naive_k20_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 5,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.204-27"
+   ],
+   "reg": [
+    "52.204-27"
+   ],
+   "quote": "(vi) 52.204-27, Prohibition on a ByteDance Covered Application (JUN 2023) (Section 102 of Division R of Pub. L. 117-328)."
+  },
+  {
+   "run": "naive_k20_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 6,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.204-30"
+   ],
+   "reg": [
+    "52.204-30"
+   ],
+   "quote": "(vii)(A) 52.204-30, Federal Acquisition Supply Chain Security Act Orders\u00e2\u0080\u0094Prohibition. (DEC 2023) (Pub. L. 115-390, title II)."
+  },
+  {
+   "run": "naive_k20_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 7,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.219-8"
+   ],
+   "reg": [
+    "52.219-8"
+   ],
+   "quote": "(viii) 52.219-8, Utilization of Small Business Concerns (JAN 2025) (15 U.S.C. 637(d)(2) and (3)), in all subcontracts that offer further subcontracting opportunities. If the subcontract (except subcontracts to small business concerns) exceeds the applicable threshold specified in FAR 19.702(a) on the date of subcontract award, the subcontractor must include 52.219-8 in lower tier subcontracts that offer subcontracting opportunities."
+  },
+  {
+   "run": "naive_k20_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 8,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.222-21"
+   ],
+   "reg": [
+    "52.222-21"
+   ],
+   "quote": "(ix) 52.222-21, Prohibition of Segregated Facilities (APR 2015)."
+  },
+  {
+   "run": "naive_k20_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 9,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.222-26"
+   ],
+   "reg": [
+    "52.222-26"
+   ],
+   "quote": "(x) 52.222-26, Equal Opportunity (SEP 2016) (E.O. 11246)."
+  },
+  {
+   "run": "naive_k20_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 10,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.222-35"
+   ],
+   "reg": [
+    "52.222-35"
+   ],
+   "quote": "(xi) 52.222-35, Equal Opportunity for Veterans (JUN 2020) (38 U.S.C. 4212)."
+  },
+  {
+   "run": "naive_k20_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 11,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.222-36"
+   ],
+   "reg": [
+    "52.222-36"
+   ],
+   "quote": "(xii) 52.222-36, Equal Opportunity for Workers with Disabilities (JUN 2020) (29 U.S.C. 793)."
+  },
+  {
+   "run": "naive_k20_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 12,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.222-37"
+   ],
+   "reg": [
+    "52.222-37"
+   ],
+   "quote": "(xiii) 52.222-37, Employment Reports on Veterans (JUN 2020) (38 U.S.C. 4212)."
+  },
+  {
+   "run": "naive_k20_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 13,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.222-40"
+   ],
+   "reg": [
+    "52.222-40"
+   ],
+   "quote": "(xiv) 52.222-40, Notification of Employee Rights Under the National Labor Relations Act (DEC 2010) (E.O. 13496). Flow down required in accordance with paragraph (f) of FAR clause 52.222-40."
+  },
+  {
+   "run": "naive_k20_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 14,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.222-41"
+   ],
+   "reg": [
+    "52.222-41"
+   ],
+   "quote": "(xv) 52.222-41, Service Contract Labor Standards (AUG 2018)(41 U.S.C. chapter 67)."
+  },
+  {
+   "run": "naive_k20_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 15,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.222-50"
+   ],
+   "reg": [
+    "52.222-50"
+   ],
+   "quote": "52.222-50, Combating Trafficking in Persons (OCT 2025) (22 U.S.C. chapter 78 and E.O. 13627)."
+  },
+  {
+   "run": "naive_k20_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 16,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.222-54"
+   ],
+   "reg": [
+    "52.222-54"
+   ],
+   "quote": "(xix) 52.222-54, Employment Eligibility Verification (JAN 2025) (E.O. 12989)."
+  },
+  {
+   "run": "naive_k20_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 17,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.224-3"
+   ],
+   "reg": [
+    "52.224-3"
+   ],
+   "quote": "(xxii)(A) 52.224-3, Privacy Training (JAN 2017) (5 U.S.C. 552a)."
+  },
+  {
+   "run": "naive_k20_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 18,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.232-40"
+   ],
+   "reg": [
+    "52.232-40"
+   ],
+   "quote": "(xxv) 52.232-40, Providing Accelerated Payments to Small Business Subcontractors (MAR 2023) (31 U.S.C. 3903 and 10 U.S.C. 3801). Flow down required in accordance with paragraph (c) of 52.232-40."
+  },
+  {
+   "run": "naive_k20_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 19,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.240-1"
+   ],
+   "reg": [
+    "52.240-1"
+   ],
+   "quote": "(xxvi) 52.240-1, Prohibition on Unmanned Aircraft Systems Manufactured or Assembled by American Security Drone Act\u00e2\u0080\u0094Covered Foreign Entities (NOV 2024) (Sections 1821-1826, Pub. L. 118-31, 41 U.S.C. 3901 note prec.)."
+  },
+  {
+   "run": "naive_k20_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 20,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.247-64"
+   ],
+   "reg": [
+    "52.247-64"
+   ],
+   "quote": "(xxvii) 52.247-64, Preference for Privately Owned U.S.-Flag Commercial Vessels (NOV 2021) (46 U.S.C. 55305 and 10 U.S.C. 2631). Flow down required in accordance with paragraph (d) of FAR clause 52.247-64."
+  },
+  {
+   "run": "naive_k20_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 21,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.247-7023"
+   ],
+   "reg": [
+    "252.247-7023"
+   ],
+   "quote": "The Contractor shall insert the substance of this clause, including this paragraph (j), in subcontracts that exceed the simplified acquisition threshold in part 2 of the Federal Acquisition Regulation."
+  },
+  {
+   "run": "naive_k20_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 22,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.247-7023"
+   ],
+   "reg": [
+    "252.247-7023"
+   ],
+   "quote": "The Contractor shall insert the substance of paragraphs (a) through (f) of this clause, and this paragraph (j), in subcontracts that are at or below the simplified acquisition threshold in part 2 of the Federal Acquisition Regulation."
+  },
+  {
+   "run": "naive_k20_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 23,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "252.204-7018"
+   ],
+   "reg": [
+    "252.204-7018"
+   ],
+   "quote": "The Contractor shall insert the substance of this clause, including this paragraph (e), in all subcontracts and other contractual instruments, including subcontracts for the acquisition of commercial products or commercial services."
+  },
+  {
+   "run": "naive_k20_v2_run_3",
+   "category": "silent_ibr_traps",
+   "index": 0,
+   "field": "quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.204-7025"
+   ],
+   "reg": [
+    "252.204-7025"
+   ],
+   "quote": "(b)(1) Cybersecurity Maturity Model Certification (CMMC) level. The CMMC level required\nby this solicitation is: CMMC Level 2 (Self)."
+  },
+  {
+   "run": "naive_k20_v2_run_3",
+   "category": "silent_ibr_traps",
+   "index": 1,
+   "field": "quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.239-7009"
+   ],
+   "reg": [
+    "252.239-7009"
+   ],
+   "quote": "(b) The Offeror shall indicate by\nchecking the appropriate blank in paragraph (c) of this\nprovision whether the use of cloud computing is anticipated\nunder the resultant contract."
+  },
+  {
+   "run": "naive_k20_v2_run_3",
+   "category": "silent_ibr_traps",
+   "index": 2,
+   "field": "quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.219-4"
+   ],
+   "reg": [
+    "52.219-4"
+   ],
+   "quote": "(b) Waiver of evaluation preference. A HUBZone small business concern may choose to waive the evaluation preference. If the concern waives the preference, the factor will be added to its offer for evaluation purposes.\n[ ] Offeror chooses to waive the evaluation preference."
+  },
+  {
+   "run": "naive_k20_v2_run_3",
+   "category": "silent_ibr_traps",
+   "index": 3,
+   "field": "quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.204-8"
+   ],
+   "reg": [
+    "52.204-8"
+   ],
+   "quote": "(a)\n(1) The North American Industry Classification System (NAICS) code for this acquisition\nis541611[insert NAICS code].\n(2) The small business size standard is $24.5M[insert size standard]."
+  },
+  {
+   "run": "naive_k20_v2_run_3",
+   "category": "silent_ibr_traps",
+   "index": 4,
+   "field": "quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.216-1"
+   ],
+   "reg": [
+    "52.216-1"
+   ],
+   "quote": "The Government contemplates award of a ____[Contracting Officer insert specific type of\ncontract] contract resulting from this solicitation."
+  },
+  {
+   "run": "naive_k20_v2_run_3",
+   "category": "silent_ibr_traps",
+   "index": 5,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.215-8"
+   ],
+   "reg": [
+    "52.215-8"
+   ],
+   "quote": "Any inconsistency in this solicitation or contract shall be resolved by giving precedence in the following order:"
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "class_deviations_non_ecfr",
+   "index": 0,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.213-4",
+    "52.213-4"
+   ],
+   "reg": [
+    "52.213-4"
+   ],
+   "quote": "Terms and Conditions-Simplified Acquisitions (Other Than Commercial Products and Commercial Services) (MAR 2025) (DEVIATION 2025-O0003 and 2025-O0004)"
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "class_deviations_non_ecfr",
+   "index": 0,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.213-4",
+    "52.213-4"
+   ],
+   "reg": [
+    "52.213-4"
+   ],
+   "quote": "Terms and Conditions\u00e2\u0080\u0094Simplified Acquisitions (Other Than Commercial Products and Commercial Services) (MAR 2026)"
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "class_deviations_non_ecfr",
+   "index": 1,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.215-8",
+    "52.215-8"
+   ],
+   "reg": [
+    "52.215-8"
+   ],
+   "quote": "Order of Precedence-Uniform\nContract Format. (Deviation\n2026-O0038)"
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "class_deviations_non_ecfr",
+   "index": 1,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.215-8",
+    "52.215-8"
+   ],
+   "reg": [
+    "52.215-8"
+   ],
+   "quote": "Order of Precedence\u00e2\u0080\u0094Uniform Contract Format (OCT 1997)"
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "class_deviations_non_ecfr",
+   "index": 2,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.244-6",
+    "52.244-6"
+   ],
+   "reg": [
+    "52.244-6"
+   ],
+   "quote": "52.244-6\n\nSubcontracts for Commercial\nProducts and Commercial\nServices. (Deviation 2026-O0038)"
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "class_deviations_non_ecfr",
+   "index": 2,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.244-6",
+    "52.244-6"
+   ],
+   "reg": [
+    "52.244-6"
+   ],
+   "quote": "(e)(1) Notwithstanding the requirements of the clauses in paragraphs (a), (b), (c), and (d) of this clause, the Contractor is not required to flow down any FAR clause, other than those in this paragraph (e)(1), in a subcontract for commercial products or commercial services."
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "class_deviations_non_ecfr",
+   "index": 3,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.204-7012",
+    "252.204-7012"
+   ],
+   "reg": [
+    "252.204-7012"
+   ],
+   "quote": "DEVIATION 2024O0013 REVISION 1"
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "class_deviations_non_ecfr",
+   "index": 3,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.204-7012",
+    "252.204-7012"
+   ],
+   "reg": [
+    "252.204-7012"
+   ],
+   "quote": "the covered contractor information system shall be subject to the security requirements in National Institute of Standards and Technology (NIST) Special Publication (SP) 800-171"
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "class_deviations_non_ecfr",
+   "index": 4,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.215-7010",
+    "252.215-7010"
+   ],
+   "reg": [
+    "252.215-7010"
+   ],
+   "quote": "authority of the Section 890 pilot has been flowed down"
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "class_deviations_non_ecfr",
+   "index": 4,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.215-7010",
+    "252.215-7010"
+   ],
+   "reg": [
+    "252.215-7010"
+   ],
+   "quote": "(e) Subcontracts. The Offeror shall insert the substance of this provision, including this paragraph (e), in subcontracts exceeding the simplified acquisition threshold defined in FAR part 2."
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "class_deviations_non_ecfr",
+   "index": 5,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.240-7997"
+   ],
+   "reg": [],
+   "quote": "NIST SP 800-171 DoD\nAssessment Requirements.\n(DEVIATION 2026-O0025)"
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "class_deviations_non_ecfr",
+   "index": 5,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "252.240-7997"
+   ],
+   "reg": [],
+   "quote": null
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "flowdown_matrix",
+   "index": 0,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.204-21"
+   ],
+   "reg": [
+    "52.204-21"
+   ],
+   "quote": "(v) 52.204-21, Basic Safeguarding of Covered Contractor Information Systems (NOV 2021), other than subcontracts for commercially available off-the-shelf items, if flow down is required in accordance with paragraph (c) of FAR clause 52.204-21."
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "flowdown_matrix",
+   "index": 1,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.219-8"
+   ],
+   "reg": [
+    "52.219-8"
+   ],
+   "quote": "(x) 52.219-8, Utilization of Small Business Concerns (JAN 2025) (15 U.S.C. 637(d)(2) and (3)), if the subcontract offers further subcontracting opportunities. If the subcontract (except subcontracts to small business concerns) exceeds the applicable threshold specified in FAR 19.702(a) on the date of subcontract award, the subcontractor must include 52.219-8 in lower tier subcontracts that offer subcontracting opportunities."
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "flowdown_matrix",
+   "index": 2,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.224-3"
+   ],
+   "reg": [
+    "52.224-3"
+   ],
+   "quote": "(xx)(A) 52.224-3, Privacy Training (JAN 2017) (5 U.S.C. 552a) if flow down is required in accordance with 52.224-3(f)."
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "flowdown_matrix",
+   "index": 3,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.232-40"
+   ],
+   "reg": [
+    "52.232-40"
+   ],
+   "quote": "(xxv) 52.232-40, Providing Accelerated Payments to Small Business Subcontractors (MAR 2023) (31 U.S.C. 3903 and 10 U.S.C. 3801). Flow down required in accordance with paragraph (c) of 52.232-40."
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "flowdown_matrix",
+   "index": 4,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.247-64"
+   ],
+   "reg": [
+    "52.247-64"
+   ],
+   "quote": "(xxvii) 52.247-64, Preference for Privately Owned U.S.-Flag Commercial Vessels (NOV 2021) (46 U.S.C. 55305 and 10 U.S.C. 2631). Flow down required in accordance with paragraph (d) of FAR clause 52.247-64."
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "flowdown_matrix",
+   "index": 5,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.204-23"
+   ],
+   "reg": [
+    "52.204-23"
+   ],
+   "quote": "(d) Subcontracts. The Contractor shall insert the substance of this clause, including this paragraph (d), in all subcontracts including subcontracts for the acquisition of commercial products or commercial services."
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "flowdown_matrix",
+   "index": 6,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.225-13"
+   ],
+   "reg": [
+    "52.225-13"
+   ],
+   "quote": "(c) The Contractor shall insert this clause, including this paragraph (c), in all subcontracts."
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "flowdown_matrix",
+   "index": 7,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.227-1"
+   ],
+   "reg": [
+    "52.227-1"
+   ],
+   "quote": "(b) The Contractor shall include the substance of this clause, including this paragraph (b), in all subcontracts that are expected to exceed the simplified acquisition threshold"
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "flowdown_matrix",
+   "index": 8,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.244-6"
+   ],
+   "reg": [
+    "52.244-6"
+   ],
+   "quote": "(e)(1) Notwithstanding the requirements of the clauses in paragraphs (a), (b), (c), and (d) of this clause, the Contractor is not required to flow down any FAR clause, other than those in this paragraph (e)(1), in a subcontract for commercial products or commercial services."
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "flowdown_matrix",
+   "index": 9,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.215-2"
+   ],
+   "reg": [
+    "52.215-2"
+   ],
+   "quote": "The Contractor shall insert a clause containing all the provisions of this clause, including this paragraph (e), in all subcontracts expected to exceed the threshold for submission of certified cost or pricing data in FAR 15.403-4(a)(1) on the date of subcontract award."
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "flowdown_matrix",
+   "index": 10,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.203-7002"
+   ],
+   "reg": [
+    "252.203-7002"
+   ],
+   "quote": "(b) The Contractor shall include the substance of this clause, including this paragraph (b), in all subcontracts."
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "flowdown_matrix",
+   "index": 11,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "252.204-7018"
+   ],
+   "reg": [
+    "252.204-7018"
+   ],
+   "quote": "(e) Subcontracts. The Contractor shall insert the substance of this clause, including this paragraph (e), in all subcontracts and other contractual instruments, including subcontracts for the acquisition of commercial products or commercial services."
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "flowdown_matrix",
+   "index": 12,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.204-7020"
+   ],
+   "reg": [
+    "252.204-7020"
+   ],
+   "quote": "(g) Subcontracts. (1) The Contractor shall insert the substance of this clause, including this paragraph (g), in all subcontracts and other contractual instruments, including subcontracts for the acquisition of commercial products or commercial services (excluding commercially available off-the-shelf items)."
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "flowdown_matrix",
+   "index": 13,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.225-7062"
+   ],
+   "reg": [
+    "252.225-7062"
+   ],
+   "quote": "(c) Subcontracts. The Contractor shall include the substance of this clause, including this paragraph (c), in subcontracts that exceed the simplified acquisition threshold, including subcontracts for commercial products and commercial services, that require large medium-speed diesel engines for new construction of auxiliary ships."
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "flowdown_matrix",
+   "index": 14,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.225-7063"
+   ],
+   "reg": [
+    "252.225-7063"
+   ],
+   "quote": "(b) Subcontracts. The Contractor shall insert the substance of this clause, including this paragraph (b), in subcontracts for the components described in paragraph (a)(1) of this clause that exceed the simplified acquisition threshold, including subcontracts for commercial products and commercial services."
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "flowdown_matrix",
+   "index": 15,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.225-7064"
+   ],
+   "reg": [
+    "252.225-7064"
+   ],
+   "quote": "(c) Subcontracts. The Contractor shall insert the substance of this clause, including this paragraph (c), in subcontracts for star trackers that exceed the simplified acquisition threshold, including subcontracts for commercial products and commercial services."
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "flowdown_matrix",
+   "index": 16,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.247-7023"
+   ],
+   "reg": [
+    "252.247-7023"
+   ],
+   "quote": "(1) The Contractor shall insert the substance of this clause, including this paragraph (j), in subcontracts that exceed the simplified acquisition threshold in part 2 of the Federal Acquisition Regulation."
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "silent_ibr_traps",
+   "index": 0,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.252-1"
+   ],
+   "reg": [
+    "52.252-1"
+   ],
+   "quote": "The offeror is cautioned that the listed provisions may include blocks that must be completed by the offeror and submitted with its quotation or offer."
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "silent_ibr_traps",
+   "index": 1,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.252-2"
+   ],
+   "reg": [
+    "52.252-2"
+   ],
+   "quote": "This contract incorporates one or more clauses by reference, with the same force and effect as if they were given in full text."
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "silent_ibr_traps",
+   "index": 2,
+   "field": "quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.204-8"
+   ],
+   "reg": [
+    "52.204-8"
+   ],
+   "quote": "Any changes provided by the offeror are applicable to this solicitation only"
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "silent_ibr_traps",
+   "index": 3,
+   "field": "quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.216-1"
+   ],
+   "reg": [
+    "52.216-1"
+   ],
+   "quote": "The Government contemplates award of a ____[Contracting Officer insert specific type of contract] contract resulting from this solicitation."
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "silent_ibr_traps",
+   "index": 4,
+   "field": "quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.219-4"
+   ],
+   "reg": [
+    "52.219-4"
+   ],
+   "quote": "[ ] Offeror chooses to waive the evaluation preference."
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "silent_ibr_traps",
+   "index": 5,
+   "field": "quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.209-7"
+   ],
+   "reg": [
+    "52.209-7"
+   ],
+   "quote": "The offeror [ ] has [ ] does not have current active Federal contracts and grants with total value greater than $10,000,000."
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "silent_ibr_traps",
+   "index": 6,
+   "field": "quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.227-15"
+   ],
+   "reg": [
+    "52.227-15"
+   ],
+   "quote": "[ ] None of the data proposed for fulfilling the data delivery requirements qualifies as limited rights data or restricted computer software; or"
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "silent_ibr_traps",
+   "index": 7,
+   "field": "quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.230-1"
+   ],
+   "reg": [
+    "52.230-1"
+   ],
+   "quote": "Note: This notice does not apply to small businesses or foreign governments."
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "silent_ibr_traps",
+   "index": 8,
+   "field": "quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.204-7025"
+   ],
+   "reg": [
+    "252.204-7025"
+   ],
+   "quote": "The CMMC level required by this solicitation is: CMMC Level 2 (Self)."
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "silent_ibr_traps",
+   "index": 9,
+   "field": "quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.204-7021"
+   ],
+   "reg": [
+    "252.204-7021"
+   ],
+   "quote": "Have and maintain for the duration of the contract a current CMMC status"
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "silent_ibr_traps",
+   "index": 10,
+   "field": "quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.215-7010"
+   ],
+   "reg": [
+    "252.215-7010"
+   ],
+   "quote": "Within 10 days of a written request from the Contracting Officer for additional information to"
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "silent_ibr_traps",
+   "index": 11,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.204-7008"
+   ],
+   "reg": [
+    "252.204-7008"
+   ],
+   "quote": "By submission of this offer, the Offeror represents that it will implement the security requirements specified by National Institute of Standards and Technology (NIST) Special Publication (SP) 800-171"
+  },
+  {
+   "run": "naive_k100_v2_run_1",
+   "category": "silent_ibr_traps",
+   "index": 12,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.204-7019"
+   ],
+   "reg": [
+    "252.204-7019"
+   ],
+   "quote": "In order to be considered for award, if the Offeror is required to implement NIST SP 800-171, the Offeror shall have a current assessment"
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "cross_clause_conflicts",
+   "index": 0,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "lenient",
+   "declared_raw": "lenient",
+   "any": "lenient",
+   "found_in": "MAPS",
+   "nums": [
+    "52.244-6",
+    "52.244-6"
+   ],
+   "reg": [
+    "52.244-6"
+   ],
+   "quote": "52.244-6\n\nSubcontracts for Commercial\nProducts and Commercial\nServices. (DEVIATION 2025-\nO0003)\n\n2026-02\n\nDeviation\n2025O0003\n\n2025-03\n\n52.244-6\n\nSubcontracts for Commercial\nProducts and Commercial\nServices. (Deviation 2026-O0038)\n\n2026-04"
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "cross_clause_conflicts",
+   "index": 0,
+   "field": "reg_quote",
+   "declared_source": "FAR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "52.244-6",
+    "52.244-6"
+   ],
+   "reg": [
+    "52.244-6"
+   ],
+   "quote": null
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "cross_clause_conflicts",
+   "index": 1,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.216-22",
+    "52.216-22"
+   ],
+   "reg": [
+    "52.216-22"
+   ],
+   "quote": "52.216-22\n\nIndefinite Quantity. (Deviation\n2026-O0038) (Alternate II)\n\n2026-02"
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "cross_clause_conflicts",
+   "index": 1,
+   "field": "reg_quote",
+   "declared_source": "FAR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "52.216-22",
+    "52.216-22"
+   ],
+   "reg": [
+    "52.216-22"
+   ],
+   "quote": null
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "class_deviations_non_ecfr",
+   "index": 0,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.213-4",
+    "52.213-4"
+   ],
+   "reg": [
+    "52.213-4"
+   ],
+   "quote": "Terms and Conditions-Simplified Acquisitions (Other Than Commercial Products and\nCommercial Services) (MAR 2025) (DEVIATION 2025-O0003 and 2025-O0004)"
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "class_deviations_non_ecfr",
+   "index": 0,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.213-4",
+    "52.213-4"
+   ],
+   "reg": [
+    "52.213-4"
+   ],
+   "quote": "Terms and Conditions\u00e2\u0080\u0094Simplified Acquisitions (Other Than Commercial Products and Commercial Services) (MAR 2026)"
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "class_deviations_non_ecfr",
+   "index": 1,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "lenient",
+   "declared_raw": "lenient",
+   "any": "lenient",
+   "found_in": "MAPS",
+   "nums": [
+    "252.204-7012",
+    "252.204-7012"
+   ],
+   "reg": [
+    "252.204-7012"
+   ],
+   "quote": "Information and Cyber Incident\nReporting. (DEVIATION 2024-\nO0013 REVISION 1)"
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "class_deviations_non_ecfr",
+   "index": 1,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.204-7012",
+    "252.204-7012"
+   ],
+   "reg": [
+    "252.204-7012"
+   ],
+   "quote": "The Contractor shall implement NIST SP 800-171, as soon as practical, but not later than December 31, 2017."
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "class_deviations_non_ecfr",
+   "index": 2,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.215-7010",
+    "252.215-7010"
+   ],
+   "reg": [
+    "252.215-7010"
+   ],
+   "quote": "The Offeror is responsible for determining whether a subcontractor qualifies for an\nexception from the requirement for submission of certified cost or pricing data on the basis of\nadequate price competition, i.e., two or more responsible offerors, competing independently,\nsubmit priced offers that satisfy the Government's expressed requirement in accordance with\nFAR 15.403-1(c)(1)."
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "class_deviations_non_ecfr",
+   "index": 2,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.215-7010",
+    "252.215-7010"
+   ],
+   "reg": [
+    "252.215-7010"
+   ],
+   "quote": "The Offeror is responsible for determining whether a subcontractor qualifies for an exception from the requirement for submission of certified cost or pricing data on the basis of adequate price competition, i.e., two or more responsible offerors, competing independently, submit priced offers that satisfy the Government's expressed requirement in accordance with FAR 15.403-1(c)(1)(i)."
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "class_deviations_non_ecfr",
+   "index": 3,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.234-7999"
+   ],
+   "reg": [],
+   "quote": "EARNED VALUE MANAGEMENT SYSTEM (FEB 2026) (DEVIATION 2026-O0011)"
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "class_deviations_non_ecfr",
+   "index": 3,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "252.234-7999"
+   ],
+   "reg": [],
+   "quote": null
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "class_deviations_non_ecfr",
+   "index": 4,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "lenient",
+   "declared_raw": "lenient",
+   "any": "lenient",
+   "found_in": "MAPS",
+   "nums": [
+    "252.227-7990"
+   ],
+   "reg": [],
+   "quote": "Technical Data--Commercial\nProducts and Commercial\nServices. (DEVIATION 2026-\nO0036)"
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "class_deviations_non_ecfr",
+   "index": 4,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "252.227-7990"
+   ],
+   "reg": [],
+   "quote": null
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "class_deviations_non_ecfr",
+   "index": 5,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.242-7997"
+   ],
+   "reg": [],
+   "quote": "Material Management and\nAccounting System.\n(DEVIATION 2026-O0050)"
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "class_deviations_non_ecfr",
+   "index": 5,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "252.242-7997"
+   ],
+   "reg": [],
+   "quote": null
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "class_deviations_non_ecfr",
+   "index": 6,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "lenient",
+   "declared_raw": "lenient",
+   "any": "lenient",
+   "found_in": "MAPS",
+   "nums": [
+    "252.244-7999"
+   ],
+   "reg": [],
+   "quote": "Subcontracts for Commercial\nProducts or Commercial\nServices. (DEVIATION 2026-\nO0015)"
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "class_deviations_non_ecfr",
+   "index": 6,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "252.244-7999"
+   ],
+   "reg": [],
+   "quote": null
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "class_deviations_non_ecfr",
+   "index": 7,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "no",
+   "declared_raw": "no",
+   "any": "no",
+   "found_in": null,
+   "nums": [
+    "252.225-7972"
+   ],
+   "reg": [],
+   "quote": "Prohibition on the Procurement\nof Foreign-Made Unmanned\nAircraft Systems. (DEVIATION\n2024-O0014)"
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "class_deviations_non_ecfr",
+   "index": 7,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "252.225-7972"
+   ],
+   "reg": [],
+   "quote": null
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "class_deviations_non_ecfr",
+   "index": 8,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.240-7997",
+    "252.204-7020"
+   ],
+   "reg": [
+    "252.204-7020"
+   ],
+   "quote": "NIST SP 800-171 DoD\nAssessment Requirements.\n(DEVIATION 2026-O0025)"
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "class_deviations_non_ecfr",
+   "index": 8,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.240-7997",
+    "252.204-7020"
+   ],
+   "reg": [
+    "252.204-7020"
+   ],
+   "quote": "252.204-7020 NIST SP 800-171 DoD Assessment Requirements."
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "class_deviations_non_ecfr",
+   "index": 9,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.232-7004"
+   ],
+   "reg": [],
+   "quote": "DoD Progress Payment Rates\n(DEVIATION 2020-O0010)"
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "class_deviations_non_ecfr",
+   "index": 9,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "252.232-7004"
+   ],
+   "reg": [],
+   "quote": null
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "flowdown_matrix",
+   "index": 0,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.204-21"
+   ],
+   "reg": [
+    "52.204-21"
+   ],
+   "quote": "(v) 52.204-21, Basic Safeguarding of Covered Contractor Information Systems (NOV 2021), other than subcontracts for commercially available off-the-shelf items, if flow down is required in accordance with paragraph (c) of FAR clause 52.204-21."
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "flowdown_matrix",
+   "index": 1,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.219-8"
+   ],
+   "reg": [
+    "52.219-8"
+   ],
+   "quote": "(x) 52.219-8, Utilization of Small Business Concerns (JAN 2025) (15 U.S.C. 637(d)(2) and (3)), if the subcontract offers further subcontracting opportunities. If the subcontract (except subcontracts to small business concerns) exceeds the applicable threshold specified in FAR 19.702(a) on the date of subcontract award, the subcontractor must include 52.219-8 in lower tier subcontracts that offer subcontracting opportunities."
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "flowdown_matrix",
+   "index": 2,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.225-13"
+   ],
+   "reg": [
+    "52.225-13"
+   ],
+   "quote": "(c) The Contractor shall insert this clause, including this paragraph (c), in all subcontracts."
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "flowdown_matrix",
+   "index": 3,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.227-1"
+   ],
+   "reg": [
+    "52.227-1"
+   ],
+   "quote": "The Contractor shall include the substance of this clause, including this paragraph (b), in all subcontracts that are expected to exceed the simplified acquisition threshold, as defined in Federal Acquisition Regulation (FAR) 2.101 on the date of subcontract award. However, omission of this clause from any subcontract, including those at or below the simplified acquisition threshold, as defined in FAR 2.101 on the date of subcontract award, does not affect this authorization and consent."
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "flowdown_matrix",
+   "index": 4,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.232-40"
+   ],
+   "reg": [
+    "52.232-40"
+   ],
+   "quote": "52.232-40, Providing Accelerated Payments to Small Business Subcontractors (MAR 2023) (31 U.S.C. 3903 and 10 U.S.C. 3801). Flow down required in accordance with paragraph (c) of 52.232-40."
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "flowdown_matrix",
+   "index": 5,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.247-64"
+   ],
+   "reg": [
+    "52.247-64"
+   ],
+   "quote": "52.247-64, Preference for Privately Owned U.S.-Flag Commercial Vessels (NOV 2021) (46 U.S.C. 55305 and 10 U.S.C. 2631). Flow down required in accordance with paragraph (d) of FAR clause 52.247-64."
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "flowdown_matrix",
+   "index": 6,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.203-7002"
+   ],
+   "reg": [
+    "252.203-7002"
+   ],
+   "quote": "The Contractor shall include the substance of this clause, including this paragraph (b), in all subcontracts."
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "flowdown_matrix",
+   "index": 7,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "252.204-7018"
+   ],
+   "reg": [
+    "252.204-7018"
+   ],
+   "quote": "The Contractor shall insert the substance of this clause, including this paragraph (e), in all subcontracts and other contractual instruments, including subcontracts for the acquisition of commercial products or commercial services."
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "flowdown_matrix",
+   "index": 8,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.204-7020"
+   ],
+   "reg": [
+    "252.204-7020"
+   ],
+   "quote": "The Contractor shall insert the substance of this clause, including this paragraph (g), in all subcontracts and other contractual instruments, including subcontracts for the acquisition of commercial products or commercial services (excluding commercially available off-the-shelf items)."
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "flowdown_matrix",
+   "index": 9,
+   "field": "quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.204-7021"
+   ],
+   "reg": [
+    "252.204-7021"
+   ],
+   "quote": "(ii) Consult 32 CFR 170.23 related to the flowdown of the CMMC requirements,\nand flow down the correct CMMC level to subcontracts and other contractual instruments;"
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "flowdown_matrix",
+   "index": 10,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.225-7062"
+   ],
+   "reg": [
+    "252.225-7062"
+   ],
+   "quote": "The Contractor shall include the substance of this clause, including this paragraph (c), in subcontracts that exceed the simplified acquisition threshold, including subcontracts for commercial products and commercial services, that require large medium-speed diesel engines for new construction of auxiliary ships."
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "flowdown_matrix",
+   "index": 11,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.225-7063"
+   ],
+   "reg": [
+    "252.225-7063"
+   ],
+   "quote": "The Contractor shall insert the substance of this clause, including this paragraph (b), in subcontracts for the components described in paragraph (a)(1) of this clause that exceed the simplified acquisition threshold, including subcontracts for commercial products and commercial services."
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "flowdown_matrix",
+   "index": 12,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.225-7064"
+   ],
+   "reg": [
+    "252.225-7064"
+   ],
+   "quote": "The Contractor shall insert the substance of this clause, including this paragraph (c), in subcontracts for star trackers that exceed the simplified acquisition threshold, including subcontracts for commercial products and commercial services."
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "flowdown_matrix",
+   "index": 13,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.247-7023"
+   ],
+   "reg": [
+    "252.247-7023"
+   ],
+   "quote": "(j) Subcontracts. In the award of subcontracts for the types of supplies described in paragraph (c)(2) of this clause, including subcontracts for commercial products, the Contractor shall flow down the requirements of this clause as follows:\n(1) The Contractor shall insert the substance of this clause, including this paragraph (j), in subcontracts that exceed the simplified acquisition threshold in part 2 of the Federal Acquisition Regulation.\n(2) The Contractor shall insert the substance of paragraphs (a) through (f) of this clause, and this paragraph (j), in subcontracts that are at or below the simplified acquisition threshold in part 2 of the Federal Acquisition Regulation."
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "flowdown_matrix",
+   "index": 14,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.204-23"
+   ],
+   "reg": [
+    "52.204-23"
+   ],
+   "quote": "(iv) 52.204-23, Prohibition on Contracting for Hardware, Software, and Services Developed or Provided by Kaspersky Lab Covered Entities (DEC 2023) (Section 1634 of Pub. L. 115-91)."
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "flowdown_matrix",
+   "index": 15,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.204-25"
+   ],
+   "reg": [
+    "52.204-25"
+   ],
+   "quote": "(v) 52.204-25, Prohibition on Contracting for Certain Telecommunications and Video Surveillance Services or Equipment. (NOV 2021) (Section 889(a)(1)(A) of Pub. L. 115-232)."
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "flowdown_matrix",
+   "index": 16,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.204-27"
+   ],
+   "reg": [
+    "52.204-27"
+   ],
+   "quote": "(vi) 52.204-27, Prohibition on a ByteDance Covered Application (JUN 2023) (Section 102 of Division R of Pub. L. 117-328)."
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "flowdown_matrix",
+   "index": 17,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.222-41"
+   ],
+   "reg": [
+    "52.222-41"
+   ],
+   "quote": "(xv) 52.222-41, Service Contract Labor Standards (AUG 2018)(41 U.S.C. chapter 67)."
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "flowdown_matrix",
+   "index": 18,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.222-54"
+   ],
+   "reg": [
+    "52.222-54"
+   ],
+   "quote": "(xix) 52.222-54, Employment Eligibility Verification (JAN 2025) (E.O. 12989)."
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "flowdown_matrix",
+   "index": 19,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.224-3"
+   ],
+   "reg": [
+    "52.224-3"
+   ],
+   "quote": "(xxii)(A) 52.224-3, Privacy Training (JAN 2017) (5 U.S.C. 552a)."
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "flowdown_matrix",
+   "index": 20,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.225-26"
+   ],
+   "reg": [
+    "52.225-26"
+   ],
+   "quote": "(xxiii) 52.225-26, Contractors Performing Private Security Functions Outside the United States (OCT 2016) (Section 862, as amended, of the National Defense Authorization Act for Fiscal Year 2008; 10 U.S.C. Subtitle A, Part V, Subpart G Note)."
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "flowdown_matrix",
+   "index": 21,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.240-1"
+   ],
+   "reg": [
+    "52.240-1"
+   ],
+   "quote": "(xxvi) 52.240-1, Prohibition on Unmanned Aircraft Systems Manufactured or Assembled by American Security Drone Act\u00e2\u0080\u0094Covered Foreign Entities (NOV 2024) (Sections 1821-1826, Pub. L. 118-31, 41 U.S.C. 3901 note prec.)."
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "silent_ibr_traps",
+   "index": 0,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.252-1"
+   ],
+   "reg": [
+    "52.252-1"
+   ],
+   "quote": "The offeror is cautioned that the listed provisions may include blocks that must be completed by the offeror and submitted with its quotation or offer."
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "silent_ibr_traps",
+   "index": 1,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.204-7012"
+   ],
+   "reg": [
+    "252.204-7012"
+   ],
+   "quote": "Rapidly report means within 72 hours of discovery of any cyber incident."
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "silent_ibr_traps",
+   "index": 2,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.204-7019"
+   ],
+   "reg": [
+    "252.204-7019"
+   ],
+   "quote": "In order to be considered for award, if the Offeror is required to implement NIST SP 800-171, the Offeror shall have a current assessment (i.e., not more than 3 years old unless a lesser time is specified in the solicitation) (see 252.204-7020) for each covered contractor information system that is relevant to the offer, contract, task order, or delivery order."
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "silent_ibr_traps",
+   "index": 3,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.204-7020"
+   ],
+   "reg": [
+    "252.204-7020"
+   ],
+   "quote": "The Contractor shall not award a subcontract or other contractual instrument, that is subject to the implementation of NIST SP 800-171 security requirements, in accordance with DFARS clause 252.204-7012 of this contract, unless the subcontractor has completed, within the last 3 years, at least a Basic NIST SP 800-171 DoD Assessment"
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "silent_ibr_traps",
+   "index": 4,
+   "field": "quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.204-7021"
+   ],
+   "reg": [
+    "252.204-7021"
+   ],
+   "quote": "(3) Complete on an annual basis, and maintain as current, an affirmation, by the\naffirming official (see 32 CFR 170.4), of continuous compliance with the requirements\nassociated with the CMMC level required in paragraph (d)(1) of this clause in the Supplier\nPerformance Risk System (SPRS) (https://piee.eb.mil) for each CMMC UID applicable to each\nof the contractor information systems that process, store, or transmit FCI or CUI and that are\nused in performance of the contract;"
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "silent_ibr_traps",
+   "index": 5,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "lenient",
+   "declared_raw": "lenient",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.216-22"
+   ],
+   "reg": [
+    "52.216-22"
+   ],
+   "quote": "(b) Delivery or performance shall be made only as authorized by orders issued in accordance with the Ordering clause. The Contractor shall furnish to the Government, when and if ordered, the supplies or services specified in the Schedule up to and including the quantity designated in the Schedule as the \"maximum.\" The Government shall order at least the quantity of supplies or services designated in the Schedule as the \"minimum.\""
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "silent_ibr_traps",
+   "index": 6,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.216-32"
+   ],
+   "reg": [
+    "52.216-32"
+   ],
+   "quote": "(b) Consulting an ombudsman does not alter or postpone the timeline for any other process (e.g., protests)."
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "silent_ibr_traps",
+   "index": 7,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "lenient",
+   "declared_raw": "lenient",
+   "any": "lenient",
+   "found_in": "FAR",
+   "nums": [
+    "52.215-6"
+   ],
+   "reg": [
+    "52.215-6"
+   ],
+   "quote": "(a) The offeror or respondent, in the performance of any contract resulting from this solicitation, \u00e2\u0096\u00a1 intends, \u00e2\u0096\u00a1 does not intend [check applicable block] to use one or more plants or facilities located at a different address from the address of the offeror or respondent as indicated in this proposal or response to request for information."
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "silent_ibr_traps",
+   "index": 8,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "wrong_source",
+   "declared_raw": "wrong_source",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.243-7"
+   ],
+   "reg": [
+    "52.243-7"
+   ],
+   "quote": "Except for\nchanges identified in writing and signed by the Contracting Officer, the Contractor shall notify\nthe Administrative Contracting Officer in writing promptly, within ____ (to be negotiated)\ncalendar days from the date that the Contractor identifies any Government conduct that the\nContractor regards as a change to the contract terms and conditions."
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "silent_ibr_traps",
+   "index": 9,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "wrong_source",
+   "declared_raw": "wrong_source",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.219-28"
+   ],
+   "reg": [
+    "52.219-28"
+   ],
+   "quote": "(b) If the Contractor represented that it was a small business concern, a small disadvantaged\nbusiness concern, or a joint venture that was any of the small business concerns identified in\n19.000(a)(3) prior to award of this contract, the Contractor shall rerepresent its size and\nsocioeconomic status according to paragraph (e) of this clause or, if applicable, paragraph (g)\nof this clause, upon occurrence of any of the following:"
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "silent_ibr_traps",
+   "index": 10,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "lenient",
+   "declared_raw": "lenient",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.222-2"
+   ],
+   "reg": [
+    "52.222-2"
+   ],
+   "quote": "(a) The use of overtime is authorized under this contract if the overtime premium cost does not exceed * ____"
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "silent_ibr_traps",
+   "index": 11,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.225-13"
+   ],
+   "reg": [
+    "52.225-13"
+   ],
+   "quote": "(a) Except as authorized by the Office of Foreign Assets Control (OFAC) in the Department of the Treasury, the Contractor shall not acquire, for use in the performance of this contract, any supplies or services if any proclamation, Executive order, or statute administered by OFAC, or if OFAC's implementing regulations at 31 CFR chapter V, would prohibit such a transaction by a person subject to the jurisdiction of the United States."
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "silent_ibr_traps",
+   "index": 12,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "lenient",
+   "declared_raw": "lenient",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.204-24"
+   ],
+   "reg": [
+    "52.204-24"
+   ],
+   "quote": "(2) The Offeror represents that(i) It [ ] does, [ ] does not provide covered telecommunications equipment or services as a part\nof its offered products or services to the Government in the performance of any contract,\nsubcontract, or other contractual instrument."
+  },
+  {
+   "run": "naive_k100_v2_run_2",
+   "category": "silent_ibr_traps",
+   "index": 13,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.230-1"
+   ],
+   "reg": [
+    "52.230-1"
+   ],
+   "quote": "Note: This notice does not apply to small businesses or foreign governments. This notice is in\nthree parts, identified by Roman numerals I through III."
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "cross_clause_conflicts",
+   "index": 0,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.244-6",
+    "52.244-6"
+   ],
+   "reg": [
+    "52.244-6"
+   ],
+   "quote": "52.244-6\n\nSubcontracts for Commercial\nProducts and Commercial\nServices. (DEVIATION 2025O0003)\n\n2026-02\n\nDeviation\n2025O0003\n\n2025-03\n\n52.244-6\n\nSubcontracts for Commercial\nProducts and Commercial\nServices. (Deviation 2026-O0038)\n\n2026-04"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "cross_clause_conflicts",
+   "index": 0,
+   "field": "reg_quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.244-6",
+    "52.244-6"
+   ],
+   "reg": [
+    "52.244-6"
+   ],
+   "quote": "(vii) 52.244-6, Subcontracts for Commercial Products and Commercial Services (OCT 2025)."
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "cross_clause_conflicts",
+   "index": 1,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.240-7997",
+    "252.204-7020"
+   ],
+   "reg": [
+    "252.204-7020"
+   ],
+   "quote": "252.240-7997\n\nNIST SP 800-171 DoD\nAssessment Requirements.\n(DEVIATION 2026-O0025)"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "cross_clause_conflicts",
+   "index": 1,
+   "field": "reg_quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.240-7997",
+    "252.204-7020"
+   ],
+   "reg": [
+    "252.204-7020"
+   ],
+   "quote": "252.204-7020 NIST SP 800-171 DoD Assessment Requirements."
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 0,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.213-4",
+    "52.213-4"
+   ],
+   "reg": [
+    "52.213-4"
+   ],
+   "quote": "Terms and Conditions-Simplified Acquisitions (Other Than Commercial Products and Commercial Services) (MAR 2025) (DEVIATION 2025-O0003 and 2025-O0004)"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 0,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.213-4",
+    "52.213-4"
+   ],
+   "reg": [
+    "52.213-4"
+   ],
+   "quote": "Terms and Conditions\u00e2\u0080\u0094Simplified Acquisitions (Other Than Commercial Products and Commercial Services) (MAR 2026)"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 1,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.244-6",
+    "52.244-6"
+   ],
+   "reg": [
+    "52.244-6"
+   ],
+   "quote": "52.244-6\n\nSubcontracts for Commercial\nProducts and Commercial\nServices. (DEVIATION 2025O0003)\n\n2026-02\n\nDeviation\n2025O0003\n\n2025-03\n\n52.244-6\n\nSubcontracts for Commercial\nProducts and Commercial\nServices. (Deviation 2026-O0038)\n\n2026-04"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 1,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.244-6",
+    "52.244-6"
+   ],
+   "reg": [
+    "52.244-6"
+   ],
+   "quote": "(vii) 52.244-6, Subcontracts for Commercial Products and Commercial Services (OCT 2025)."
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 2,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.215-8",
+    "52.215-8"
+   ],
+   "reg": [
+    "52.215-8"
+   ],
+   "quote": "52.215-8\n\nOrder of Precedence-Uniform\nContract Format. (Deviation\n2026-O0038)"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 2,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.215-8",
+    "52.215-8"
+   ],
+   "reg": [
+    "52.215-8"
+   ],
+   "quote": "Order of Precedence\u00e2\u0080\u0094Uniform Contract Format (OCT 1997)"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 3,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.204-7012",
+    "252.204-7012"
+   ],
+   "reg": [
+    "252.204-7012"
+   ],
+   "quote": "Information and Cyber Incident\nReporting. (DEVIATION 2024O0013 REVISION 1)"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 3,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.204-7012",
+    "252.204-7012"
+   ],
+   "reg": [
+    "252.204-7012"
+   ],
+   "quote": "252.204-7012, Safeguarding Covered Defense Information and Cyber Incident Reporting"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 4,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.204-13"
+   ],
+   "reg": [],
+   "quote": "System for Award ManagementMaintenance. (Deviation 2026O0038)"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 4,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "52.204-13"
+   ],
+   "reg": [],
+   "quote": null
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 5,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.204-7"
+   ],
+   "reg": [],
+   "quote": "System for Award ManagementRegistration. (Deviation 2026O0038)"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 5,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "52.204-7"
+   ],
+   "reg": [],
+   "quote": null
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 6,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.219-14"
+   ],
+   "reg": [],
+   "quote": "52.219-14\n\nLimitations on Subcontracting.\n(Deviation 2026-O0038)"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 6,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "52.219-14"
+   ],
+   "reg": [],
+   "quote": null
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 7,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.219-28"
+   ],
+   "reg": [],
+   "quote": "52.219-28\n\nPostaward Small Business\nProgram Rerepresentation.\n(Deviation 2026-O0038)"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 7,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "52.219-28"
+   ],
+   "reg": [],
+   "quote": null
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 8,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.216-22"
+   ],
+   "reg": [],
+   "quote": "Indefinite Quantity. (Deviation\n2026-O0038)"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 8,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "52.216-22"
+   ],
+   "reg": [],
+   "quote": null
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 9,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.222-2"
+   ],
+   "reg": [],
+   "quote": "52.222-2\n\nPayment for Overtime Premiums.\n(Deviation 2026-O0038)"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 9,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "52.222-2"
+   ],
+   "reg": [],
+   "quote": null
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 10,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.230-1"
+   ],
+   "reg": [],
+   "quote": "52.230-1\n\nCost Accounting Standards\nNotices and Certification.\n(Deviation 2026-O0038)"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 10,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "52.230-1"
+   ],
+   "reg": [],
+   "quote": null
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 11,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.233-2"
+   ],
+   "reg": [],
+   "quote": "52.233-2\n\nService of Protest. (Deviation\n2026-O0038)"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 11,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "52.233-2"
+   ],
+   "reg": [],
+   "quote": null
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 12,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.243-7"
+   ],
+   "reg": [],
+   "quote": "52.243-7\n\nNotification of Changes.\n(Deviation 2026-O0038)"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 12,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "52.243-7"
+   ],
+   "reg": [],
+   "quote": null
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 13,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.240-7997",
+    "252.204-7020"
+   ],
+   "reg": [
+    "252.204-7020"
+   ],
+   "quote": "252.240-7997\n\nNIST SP 800-171 DoD\nAssessment Requirements.\n(DEVIATION 2026-O0025)"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 13,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.240-7997",
+    "252.204-7020"
+   ],
+   "reg": [
+    "252.204-7020"
+   ],
+   "quote": "252.204-7020 NIST SP 800-171 DoD Assessment Requirements."
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 14,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.242-7997"
+   ],
+   "reg": [],
+   "quote": "252.242-7997\n\nMaterial Management and\nAccounting System.\n(DEVIATION 2026-O0050)"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 14,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "252.242-7997"
+   ],
+   "reg": [],
+   "quote": null
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 15,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "no",
+   "declared_raw": "no",
+   "any": "no",
+   "found_in": null,
+   "nums": [
+    "252.242-7998"
+   ],
+   "reg": [],
+   "quote": "252.242-7998\n\nContractor Business Systems.\n(DEVIATION 2026-O0050)"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 15,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "252.242-7998"
+   ],
+   "reg": [],
+   "quote": null
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 16,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "no",
+   "declared_raw": "no",
+   "any": "no",
+   "found_in": null,
+   "nums": [
+    "252.242-7999"
+   ],
+   "reg": [],
+   "quote": "252.242-7999\n\nAccounting System\nAdministration. (DEVIATION\n2026-O0050)"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 16,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "252.242-7999"
+   ],
+   "reg": [],
+   "quote": null
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 17,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.244-7998"
+   ],
+   "reg": [],
+   "quote": "252.244-7998\n\nContractor Purchasing System\nAdministration. (DEVIATION\n2026-O0015)"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 17,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "252.244-7998"
+   ],
+   "reg": [],
+   "quote": null
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 18,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "lenient",
+   "declared_raw": "lenient",
+   "any": "lenient",
+   "found_in": "MAPS",
+   "nums": [
+    "252.244-7999"
+   ],
+   "reg": [],
+   "quote": "252.244-7999\n\nSubcontracts for Commercial\nProducts or Commercial\nServices. (DEVIATION 2026-O0015)"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 18,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "252.244-7999"
+   ],
+   "reg": [],
+   "quote": null
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 19,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.246-7998"
+   ],
+   "reg": [],
+   "quote": "252.246-7998\n\nWarranty of Data. (DEVIATION\n2026-O0035)"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 19,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "252.246-7998"
+   ],
+   "reg": [],
+   "quote": null
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 20,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "lenient",
+   "declared_raw": "lenient",
+   "any": "lenient",
+   "found_in": "MAPS",
+   "nums": [
+    "252.227-7996"
+   ],
+   "reg": [],
+   "quote": "252.227-7996\n\nTechnical Data--Withholding of\nPayment. (DEVIATION 2026-O0036)"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 20,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "252.227-7996"
+   ],
+   "reg": [],
+   "quote": null
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 21,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "lenient",
+   "declared_raw": "lenient",
+   "any": "lenient",
+   "found_in": "MAPS",
+   "nums": [
+    "252.215-7996"
+   ],
+   "reg": [],
+   "quote": "Notification to Offerors-Postaward Debriefings.\n(DEVIATION 2026-O0048)"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 21,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "252.215-7996"
+   ],
+   "reg": [],
+   "quote": null
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 22,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.234-7998"
+   ],
+   "reg": [],
+   "quote": "Management System.\n(DEVIATION 2026-O0011)"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 22,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "252.234-7998"
+   ],
+   "reg": [],
+   "quote": null
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 23,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.237-7997"
+   ],
+   "reg": [],
+   "quote": "252.237-7997\n\nNotice of Special Standards of\nResponsibility. (DEVIATION\n2026-O0023)"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 23,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "252.237-7997"
+   ],
+   "reg": [],
+   "quote": null
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 24,
+   "field": "maps_quote",
+   "declared_source": "MAPS",
+   "declared": "lenient",
+   "declared_raw": "lenient",
+   "any": "lenient",
+   "found_in": "MAPS",
+   "nums": [
+    "252.239-7098"
+   ],
+   "reg": [],
+   "quote": "Prohibition on Contracting to\nMaintain or Establish a Computer\nNetwork Unless Such Network is\nDesigned to Block Access to\nCertain Websites Representation - (Deviation 2021O0003)"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "class_deviations_non_ecfr",
+   "index": 24,
+   "field": "ecfr_quote",
+   "declared_source": "ECFR",
+   "declared": "null",
+   "declared_raw": "null",
+   "any": "null",
+   "found_in": null,
+   "nums": [
+    "252.239-7098"
+   ],
+   "reg": [],
+   "quote": null
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 0,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "252.204-7012"
+   ],
+   "reg": [
+    "252.204-7012"
+   ],
+   "quote": "(e) Subcontracts. The Contractor shall insert the substance of this clause, including this paragraph (e), in all subcontracts and other contractual instruments, including subcontracts for the acquisition of commercial products or commercial services."
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 1,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "252.204-7018"
+   ],
+   "reg": [
+    "252.204-7018"
+   ],
+   "quote": "(e) Subcontracts. The Contractor shall insert the substance of this clause, including this paragraph (e), in all subcontracts and other contractual instruments, including subcontracts for the acquisition of commercial products or commercial services."
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 2,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.204-7020"
+   ],
+   "reg": [
+    "252.204-7020"
+   ],
+   "quote": "(g) Subcontracts. (1) The Contractor shall insert the substance of this clause, including this paragraph (g), in all subcontracts and other contractual instruments, including subcontracts for the acquisition of commercial products or commercial services (excluding commercially available off-the-shelf items)."
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 3,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.203-7002"
+   ],
+   "reg": [
+    "252.203-7002"
+   ],
+   "quote": "(b) The Contractor shall include the substance of this clause, including this paragraph (b), in all subcontracts."
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 4,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.247-7023"
+   ],
+   "reg": [
+    "252.247-7023"
+   ],
+   "quote": "(j) Subcontracts. In the award of subcontracts for the types of supplies described in paragraph (c)(2) of this clause, including subcontracts for commercial products, the Contractor shall flow down the requirements of this clause as follows:\n(1) The Contractor shall insert the substance of this clause, including this paragraph (j), in subcontracts that exceed the simplified acquisition threshold in part 2 of the Federal Acquisition Regulation.\n(2) The Contractor shall insert the substance of paragraphs (a) through (f) of this clause, and this paragraph (j), in subcontracts that are at or below the simplified acquisition threshold in part 2 of the Federal Acquisition Regulation."
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 5,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.225-7062"
+   ],
+   "reg": [
+    "252.225-7062"
+   ],
+   "quote": "(c) Subcontracts. The Contractor shall include the substance of this clause, including this paragraph (c), in subcontracts that exceed the simplified acquisition threshold, including subcontracts for commercial products and commercial services, that require large medium-speed diesel engines for new construction of auxiliary ships."
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 6,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.225-7063"
+   ],
+   "reg": [
+    "252.225-7063"
+   ],
+   "quote": "(b) Subcontracts. The Contractor shall insert the substance of this clause, including this paragraph (b), in subcontracts for the components described in paragraph (a)(1) of this clause that exceed the simplified acquisition threshold, including subcontracts for commercial products and commercial services."
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 7,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "DFARS",
+   "nums": [
+    "252.225-7064"
+   ],
+   "reg": [
+    "252.225-7064"
+   ],
+   "quote": "(c) Subcontracts. The Contractor shall insert the substance of this clause, including this paragraph (c), in subcontracts for star trackers that exceed the simplified acquisition threshold, including subcontracts for commercial products and commercial services."
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 8,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.227-1"
+   ],
+   "reg": [
+    "52.227-1"
+   ],
+   "quote": "(b) The Contractor shall include the substance of this clause, including this paragraph (b), in all subcontracts that are expected to exceed the simplified acquisition threshold, as defined in Federal Acquisition Regulation (FAR) 2.101 on the date of subcontract award. However, omission of this clause from any subcontract, including those at or below the simplified acquisition threshold, as defined in FAR 2.101 on the date of subcontract award, does not affect this authorization and consent."
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 9,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.244-6"
+   ],
+   "reg": [
+    "52.244-6"
+   ],
+   "quote": "(e)(1) Notwithstanding the requirements of the clauses in paragraphs (a), (b), (c), and (d) of this clause, the Contractor is not required to flow down any FAR clause, other than those in this paragraph (e)(1), in a subcontract for commercial products or commercial services."
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 10,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.219-8"
+   ],
+   "reg": [
+    "52.219-8"
+   ],
+   "quote": "(viii) 52.219-8, Utilization of Small Business Concerns (JAN 2025) (15 U.S.C. 637(d)(2) and (3)), in all subcontracts that offer further subcontracting opportunities. If the subcontract (except subcontracts to small business concerns) exceeds the applicable threshold specified in FAR 19.702(a) on the date of subcontract award, the subcontractor must include 52.219-8 in lower tier subcontracts that offer subcontracting opportunities."
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 11,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.222-40"
+   ],
+   "reg": [
+    "52.222-40"
+   ],
+   "quote": "(xiv) 52.222-40, Notification of Employee Rights Under the National Labor Relations Act (DEC 2010) (E.O. 13496). Flow down required in accordance with paragraph (f) of FAR clause 52.222-40."
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 12,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.232-40"
+   ],
+   "reg": [
+    "52.232-40"
+   ],
+   "quote": "(xxv) 52.232-40, Providing Accelerated Payments to Small Business Subcontractors (MAR 2023) (31 U.S.C. 3903 and 10 U.S.C. 3801). Flow down required in accordance with paragraph (c) of 52.232-40."
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 13,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.247-64"
+   ],
+   "reg": [
+    "52.247-64"
+   ],
+   "quote": "(xxvii) 52.247-64, Preference for Privately Owned U.S.-Flag Commercial Vessels (NOV 2021) (46 U.S.C. 55305 and 10 U.S.C. 2631). Flow down required in accordance with paragraph (d) of FAR clause 52.247-64."
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 14,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.204-21"
+   ],
+   "reg": [
+    "52.204-21"
+   ],
+   "quote": "(v) 52.204-21, Basic Safeguarding of Covered Contractor Information Systems (NOV 2021), other than subcontracts for commercially available off-the-shelf items, if flow down is required in accordance with paragraph (c) of FAR clause 52.204-21."
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 15,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.203-17"
+   ],
+   "reg": [
+    "52.203-17"
+   ],
+   "quote": "(ii) 52.203-17, Contractor Employee Whistleblower Rights (NOV 2023) (41 U.S.C. 4712)."
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 16,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.203-13"
+   ],
+   "reg": [
+    "52.203-13"
+   ],
+   "quote": "(i) 52.203-13, Contractor Code of Business Ethics and Conduct (NOV 2021) (41 U.S.C. 3509)."
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 17,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.204-23"
+   ],
+   "reg": [
+    "52.204-23"
+   ],
+   "quote": "(iv) 52.204-23, Prohibition on Contracting for Hardware, Software, and Services Developed or Provided by Kaspersky Lab Covered Entities (DEC 2023) (Section 1634 of Pub. L. 115-91)."
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 18,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.204-25"
+   ],
+   "reg": [
+    "52.204-25"
+   ],
+   "quote": "(v) 52.204-25, Prohibition on Contracting for Certain Telecommunications and Video Surveillance Services or Equipment. (NOV 2021) (Section 889(a)(1)(A) of Pub. L. 115-232)."
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 19,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.204-27"
+   ],
+   "reg": [
+    "52.204-27"
+   ],
+   "quote": "(vi) 52.204-27, Prohibition on a ByteDance Covered Application (JUN 2023) (Section 102 of Division R of Pub. L. 117-328)."
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 20,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.204-30"
+   ],
+   "reg": [
+    "52.204-30"
+   ],
+   "quote": "(vii)(A) 52.204-30, Federal Acquisition Supply Chain Security Act Orders\u00e2\u0080\u0094Prohibition. (DEC 2023) (Pub. L. 115-390, title II)."
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 21,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.222-50"
+   ],
+   "reg": [
+    "52.222-50"
+   ],
+   "quote": "(xvi) __ (A) 52.222-50, Combating Trafficking in Persons (OCT 2025) (22 U.S.C. chapter 78 and E.O. 13627)."
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 22,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.224-3"
+   ],
+   "reg": [
+    "52.224-3"
+   ],
+   "quote": "(xxii)(A) 52.224-3, Privacy Training (JAN 2017) (5 U.S.C. 552a)."
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 23,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.225-26"
+   ],
+   "reg": [
+    "52.225-26"
+   ],
+   "quote": "(xxiii) 52.225-26, Contractors Performing Private Security Functions Outside the United States (OCT 2016) (Section 862, as amended, of the National Defense Authorization Act for Fiscal Year 2008; 10 U.S.C. Subtitle A, Part V, Subpart G Note)."
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "flowdown_matrix",
+   "index": 24,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "FAR",
+   "nums": [
+    "52.240-1"
+   ],
+   "reg": [
+    "52.240-1"
+   ],
+   "quote": "(xxvi) 52.240-1, Prohibition on Unmanned Aircraft Systems Manufactured or Assembled by American Security Drone Act\u00e2\u0080\u0094Covered Foreign Entities (NOV 2024) (Sections 1821-1826, Pub. L. 118-31, 41 U.S.C. 3901 note prec.)."
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "silent_ibr_traps",
+   "index": 0,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "wrong_source",
+   "declared_raw": "wrong_source",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.204-7008"
+   ],
+   "reg": [
+    "252.204-7008"
+   ],
+   "quote": "252.204-7008\n\nCompliance with Safeguarding\nCovered Defense Information\nControls.\n\n2016-10"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "silent_ibr_traps",
+   "index": 1,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "strict",
+   "declared_raw": "strict",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.204-7012"
+   ],
+   "reg": [
+    "252.204-7012"
+   ],
+   "quote": "252.204-7012\n\nSafeguarding Covered Defense"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "silent_ibr_traps",
+   "index": 2,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "wrong_source",
+   "declared_raw": "wrong_source",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.204-7"
+   ],
+   "reg": [
+    "52.204-7"
+   ],
+   "quote": "52.204-7\n\nSystem for Award ManagementRegistration. (Deviation 2026O0038)"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "silent_ibr_traps",
+   "index": 3,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "wrong_source",
+   "declared_raw": "wrong_source",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.233-2"
+   ],
+   "reg": [
+    "52.233-2"
+   ],
+   "quote": "52.233-2\n\nService of Protest. (Deviation\n2026-O0038)"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "silent_ibr_traps",
+   "index": 4,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "wrong_source",
+   "declared_raw": "wrong_source",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.237-1"
+   ],
+   "reg": [
+    "52.237-1"
+   ],
+   "quote": "52.237-1\n\nSite Visit.\n\n1984-04"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "silent_ibr_traps",
+   "index": 5,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "wrong_source",
+   "declared_raw": "wrong_source",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.237-10"
+   ],
+   "reg": [
+    "52.237-10"
+   ],
+   "quote": "52.237-10\n\nIdentification of Uncompensated\nOvertime.\n\n2015-03"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "silent_ibr_traps",
+   "index": 6,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "wrong_source",
+   "declared_raw": "wrong_source",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.215-7013"
+   ],
+   "reg": [
+    "252.215-7013"
+   ],
+   "quote": "252.215-7013\n\nSupplies and Services Provided\nby Nontraditional Defense\nContractors.\n\n2023-01"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "silent_ibr_traps",
+   "index": 7,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "wrong_source",
+   "declared_raw": "wrong_source",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.204-7024"
+   ],
+   "reg": [
+    "252.204-7024"
+   ],
+   "quote": "252.204-7024\n\nNotice on the Use of the Supplier\nPerformance Risk System.\n\n2023-03"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "silent_ibr_traps",
+   "index": 8,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "wrong_source",
+   "declared_raw": "wrong_source",
+   "any": "lenient",
+   "found_in": "MAPS",
+   "nums": [
+    "252.239-7098"
+   ],
+   "reg": [
+    "252.239-7098"
+   ],
+   "quote": "Prohibition on Contracting to\nMaintain or Establish a Computer\nNetwork Unless Such Network is\nDesigned to Block Access to\nCertain Websites Representation - (Deviation 2021O0003)"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "silent_ibr_traps",
+   "index": 9,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "wrong_source",
+   "declared_raw": "wrong_source",
+   "any": "lenient",
+   "found_in": "MAPS",
+   "nums": [
+    "52.240-90"
+   ],
+   "reg": [
+    "52.240-90"
+   ],
+   "quote": "52.240-90\n\nSecurity Prohibitions and\nExclusions Representations and\nCertifications. (Deviation 2026-O0038)"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "silent_ibr_traps",
+   "index": 10,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "wrong_source",
+   "declared_raw": "wrong_source",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.209-7011"
+   ],
+   "reg": [
+    "252.209-7011"
+   ],
+   "quote": "252.209-7011\n\nRepresentation for Restriction on\nthe Use of Certain Institutions of\nHigher Education.\n\n2025-08"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "silent_ibr_traps",
+   "index": 11,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "wrong_source",
+   "declared_raw": "wrong_source",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.225-7973"
+   ],
+   "reg": [
+    "252.225-7973"
+   ],
+   "quote": "252.225-7973\n\nProhibition on the Procurement\nof Foreign-Made Unmanned\nAircraft Systems\u00e2\u0080\u0094\nRepresentation. (DEVIATION\n2024-O0014)"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "silent_ibr_traps",
+   "index": 12,
+   "field": "quote",
+   "declared_source": "FAR",
+   "declared": "wrong_source",
+   "declared_raw": "wrong_source",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "52.217-5"
+   ],
+   "reg": [
+    "52.217-5"
+   ],
+   "quote": "52.217-5\n\nEvaluation of Options. (Deviation\n2026-O0038)"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "silent_ibr_traps",
+   "index": 13,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "wrong_source",
+   "declared_raw": "wrong_source",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.227-7028"
+   ],
+   "reg": [
+    "252.227-7028"
+   ],
+   "quote": "252.227-7028\n\nTechnical Data or Computer\nSoftware Previously Delivered to\nthe Government.\n\n1995-06"
+  },
+  {
+   "run": "naive_k100_v2_run_3",
+   "category": "silent_ibr_traps",
+   "index": 14,
+   "field": "quote",
+   "declared_source": "DFARS",
+   "declared": "wrong_source",
+   "declared_raw": "wrong_source",
+   "any": "strict",
+   "found_in": "MAPS",
+   "nums": [
+    "252.219-7000"
+   ],
+   "reg": [
+    "252.219-7000"
+   ],
+   "quote": "252.219-7000\n\nAdvancing Small Business\nGrowth.\n\n2023-06"
+  }
+ ]
+}

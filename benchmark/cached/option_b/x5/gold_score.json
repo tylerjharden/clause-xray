@@ -1,0 +1,433 @@
+{
+ "gold_defects": 20,
+ "match_rule": "finding cites the defect clause number AND contains the planted marker value (or the first 60 chars of the planted snippet); conflicts whose explanation says there is no conflict are ignored; notes are ignored for the primary recall and reported separately as recall_incl_notes",
+ "precision_rule": "planted-anchored precision = findings citing any planted-defect clause number that match a planted defect / all findings citing a planted-defect clause number",
+ "arms": {
+  "full_context": {
+   "runs": [
+    {
+     "run": "planted_full_run_1",
+     "findings": 56,
+     "recall": 0.45,
+     "found": [
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F05",
+      "T01",
+      "T02",
+      "T03",
+      "T05"
+     ],
+     "found_only_in_notes": [
+      "V05"
+     ],
+     "recall_incl_notes": 0.5,
+     "recall_incl_notes_ci95": [
+      0.272,
+      0.728
+     ],
+     "recall_ci95": [
+      0.2306,
+      0.6847
+     ],
+     "by_type": {
+      "deviation_inconsistency": 0,
+      "edition_date_mismatch": 0,
+      "flowdown_omission": 5,
+      "threshold_contradiction": 4
+     },
+     "planted_anchored_findings": 18,
+     "planted_anchored_correct": 9,
+     "precision_planted_anchored": 0.5,
+     "precision_planted_anchored_ci95": [
+      0.2602,
+      0.7398
+     ],
+     "conflict_and_deviation_findings": 19,
+     "matched_findings_total": 9,
+     "categories_of_matches": [
+      "cross_clause_conflicts"
+     ]
+    },
+    {
+     "run": "planted_full_run_2",
+     "findings": 79,
+     "recall": 0.55,
+     "found": [
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F05",
+      "T01",
+      "T02",
+      "T03",
+      "T04",
+      "T05",
+      "V01"
+     ],
+     "found_only_in_notes": [
+      "D03"
+     ],
+     "recall_incl_notes": 0.6,
+     "recall_incl_notes_ci95": [
+      0.3605,
+      0.8088
+     ],
+     "recall_ci95": [
+      0.3153,
+      0.7694
+     ],
+     "by_type": {
+      "deviation_inconsistency": 1,
+      "edition_date_mismatch": 0,
+      "flowdown_omission": 5,
+      "threshold_contradiction": 5
+     },
+     "planted_anchored_findings": 32,
+     "planted_anchored_correct": 18,
+     "precision_planted_anchored": 0.5625,
+     "precision_planted_anchored_ci95": [
+      0.3766,
+      0.7364
+     ],
+     "conflict_and_deviation_findings": 34,
+     "matched_findings_total": 18,
+     "categories_of_matches": [
+      "class_deviations_non_ecfr",
+      "cross_clause_conflicts",
+      "flowdown_matrix"
+     ]
+    },
+    {
+     "run": "planted_full_run_3",
+     "findings": 56,
+     "recall": 0.4,
+     "found": [
+      "F01",
+      "F02",
+      "F03",
+      "F05",
+      "T01",
+      "T03",
+      "T04",
+      "T05"
+     ],
+     "found_only_in_notes": [],
+     "recall_incl_notes": 0.4,
+     "recall_incl_notes_ci95": [
+      0.1912,
+      0.6395
+     ],
+     "recall_ci95": [
+      0.1912,
+      0.6395
+     ],
+     "by_type": {
+      "deviation_inconsistency": 0,
+      "edition_date_mismatch": 0,
+      "flowdown_omission": 4,
+      "threshold_contradiction": 4
+     },
+     "planted_anchored_findings": 24,
+     "planted_anchored_correct": 9,
+     "precision_planted_anchored": 0.375,
+     "precision_planted_anchored_ci95": [
+      0.188,
+      0.5941
+     ],
+     "conflict_and_deviation_findings": 18,
+     "matched_findings_total": 9,
+     "categories_of_matches": [
+      "cross_clause_conflicts",
+      "silent_ibr_traps"
+     ]
+    }
+   ],
+   "mean_recall": 0.4667,
+   "pooled_recall": 0.4667,
+   "pooled_recall_ci95": [
+    0.3367,
+    0.6
+   ],
+   "union_recall": 0.55,
+   "union_ci95": [
+    0.3153,
+    0.7694
+   ],
+   "union": [
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F05",
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05",
+    "V01"
+   ],
+   "consensus_recall": 0.5,
+   "consensus_ci95": [
+    0.272,
+    0.728
+   ],
+   "consensus": [
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F05",
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05"
+   ],
+   "per_defect_hits": {
+    "D01": 0,
+    "D02": 0,
+    "D03": 0,
+    "D04": 0,
+    "D05": 0,
+    "F01": 3,
+    "F02": 3,
+    "F03": 3,
+    "F04": 2,
+    "F05": 3,
+    "T01": 3,
+    "T02": 2,
+    "T03": 3,
+    "T04": 2,
+    "T05": 3,
+    "V01": 1,
+    "V02": 0,
+    "V03": 0,
+    "V04": 0,
+    "V05": 0
+   },
+   "mean_recall_incl_notes": 0.5,
+   "union_recall_incl_notes": 0.65,
+   "mean_precision_planted_anchored": 0.4792
+  },
+  "fair_rag_v2": {
+   "runs": [
+    {
+     "run": "planted_fair_v2_run_1",
+     "findings": 59,
+     "recall": 0.4,
+     "found": [
+      "F01",
+      "F02",
+      "F04",
+      "F05",
+      "T01",
+      "T02",
+      "T03",
+      "T05"
+     ],
+     "found_only_in_notes": [
+      "V01",
+      "V03",
+      "V04",
+      "V05"
+     ],
+     "recall_incl_notes": 0.6,
+     "recall_incl_notes_ci95": [
+      0.3605,
+      0.8088
+     ],
+     "recall_ci95": [
+      0.1912,
+      0.6395
+     ],
+     "by_type": {
+      "deviation_inconsistency": 0,
+      "edition_date_mismatch": 0,
+      "flowdown_omission": 4,
+      "threshold_contradiction": 4
+     },
+     "planted_anchored_findings": 26,
+     "planted_anchored_correct": 10,
+     "precision_planted_anchored": 0.3846,
+     "precision_planted_anchored_ci95": [
+      0.2023,
+      0.5943
+     ],
+     "conflict_and_deviation_findings": 14,
+     "matched_findings_total": 10,
+     "categories_of_matches": [
+      "class_deviations_non_ecfr",
+      "cross_clause_conflicts",
+      "silent_ibr_traps"
+     ]
+    },
+    {
+     "run": "planted_fair_v2_run_2",
+     "findings": 81,
+     "recall": 0.45,
+     "found": [
+      "F01",
+      "F03",
+      "F04",
+      "F05",
+      "T01",
+      "T02",
+      "T03",
+      "T04",
+      "T05"
+     ],
+     "found_only_in_notes": [
+      "D03",
+      "V01",
+      "V02",
+      "V03",
+      "V04",
+      "V05"
+     ],
+     "recall_incl_notes": 0.75,
+     "recall_incl_notes_ci95": [
+      0.509,
+      0.9134
+     ],
+     "recall_ci95": [
+      0.2306,
+      0.6847
+     ],
+     "by_type": {
+      "deviation_inconsistency": 0,
+      "edition_date_mismatch": 0,
+      "flowdown_omission": 4,
+      "threshold_contradiction": 5
+     },
+     "planted_anchored_findings": 27,
+     "planted_anchored_correct": 9,
+     "precision_planted_anchored": 0.3333,
+     "precision_planted_anchored_ci95": [
+      0.1652,
+      0.5396
+     ],
+     "conflict_and_deviation_findings": 26,
+     "matched_findings_total": 9,
+     "categories_of_matches": [
+      "cross_clause_conflicts"
+     ]
+    },
+    {
+     "run": "planted_fair_v2_run_3",
+     "findings": 58,
+     "recall": 0.5,
+     "found": [
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F05",
+      "T01",
+      "T02",
+      "T03",
+      "T04",
+      "T05"
+     ],
+     "found_only_in_notes": [],
+     "recall_incl_notes": 0.5,
+     "recall_incl_notes_ci95": [
+      0.272,
+      0.728
+     ],
+     "recall_ci95": [
+      0.272,
+      0.728
+     ],
+     "by_type": {
+      "deviation_inconsistency": 0,
+      "edition_date_mismatch": 0,
+      "flowdown_omission": 5,
+      "threshold_contradiction": 5
+     },
+     "planted_anchored_findings": 31,
+     "planted_anchored_correct": 11,
+     "precision_planted_anchored": 0.3548,
+     "precision_planted_anchored_ci95": [
+      0.1923,
+      0.5463
+     ],
+     "conflict_and_deviation_findings": 19,
+     "matched_findings_total": 11,
+     "categories_of_matches": [
+      "cross_clause_conflicts",
+      "flowdown_matrix"
+     ]
+    }
+   ],
+   "mean_recall": 0.45,
+   "pooled_recall": 0.45,
+   "pooled_recall_ci95": [
+    0.3212,
+    0.5839
+   ],
+   "union_recall": 0.5,
+   "union_ci95": [
+    0.272,
+    0.728
+   ],
+   "union": [
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F05",
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05"
+   ],
+   "consensus_recall": 0.5,
+   "consensus_ci95": [
+    0.272,
+    0.728
+   ],
+   "consensus": [
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F05",
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05"
+   ],
+   "per_defect_hits": {
+    "D01": 0,
+    "D02": 0,
+    "D03": 0,
+    "D04": 0,
+    "D05": 0,
+    "F01": 3,
+    "F02": 2,
+    "F03": 2,
+    "F04": 3,
+    "F05": 3,
+    "T01": 3,
+    "T02": 3,
+    "T03": 3,
+    "T04": 2,
+    "T05": 3,
+    "V01": 0,
+    "V02": 0,
+    "V03": 0,
+    "V04": 0,
+    "V05": 0
+   },
+   "mean_recall_incl_notes": 0.6167,
+   "union_recall_incl_notes": 0.8,
+   "mean_precision_planted_anchored": 0.3576
+  }
+ }
+}

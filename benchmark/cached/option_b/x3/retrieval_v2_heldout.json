@@ -1,0 +1,2470 @@
+{
+ "v1_sections": 434,
+ "v1_reg_tokens": 380839,
+ "added_sections": 283,
+ "added_tokens": 149995,
+ "by_rule": {
+  "ucf_section_lm": {
+   "count": 5,
+   "tokens": 3318
+  },
+  "prescription_sibling": {
+   "count": 118,
+   "tokens": 34301
+  },
+  "supplement_mirror": {
+   "count": 23,
+   "tokens": 4705
+  },
+  "xref_hop1": {
+   "count": 137,
+   "tokens": 107671
+  }
+ },
+ "extra_budget": 150000,
+ "dropped_over_budget": 529,
+ "dropped_tokens": 325257,
+ "ucf_rule_fired": true,
+ "v2_sections": 717,
+ "v2_reg_tokens": 530834,
+ "v2_prompt_o200k_local_est": 593257,
+ "checks": {},
+ "added": {
+  "1.105-3": {
+   "rule": "supplement_mirror",
+   "from": [
+    "201.105-3"
+   ],
+   "tokens": 52,
+   "src": "FAR"
+  },
+  "3.103": {
+   "rule": "prescription_sibling",
+   "from": [
+    "3.103-1"
+   ],
+   "tokens": 6,
+   "src": "FAR"
+  },
+  "3.103-2": {
+   "rule": "prescription_sibling",
+   "from": [
+    "3.103-1"
+   ],
+   "tokens": 606,
+   "src": "FAR"
+  },
+  "3.104": {
+   "rule": "xref_hop1",
+   "from": [
+    "15.207",
+    "2.101",
+    "52.203-10"
+   ],
+   "tokens": 6,
+   "src": "FAR"
+  },
+  "3.104-8": {
+   "rule": "prescription_sibling",
+   "from": [
+    "3.104-9"
+   ],
+   "tokens": 280,
+   "src": "FAR"
+  },
+  "3.201": {
+   "rule": "prescription_sibling",
+   "from": [
+    "3.202"
+   ],
+   "tokens": 74,
+   "src": "FAR"
+  },
+  "3.203": {
+   "rule": "prescription_sibling",
+   "from": [
+    "3.202"
+   ],
+   "tokens": 97,
+   "src": "FAR"
+  },
+  "3.403": {
+   "rule": "prescription_sibling",
+   "from": [
+    "3.404"
+   ],
+   "tokens": 86,
+   "src": "FAR"
+  },
+  "3.405": {
+   "rule": "prescription_sibling",
+   "from": [
+    "3.404"
+   ],
+   "tokens": 256,
+   "src": "FAR"
+  },
+  "3.503": {
+   "rule": "prescription_sibling",
+   "from": [
+    "3.502-3"
+   ],
+   "tokens": 11,
+   "src": "FAR"
+  },
+  "3.503-1": {
+   "rule": "prescription_sibling",
+   "from": [
+    "3.503-2"
+   ],
+   "tokens": 139,
+   "src": "FAR"
+  },
+  "3.807": {
+   "rule": "prescription_sibling",
+   "from": [
+    "3.808"
+   ],
+   "tokens": 106,
+   "src": "FAR"
+  },
+  "3.900": {
+   "rule": "xref_hop1",
+   "from": [
+    "52.212-5",
+    "52.213-4",
+    "52.244-6"
+   ],
+   "tokens": 345,
+   "src": "FAR"
+  },
+  "3.909-2": {
+   "rule": "prescription_sibling",
+   "from": [
+    "3.909-3"
+   ],
+   "tokens": 159,
+   "src": "FAR"
+  },
+  "4.803": {
+   "rule": "xref_hop1",
+   "from": [
+    "15.208",
+    "4.1201"
+   ],
+   "tokens": 1323,
+   "src": "FAR"
+  },
+  "4.904": {
+   "rule": "xref_hop1",
+   "from": [
+    "52.204-3",
+    "52.212-3"
+   ],
+   "tokens": 98,
+   "src": "FAR"
+  },
+  "4.1007": {
+   "rule": "prescription_sibling",
+   "from": [
+    "4.1008"
+   ],
+   "tokens": 80,
+   "src": "FAR"
+  },
+  "4.1102": {
+   "rule": "xref_hop1",
+   "from": [
+    "4.1105",
+    "4.1201"
+   ],
+   "tokens": 1079,
+   "src": "FAR"
+  },
+  "4.1104": {
+   "rule": "prescription_sibling",
+   "from": [
+    "4.1105"
+   ],
+   "tokens": 119,
+   "src": "FAR"
+  },
+  "4.1402": {
+   "rule": "prescription_sibling",
+   "from": [
+    "4.1403"
+   ],
+   "tokens": 437,
+   "src": "FAR"
+  },
+  "4.1803": {
+   "rule": "prescription_sibling",
+   "from": [
+    "4.1804"
+   ],
+   "tokens": 126,
+   "src": "FAR"
+  },
+  "4.2003": {
+   "rule": "prescription_sibling",
+   "from": [
+    "4.2004"
+   ],
+   "tokens": 24,
+   "src": "FAR"
+  },
+  "4.2303": {
+   "rule": "xref_hop1",
+   "from": [
+    "39.101",
+    "4.2304",
+    "52.204-29"
+   ],
+   "tokens": 339,
+   "src": "FAR"
+  },
+  "6.303": {
+   "rule": "xref_hop1",
+   "from": [
+    "206.302-1",
+    "6.302-1"
+   ],
+   "tokens": 6,
+   "src": "FAR"
+  },
+  "7.107-6": {
+   "rule": "xref_hop1",
+   "from": [
+    "12.301",
+    "16.506"
+   ],
+   "tokens": 92,
+   "src": "FAR"
+  },
+  "9.104-5": {
+   "rule": "xref_hop1",
+   "from": [
+    "52.209-5",
+    "52.212-3"
+   ],
+   "tokens": 759,
+   "src": "FAR"
+  },
+  "9.104-6": {
+   "rule": "prescription_sibling",
+   "from": [
+    "9.104-7"
+   ],
+   "tokens": 952,
+   "src": "FAR"
+  },
+  "9.105": {
+   "rule": "prescription_sibling",
+   "from": [
+    "9.104-7"
+   ],
+   "tokens": 5,
+   "src": "FAR"
+  },
+  "9.108-2": {
+   "rule": "xref_hop1",
+   "from": [
+    "52.209-2",
+    "52.212-3"
+   ],
+   "tokens": 223,
+   "src": "FAR"
+  },
+  "9.108-4": {
+   "rule": "xref_hop1",
+   "from": [
+    "52.209-2",
+    "52.212-3"
+   ],
+   "tokens": 83,
+   "src": "FAR"
+  },
+  "9.109": {
+   "rule": "prescription_sibling",
+   "from": [
+    "9.108-5"
+   ],
+   "tokens": 25,
+   "src": "FAR"
+  },
+  "9.404": {
+   "rule": "xref_hop1",
+   "from": [
+    "4.2102",
+    "52.209-6"
+   ],
+   "tokens": 605,
+   "src": "FAR"
+  },
+  "9.405-2": {
+   "rule": "xref_hop1",
+   "from": [
+    "252.209-7004",
+    "52.209-6",
+    "52.213-4"
+   ],
+   "tokens": 788,
+   "src": "FAR"
+  },
+  "9.406": {
+   "rule": "xref_hop1",
+   "from": [
+    "2.101"
+   ],
+   "tokens": 7,
+   "src": "FAR"
+  },
+  "9.407": {
+   "rule": "xref_hop1",
+   "from": [
+    "2.101"
+   ],
+   "tokens": 5,
+   "src": "FAR"
+  },
+  "9.408": {
+   "rule": "prescription_sibling",
+   "from": [
+    "9.409"
+   ],
+   "tokens": 6,
+   "src": "FAR"
+  },
+  "11.203": {
+   "rule": "prescription_sibling",
+   "from": [
+    "11.204"
+   ],
+   "tokens": 51,
+   "src": "FAR"
+  },
+  "11.301": {
+   "rule": "prescription_sibling",
+   "from": [
+    "11.302"
+   ],
+   "tokens": 451,
+   "src": "FAR"
+  },
+  "11.403": {
+   "rule": "prescription_sibling",
+   "from": [
+    "11.404"
+   ],
+   "tokens": 505,
+   "src": "FAR"
+  },
+  "11.702": {
+   "rule": "prescription_sibling",
+   "from": [
+    "11.703"
+   ],
+   "tokens": 156,
+   "src": "FAR"
+  },
+  "12.300": {
+   "rule": "prescription_sibling",
+   "from": [
+    "12.301"
+   ],
+   "tokens": 61,
+   "src": "FAR"
+  },
+  "12.505": {
+   "rule": "xref_hop1",
+   "from": [
+    "252.225-7001",
+    "52.225-1",
+    "52.225-3"
+   ],
+   "tokens": 463,
+   "src": "FAR"
+  },
+  "13.106": {
+   "rule": "xref_hop1",
+   "from": [
+    "12.301"
+   ],
+   "tokens": 17,
+   "src": "FAR"
+  },
+  "13.403": {
+   "rule": "prescription_sibling",
+   "from": [
+    "13.404"
+   ],
+   "tokens": 180,
+   "src": "FAR"
+  },
+  "14.201-5": {
+   "rule": "prescription_sibling",
+   "from": [
+    "14.201-6"
+   ],
+   "tokens": 245,
+   "src": "FAR"
+  },
+  "14.201-7": {
+   "rule": "prescription_sibling",
+   "from": [
+    "14.201-6"
+   ],
+   "tokens": 857,
+   "src": "FAR"
+  },
+  "14.409": {
+   "rule": "xref_hop1",
+   "from": [
+    "14.304"
+   ],
+   "tokens": 7,
+   "src": "FAR"
+  },
+  "15.101": {
+   "rule": "ucf_section_lm",
+   "from": [],
+   "tokens": 113,
+   "src": "FAR"
+  },
+  "15.101-1": {
+   "rule": "ucf_section_lm",
+   "from": [],
+   "tokens": 193,
+   "src": "FAR"
+  },
+  "15.101-2": {
+   "rule": "ucf_section_lm",
+   "from": [],
+   "tokens": 800,
+   "src": "FAR"
+  },
+  "15.304": {
+   "rule": "ucf_section_lm",
+   "from": [],
+   "tokens": 1196,
+   "src": "FAR"
+  },
+  "15.305": {
+   "rule": "ucf_section_lm",
+   "from": [],
+   "tokens": 1016,
+   "src": "FAR"
+  },
+  "15.306": {
+   "rule": "xref_hop1",
+   "from": [
+    "22.1003-4",
+    "52.215-1"
+   ],
+   "tokens": 1799,
+   "src": "FAR"
+  },
+  "15.403": {
+   "rule": "xref_hop1",
+   "from": [
+    "27.202-5"
+   ],
+   "tokens": 11,
+   "src": "FAR"
+  },
+  "15.403-5": {
+   "rule": "xref_hop1",
+   "from": [
+    "15.403-3",
+    "15.408",
+    "2.101",
+    "52.215-20",
+    "52.215-21"
+   ],
+   "tokens": 363,
+   "src": "FAR"
+  },
+  "15.404-1": {
+   "rule": "xref_hop1",
+   "from": [
+    "15.403-3",
+    "215.403-1",
+    "252.215-7004",
+    "252.215-7008"
+   ],
+   "tokens": 3360,
+   "src": "FAR"
+  },
+  "16.104": {
+   "rule": "prescription_sibling",
+   "from": [
+    "16.105"
+   ],
+   "tokens": 719,
+   "src": "FAR"
+  },
+  "16.306": {
+   "rule": "prescription_sibling",
+   "from": [
+    "16.307"
+   ],
+   "tokens": 715,
+   "src": "FAR"
+  },
+  "16.504": {
+   "rule": "xref_hop1",
+   "from": [
+    "16.503",
+    "16.506"
+   ],
+   "tokens": 1664,
+   "src": "FAR"
+  },
+  "19.000": {
+   "rule": "xref_hop1",
+   "from": [
+    "19.301-2",
+    "19.309",
+    "52.204-8",
+    "52.212-3",
+    "52.219-28"
+   ],
+   "tokens": 528,
+   "src": "FAR"
+  },
+  "19.102": {
+   "rule": "xref_hop1",
+   "from": [
+    "19.309",
+    "2.101",
+    "4.1202"
+   ],
+   "tokens": 943,
+   "src": "FAR"
+  },
+  "19.308": {
+   "rule": "prescription_sibling",
+   "from": [
+    "19.309"
+   ],
+   "tokens": 2483,
+   "src": "FAR"
+  },
+  "19.702": {
+   "rule": "xref_hop1",
+   "from": [
+    "19.708",
+    "52.212-5",
+    "52.244-6"
+   ],
+   "tokens": 1274,
+   "src": "FAR"
+  },
+  "19.705-2": {
+   "rule": "xref_hop1",
+   "from": [
+    "19.301-2",
+    "19.708"
+   ],
+   "tokens": 757,
+   "src": "FAR"
+  },
+  "19.707": {
+   "rule": "prescription_sibling",
+   "from": [
+    "19.708"
+   ],
+   "tokens": 270,
+   "src": "FAR"
+  },
+  "22.602": {
+   "rule": "xref_hop1",
+   "from": [
+    "52.213-4",
+    "52.222-20"
+   ],
+   "tokens": 204,
+   "src": "FAR"
+  },
+  "22.604": {
+   "rule": "xref_hop1",
+   "from": [
+    "22.610"
+   ],
+   "tokens": 7,
+   "src": "FAR"
+  },
+  "22.1002-3": {
+   "rule": "xref_hop1",
+   "from": [
+    "22.1003-4",
+    "22.1006"
+   ],
+   "tokens": 332,
+   "src": "FAR"
+  },
+  "22.1005": {
+   "rule": "prescription_sibling",
+   "from": [
+    "22.1006"
+   ],
+   "tokens": 7,
+   "src": "FAR"
+  },
+  "22.1309": {
+   "rule": "prescription_sibling",
+   "from": [
+    "22.1310"
+   ],
+   "tokens": 140,
+   "src": "FAR"
+  },
+  "22.1503": {
+   "rule": "xref_hop1",
+   "from": [
+    "22.1504",
+    "22.1505",
+    "52.212-3"
+   ],
+   "tokens": 839,
+   "src": "FAR"
+  },
+  "22.1604": {
+   "rule": "prescription_sibling",
+   "from": [
+    "22.1605"
+   ],
+   "tokens": 208,
+   "src": "FAR"
+  },
+  "22.1702": {
+   "rule": "xref_hop1",
+   "from": [
+    "2.101",
+    "22.1705"
+   ],
+   "tokens": 1243,
+   "src": "FAR"
+  },
+  "22.1704": {
+   "rule": "prescription_sibling",
+   "from": [
+    "22.1705"
+   ],
+   "tokens": 809,
+   "src": "FAR"
+  },
+  "22.1802": {
+   "rule": "prescription_sibling",
+   "from": [
+    "22.1803"
+   ],
+   "tokens": 771,
+   "src": "FAR"
+  },
+  "23.108-3": {
+   "rule": "prescription_sibling",
+   "from": [
+    "23.109"
+   ],
+   "tokens": 170,
+   "src": "FAR"
+  },
+  "23.303": {
+   "rule": "prescription_sibling",
+   "from": [
+    "23.304"
+   ],
+   "tokens": 208,
+   "src": "FAR"
+  },
+  "25.101": {
+   "rule": "xref_hop1",
+   "from": [
+    "225.1101",
+    "25.1101",
+    "252.225-7001"
+   ],
+   "tokens": 883,
+   "src": "FAR"
+  },
+  "25.102": {
+   "rule": "xref_hop1",
+   "from": [
+    "25.1101"
+   ],
+   "tokens": 27,
+   "src": "FAR"
+  },
+  "25.105": {
+   "rule": "xref_hop1",
+   "from": [
+    "252.225-7000",
+    "252.225-7001",
+    "252.225-7035",
+    "52.212-3",
+    "52.225-1"
+   ],
+   "tokens": 161,
+   "src": "FAR"
+  },
+  "25.401": {
+   "rule": "xref_hop1",
+   "from": [
+    "225.1101",
+    "25.1101"
+   ],
+   "tokens": 1046,
+   "src": "FAR"
+  },
+  "25.703-2": {
+   "rule": "xref_hop1",
+   "from": [
+    "52.212-3",
+    "52.225-25"
+   ],
+   "tokens": 674,
+   "src": "FAR"
+  },
+  "25.1001": {
+   "rule": "xref_hop1",
+   "from": [
+    "12.301",
+    "15.209"
+   ],
+   "tokens": 475,
+   "src": "FAR"
+  },
+  "26.104": {
+   "rule": "supplement_mirror",
+   "from": [
+    "226.104"
+   ],
+   "tokens": 147,
+   "src": "FAR"
+  },
+  "26.303": {
+   "rule": "prescription_sibling",
+   "from": [
+    "26.304"
+   ],
+   "tokens": 40,
+   "src": "FAR"
+  },
+  "26.604": {
+   "rule": "prescription_sibling",
+   "from": [
+    "26.605"
+   ],
+   "tokens": 65,
+   "src": "FAR"
+  },
+  "27.202": {
+   "rule": "xref_hop1",
+   "from": [
+    "15.408"
+   ],
+   "tokens": 6,
+   "src": "FAR"
+  },
+  "27.202-4": {
+   "rule": "prescription_sibling",
+   "from": [
+    "27.202-5"
+   ],
+   "tokens": 54,
+   "src": "FAR"
+  },
+  "27.203": {
+   "rule": "prescription_sibling",
+   "from": [
+    "27.202-5"
+   ],
+   "tokens": 13,
+   "src": "FAR"
+  },
+  "29.401-2": {
+   "rule": "prescription_sibling",
+   "from": [
+    "29.401-3"
+   ],
+   "tokens": 75,
+   "src": "FAR"
+  },
+  "29.401-4": {
+   "rule": "prescription_sibling",
+   "from": [
+    "29.401-3"
+   ],
+   "tokens": 723,
+   "src": "FAR"
+  },
+  "31.205-6": {
+   "rule": "xref_hop1",
+   "from": [
+    "16.203-4",
+    "52.215-18",
+    "52.216-7"
+   ],
+   "tokens": 7823,
+   "src": "FAR"
+  },
+  "31.205-10": {
+   "rule": "xref_hop1",
+   "from": [
+    "15.408",
+    "52.215-16"
+   ],
+   "tokens": 282,
+   "src": "FAR"
+  },
+  "32.009-1": {
+   "rule": "prescription_sibling",
+   "from": [
+    "32.009-2"
+   ],
+   "tokens": 391,
+   "src": "FAR"
+  },
+  "32.110": {
+   "rule": "prescription_sibling",
+   "from": [
+    "32.111"
+   ],
+   "tokens": 269,
+   "src": "FAR"
+  },
+  "32.112": {
+   "rule": "prescription_sibling",
+   "from": [
+    "32.111"
+   ],
+   "tokens": 19,
+   "src": "FAR"
+  },
+  "32.610": {
+   "rule": "prescription_sibling",
+   "from": [
+    "32.611"
+   ],
+   "tokens": 58,
+   "src": "FAR"
+  },
+  "32.706-2": {
+   "rule": "prescription_sibling",
+   "from": [
+    "32.706-3"
+   ],
+   "tokens": 156,
+   "src": "FAR"
+  },
+  "32.803": {
+   "rule": "xref_hop1",
+   "from": [
+    "32.806",
+    "52.232-23"
+   ],
+   "tokens": 462,
+   "src": "FAR"
+  },
+  "32.805": {
+   "rule": "prescription_sibling",
+   "from": [
+    "32.806"
+   ],
+   "tokens": 1079,
+   "src": "FAR"
+  },
+  "32.907": {
+   "rule": "prescription_sibling",
+   "from": [
+    "32.908"
+   ],
+   "tokens": 757,
+   "src": "FAR"
+  },
+  "32.909": {
+   "rule": "prescription_sibling",
+   "from": [
+    "32.908"
+   ],
+   "tokens": 153,
+   "src": "FAR"
+  },
+  "32.1004": {
+   "rule": "xref_hop1",
+   "from": [
+    "32.1005",
+    "52.232-28"
+   ],
+   "tokens": 1466,
+   "src": "FAR"
+  },
+  "32.1006": {
+   "rule": "prescription_sibling",
+   "from": [
+    "32.1005"
+   ],
+   "tokens": 7,
+   "src": "FAR"
+  },
+  "32.1109": {
+   "rule": "prescription_sibling",
+   "from": [
+    "32.1110"
+   ],
+   "tokens": 79,
+   "src": "FAR"
+  },
+  "33.105": {
+   "rule": "prescription_sibling",
+   "from": [
+    "33.106"
+   ],
+   "tokens": 100,
+   "src": "FAR"
+  },
+  "33.214": {
+   "rule": "prescription_sibling",
+   "from": [
+    "33.215"
+   ],
+   "tokens": 554,
+   "src": "FAR"
+  },
+  "37.104": {
+   "rule": "xref_hop1",
+   "from": [
+    "19.708",
+    "2.101"
+   ],
+   "tokens": 646,
+   "src": "FAR"
+  },
+  "40.202": {
+   "rule": "xref_hop1",
+   "from": [
+    "39.101"
+   ],
+   "tokens": 27,
+   "src": "FAR"
+  },
+  "42.902": {
+   "rule": "prescription_sibling",
+   "from": [
+    "42.903"
+   ],
+   "tokens": 154,
+   "src": "FAR"
+  },
+  "42.1304": {
+   "rule": "prescription_sibling",
+   "from": [
+    "42.1305"
+   ],
+   "tokens": 269,
+   "src": "FAR"
+  },
+  "43.204": {
+   "rule": "prescription_sibling",
+   "from": [
+    "43.205"
+   ],
+   "tokens": 754,
+   "src": "FAR"
+  },
+  "44.203": {
+   "rule": "prescription_sibling",
+   "from": [
+    "44.204"
+   ],
+   "tokens": 382,
+   "src": "FAR"
+  },
+  "44.402": {
+   "rule": "prescription_sibling",
+   "from": [
+    "44.403"
+   ],
+   "tokens": 316,
+   "src": "FAR"
+  },
+  "45.106": {
+   "rule": "prescription_sibling",
+   "from": [
+    "45.107"
+   ],
+   "tokens": 107,
+   "src": "FAR"
+  },
+  "46.301": {
+   "rule": "prescription_sibling",
+   "from": [
+    "46.302"
+   ],
+   "tokens": 160,
+   "src": "FAR"
+  },
+  "46.303": {
+   "rule": "prescription_sibling",
+   "from": [
+    "46.302"
+   ],
+   "tokens": 58,
+   "src": "FAR"
+  },
+  "46.310": {
+   "rule": "prescription_sibling",
+   "from": [
+    "46.311"
+   ],
+   "tokens": 6,
+   "src": "FAR"
+  },
+  "46.312": {
+   "rule": "prescription_sibling",
+   "from": [
+    "46.311"
+   ],
+   "tokens": 125,
+   "src": "FAR"
+  },
+  "46.315": {
+   "rule": "prescription_sibling",
+   "from": [
+    "46.316"
+   ],
+   "tokens": 47,
+   "src": "FAR"
+  },
+  "47.208-1": {
+   "rule": "prescription_sibling",
+   "from": [
+    "47.208-2"
+   ],
+   "tokens": 146,
+   "src": "FAR"
+  },
+  "47.303": {
+   "rule": "xref_hop1",
+   "from": [
+    "2.101",
+    "47.305-3",
+    "47.305-4"
+   ],
+   "tokens": 59,
+   "src": "FAR"
+  },
+  "47.303-5": {
+   "rule": "prescription_sibling",
+   "from": [
+    "47.303-6"
+   ],
+   "tokens": 402,
+   "src": "FAR"
+  },
+  "47.404": {
+   "rule": "prescription_sibling",
+   "from": [
+    "47.405"
+   ],
+   "tokens": 197,
+   "src": "FAR"
+  },
+  "48.202": {
+   "rule": "prescription_sibling",
+   "from": [
+    "48.201"
+   ],
+   "tokens": 253,
+   "src": "FAR"
+  },
+  "49.501": {
+   "rule": "prescription_sibling",
+   "from": [
+    "49.502"
+   ],
+   "tokens": 109,
+   "src": "FAR"
+  },
+  "49.503": {
+   "rule": "prescription_sibling",
+   "from": [
+    "49.502"
+   ],
+   "tokens": 464,
+   "src": "FAR"
+  },
+  "52.106": {
+   "rule": "prescription_sibling",
+   "from": [
+    "52.107"
+   ],
+   "tokens": 6,
+   "src": "FAR"
+  },
+  "52.203-15": {
+   "rule": "xref_hop1",
+   "from": [
+    "52.212-5",
+    "52.244-6"
+   ],
+   "tokens": 184,
+   "src": "FAR"
+  },
+  "52.203-17": {
+   "rule": "xref_hop1",
+   "from": [
+    "52.212-5",
+    "52.213-4",
+    "52.244-6"
+   ],
+   "tokens": 182,
+   "src": "FAR"
+  },
+  "52.204-2": {
+   "rule": "xref_hop1",
+   "from": [
+    "52.204-16",
+    "52.204-18"
+   ],
+   "tokens": 816,
+   "src": "FAR"
+  },
+  "52.204-6": {
+   "rule": "xref_hop1",
+   "from": [
+    "4.1804",
+    "4.607"
+   ],
+   "tokens": 398,
+   "src": "FAR"
+  },
+  "52.204-21": {
+   "rule": "xref_hop1",
+   "from": [
+    "12.301",
+    "212.371",
+    "52.213-4",
+    "52.244-6"
+   ],
+   "tokens": 798,
+   "src": "FAR"
+  },
+  "52.204-28": {
+   "rule": "xref_hop1",
+   "from": [
+    "4.2306",
+    "52.212-5"
+   ],
+   "tokens": 1195,
+   "src": "FAR"
+  },
+  "52.207-6": {
+   "rule": "xref_hop1",
+   "from": [
+    "12.301",
+    "16.506"
+   ],
+   "tokens": 510,
+   "src": "FAR"
+  },
+  "52.209-10": {
+   "rule": "xref_hop1",
+   "from": [
+    "52.209-2",
+    "52.212-5",
+    "9.108-5"
+   ],
+   "tokens": 376,
+   "src": "FAR"
+  },
+  "52.209-12": {
+   "rule": "xref_hop1",
+   "from": [
+    "12.301",
+    "9.104-7"
+   ],
+   "tokens": 305,
+   "src": "FAR"
+  },
+  "52.212-4": {
+   "rule": "xref_hop1",
+   "from": [
+    "12.301",
+    "32.908",
+    "4.1201"
+   ],
+   "tokens": 7485,
+   "src": "FAR"
+  },
+  "52.214-31": {
+   "rule": "xref_hop1",
+   "from": [
+    "14.201-6",
+    "14.304",
+    "52.214-7"
+   ],
+   "tokens": 445,
+   "src": "FAR"
+  },
+  "52.215-5": {
+   "rule": "xref_hop1",
+   "from": [
+    "15.209",
+    "52.215-1"
+   ],
+   "tokens": 347,
+   "src": "FAR"
+  },
+  "52.216-2": {
+   "rule": "xref_hop1",
+   "from": [
+    "16.203-4",
+    "216.203-4"
+   ],
+   "tokens": 677,
+   "src": "FAR"
+  },
+  "52.216-3": {
+   "rule": "xref_hop1",
+   "from": [
+    "16.203-4",
+    "216.203-4"
+   ],
+   "tokens": 794,
+   "src": "FAR"
+  },
+  "52.216-4": {
+   "rule": "xref_hop1",
+   "from": [
+    "16.203-4",
+    "216.203-4"
+   ],
+   "tokens": 824,
+   "src": "FAR"
+  },
+  "52.219-16": {
+   "rule": "xref_hop1",
+   "from": [
+    "19.708",
+    "52.212-5"
+   ],
+   "tokens": 628,
+   "src": "FAR"
+  },
+  "52.222-3": {
+   "rule": "xref_hop1",
+   "from": [
+    "52.212-5",
+    "52.213-4"
+   ],
+   "tokens": 397,
+   "src": "FAR"
+  },
+  "52.222-21": {
+   "rule": "xref_hop1",
+   "from": [
+    "52.212-5",
+    "52.213-4",
+    "52.244-6"
+   ],
+   "tokens": 396,
+   "src": "FAR"
+  },
+  "52.222-22": {
+   "rule": "xref_hop1",
+   "from": [
+    "4.1202",
+    "52.204-8"
+   ],
+   "tokens": 153,
+   "src": "FAR"
+  },
+  "52.222-25": {
+   "rule": "xref_hop1",
+   "from": [
+    "4.1202",
+    "52.204-8"
+   ],
+   "tokens": 164,
+   "src": "FAR"
+  },
+  "52.222-26": {
+   "rule": "xref_hop1",
+   "from": [
+    "52.204-8",
+    "52.212-5",
+    "52.213-4",
+    "52.244-6"
+   ],
+   "tokens": 1910,
+   "src": "FAR"
+  },
+  "52.222-41": {
+   "rule": "xref_hop1",
+   "from": [
+    "22.1006",
+    "52.212-5",
+    "52.213-4"
+   ],
+   "tokens": 4501,
+   "src": "FAR"
+  },
+  "52.222-42": {
+   "rule": "xref_hop1",
+   "from": [
+    "22.1006",
+    "52.212-5"
+   ],
+   "tokens": 186,
+   "src": "FAR"
+  },
+  "52.222-43": {
+   "rule": "xref_hop1",
+   "from": [
+    "22.1006",
+    "52.212-5"
+   ],
+   "tokens": 853,
+   "src": "FAR"
+  },
+  "52.222-44": {
+   "rule": "xref_hop1",
+   "from": [
+    "22.1006",
+    "52.212-5"
+   ],
+   "tokens": 571,
+   "src": "FAR"
+  },
+  "52.222-51": {
+   "rule": "xref_hop1",
+   "from": [
+    "22.1006",
+    "52.212-5",
+    "52.222-48"
+   ],
+   "tokens": 549,
+   "src": "FAR"
+  },
+  "52.222-53": {
+   "rule": "xref_hop1",
+   "from": [
+    "22.1006",
+    "52.212-5",
+    "52.222-52"
+   ],
+   "tokens": 744,
+   "src": "FAR"
+  },
+  "52.222-55": {
+   "rule": "xref_hop1",
+   "from": [
+    "52.212-5",
+    "52.213-4",
+    "52.244-6"
+   ],
+   "tokens": 2541,
+   "src": "FAR"
+  },
+  "52.222-56": {
+   "rule": "xref_hop1",
+   "from": [
+    "12.301",
+    "22.1705"
+   ],
+   "tokens": 437,
+   "src": "FAR"
+  },
+  "52.222-62": {
+   "rule": "xref_hop1",
+   "from": [
+    "52.212-5",
+    "52.213-4",
+    "52.244-6"
+   ],
+   "tokens": 3311,
+   "src": "FAR"
+  },
+  "52.223-11": {
+   "rule": "xref_hop1",
+   "from": [
+    "23.109",
+    "52.212-5",
+    "52.213-4"
+   ],
+   "tokens": 569,
+   "src": "FAR"
+  },
+  "52.223-12": {
+   "rule": "xref_hop1",
+   "from": [
+    "23.109",
+    "52.212-5",
+    "52.213-4"
+   ],
+   "tokens": 563,
+   "src": "FAR"
+  },
+  "52.223-20": {
+   "rule": "xref_hop1",
+   "from": [
+    "23.109",
+    "52.212-5",
+    "52.213-4"
+   ],
+   "tokens": 410,
+   "src": "FAR"
+  },
+  "52.223-21": {
+   "rule": "xref_hop1",
+   "from": [
+    "23.109",
+    "52.212-5",
+    "52.213-4"
+   ],
+   "tokens": 421,
+   "src": "FAR"
+  },
+  "52.223-22": {
+   "rule": "xref_hop1",
+   "from": [
+    "4.1202",
+    "52.204-8"
+   ],
+   "tokens": 395,
+   "src": "FAR"
+  },
+  "52.223-23": {
+   "rule": "xref_hop1",
+   "from": [
+    "23.109",
+    "42.302",
+    "52.212-5",
+    "52.213-4"
+   ],
+   "tokens": 1005,
+   "src": "FAR"
+  },
+  "52.224-3": {
+   "rule": "xref_hop1",
+   "from": [
+    "52.212-5",
+    "52.244-6"
+   ],
+   "tokens": 760,
+   "src": "FAR"
+  },
+  "52.225-8": {
+   "rule": "xref_hop1",
+   "from": [
+    "225.1101",
+    "25.1101"
+   ],
+   "tokens": 1043,
+   "src": "FAR"
+  },
+  "52.225-17": {
+   "rule": "xref_hop1",
+   "from": [
+    "14.201-6",
+    "25.1103",
+    "52.215-1"
+   ],
+   "tokens": 179,
+   "src": "FAR"
+  },
+  "52.225-26": {
+   "rule": "xref_hop1",
+   "from": [
+    "52.212-5",
+    "52.244-6"
+   ],
+   "tokens": 1373,
+   "src": "FAR"
+  },
+  "52.226-6": {
+   "rule": "xref_hop1",
+   "from": [
+    "52.212-5",
+    "52.213-4"
+   ],
+   "tokens": 571,
+   "src": "FAR"
+  },
+  "52.227-16": {
+   "rule": "xref_hop1",
+   "from": [
+    "27.409",
+    "52.227-15"
+   ],
+   "tokens": 330,
+   "src": "FAR"
+  },
+  "52.229-11": {
+   "rule": "xref_hop1",
+   "from": [
+    "12.301",
+    "229.402-70"
+   ],
+   "tokens": 932,
+   "src": "FAR"
+  },
+  "52.229-12": {
+   "rule": "xref_hop1",
+   "from": [
+    "229.402-70",
+    "52.212-5"
+   ],
+   "tokens": 1034,
+   "src": "FAR"
+  },
+  "52.232-5": {
+   "rule": "xref_hop1",
+   "from": [
+    "252.232-7003",
+    "32.111"
+   ],
+   "tokens": 1578,
+   "src": "FAR"
+  },
+  "52.232-10": {
+   "rule": "xref_hop1",
+   "from": [
+    "252.232-7003",
+    "32.111",
+    "32.908"
+   ],
+   "tokens": 592,
+   "src": "FAR"
+  },
+  "52.232-34": {
+   "rule": "xref_hop1",
+   "from": [
+    "32.1110",
+    "52.212-5",
+    "52.213-4",
+    "52.232-25"
+   ],
+   "tokens": 1644,
+   "src": "FAR"
+  },
+  "52.232-36": {
+   "rule": "xref_hop1",
+   "from": [
+    "32.1110",
+    "52.212-5"
+   ],
+   "tokens": 717,
+   "src": "FAR"
+  },
+  "52.232-38": {
+   "rule": "xref_hop1",
+   "from": [
+    "32.1110",
+    "52.232-25"
+   ],
+   "tokens": 360,
+   "src": "FAR"
+  },
+  "52.240-1": {
+   "rule": "xref_hop1",
+   "from": [
+    "52.212-5",
+    "52.213-4",
+    "52.244-6"
+   ],
+   "tokens": 717,
+   "src": "FAR"
+  },
+  "52.247-29": {
+   "rule": "xref_hop1",
+   "from": [
+    "2.101",
+    "52.213-4"
+   ],
+   "tokens": 1001,
+   "src": "FAR"
+  },
+  "52.247-61": {
+   "rule": "xref_hop1",
+   "from": [
+    "47.305-16",
+    "47.305-5"
+   ],
+   "tokens": 266,
+   "src": "FAR"
+  },
+  "52.247-64": {
+   "rule": "xref_hop1",
+   "from": [
+    "52.212-5",
+    "52.213-4",
+    "52.244-6"
+   ],
+   "tokens": 1588,
+   "src": "FAR"
+  },
+  "52.247-69": {
+   "rule": "xref_hop1",
+   "from": [
+    "47.405",
+    "52.212-5",
+    "52.213-4"
+   ],
+   "tokens": 639,
+   "src": "FAR"
+  },
+  "52.248-2": {
+   "rule": "xref_hop1",
+   "from": [
+    "2.101",
+    "48.201"
+   ],
+   "tokens": 771,
+   "src": "FAR"
+  },
+  "201.109": {
+   "rule": "supplement_mirror",
+   "from": [
+    "1.109"
+   ],
+   "tokens": 283,
+   "src": "DFARS"
+  },
+  "203.171-3": {
+   "rule": "prescription_sibling",
+   "from": [
+    "203.171-4"
+   ],
+   "tokens": 260,
+   "src": "DFARS"
+  },
+  "203.570-2": {
+   "rule": "prescription_sibling",
+   "from": [
+    "203.570-3"
+   ],
+   "tokens": 184,
+   "src": "DFARS"
+  },
+  "203.1004": {
+   "rule": "supplement_mirror",
+   "from": [
+    "3.1004"
+   ],
+   "tokens": 424,
+   "src": "DFARS"
+  },
+  "204.404": {
+   "rule": "prescription_sibling",
+   "from": [
+    "204.404-70"
+   ],
+   "tokens": 6,
+   "src": "DFARS"
+  },
+  "204.2101": {
+   "rule": "supplement_mirror",
+   "from": [
+    "4.2101"
+   ],
+   "tokens": 187,
+   "src": "DFARS"
+  },
+  "204.2102": {
+   "rule": "supplement_mirror",
+   "from": [
+    "4.2102"
+   ],
+   "tokens": 121,
+   "src": "DFARS"
+  },
+  "204.2104": {
+   "rule": "xref_hop1",
+   "from": [
+    "204.2103",
+    "252.204-7018"
+   ],
+   "tokens": 119,
+   "src": "DFARS"
+  },
+  "204.7402": {
+   "rule": "prescription_sibling",
+   "from": [
+    "204.7403"
+   ],
+   "tokens": 239,
+   "src": "DFARS"
+  },
+  "209.104": {
+   "rule": "supplement_mirror",
+   "from": [
+    "9.104"
+   ],
+   "tokens": 5,
+   "src": "DFARS"
+  },
+  "209.104-4": {
+   "rule": "prescription_sibling",
+   "from": [
+    "209.104-70"
+   ],
+   "tokens": 80,
+   "src": "DFARS"
+  },
+  "209.105": {
+   "rule": "prescription_sibling",
+   "from": [
+    "209.104-70"
+   ],
+   "tokens": 5,
+   "src": "DFARS"
+  },
+  "209.407-3": {
+   "rule": "prescription_sibling",
+   "from": [
+    "209.409"
+   ],
+   "tokens": 87,
+   "src": "DFARS"
+  },
+  "211.201": {
+   "rule": "supplement_mirror",
+   "from": [
+    "11.201"
+   ],
+   "tokens": 61,
+   "src": "DFARS"
+  },
+  "211.274-4": {
+   "rule": "prescription_sibling",
+   "from": [
+    "211.274-5"
+   ],
+   "tokens": 127,
+   "src": "DFARS"
+  },
+  "211.275": {
+   "rule": "prescription_sibling",
+   "from": [
+    "211.274-5"
+   ],
+   "tokens": 31,
+   "src": "DFARS"
+  },
+  "214.201-6": {
+   "rule": "supplement_mirror",
+   "from": [
+    "14.201-6"
+   ],
+   "tokens": 97,
+   "src": "DFARS"
+  },
+  "215.209": {
+   "rule": "supplement_mirror",
+   "from": [
+    "15.209"
+   ],
+   "tokens": 69,
+   "src": "DFARS"
+  },
+  "215.403-3": {
+   "rule": "supplement_mirror",
+   "from": [
+    "15.403-3"
+   ],
+   "tokens": 424,
+   "src": "DFARS"
+  },
+  "215.406-2": {
+   "rule": "supplement_mirror",
+   "from": [
+    "15.406-2"
+   ],
+   "tokens": 52,
+   "src": "DFARS"
+  },
+  "215.407-5": {
+   "rule": "prescription_sibling",
+   "from": [
+    "215.408"
+   ],
+   "tokens": 1434,
+   "src": "DFARS"
+  },
+  "216.203": {
+   "rule": "prescription_sibling",
+   "from": [
+    "216.203-4"
+   ],
+   "tokens": 11,
+   "src": "DFARS"
+  },
+  "216.506": {
+   "rule": "supplement_mirror",
+   "from": [
+    "16.506"
+   ],
+   "tokens": 10,
+   "src": "DFARS"
+  },
+  "217.208": {
+   "rule": "supplement_mirror",
+   "from": [
+    "17.208"
+   ],
+   "tokens": 121,
+   "src": "DFARS"
+  },
+  "219.301-2": {
+   "rule": "supplement_mirror",
+   "from": [
+    "19.301-2"
+   ],
+   "tokens": 60,
+   "src": "DFARS"
+  },
+  "219.301-3": {
+   "rule": "supplement_mirror",
+   "from": [
+    "19.301-3"
+   ],
+   "tokens": 62,
+   "src": "DFARS"
+  },
+  "222.1310": {
+   "rule": "supplement_mirror",
+   "from": [
+    "22.1310"
+   ],
+   "tokens": 121,
+   "src": "DFARS"
+  },
+  "223.302": {
+   "rule": "prescription_sibling",
+   "from": [
+    "223.304"
+   ],
+   "tokens": 78,
+   "src": "DFARS"
+  },
+  "225.103": {
+   "rule": "xref_hop1",
+   "from": [
+    "225.1101",
+    "252.225-7001"
+   ],
+   "tokens": 851,
+   "src": "DFARS"
+  },
+  "225.771-4": {
+   "rule": "prescription_sibling",
+   "from": [
+    "225.771-5"
+   ],
+   "tokens": 92,
+   "src": "DFARS"
+  },
+  "225.772": {
+   "rule": "prescription_sibling",
+   "from": [
+    "225.771-5"
+   ],
+   "tokens": 14,
+   "src": "DFARS"
+  },
+  "225.870-4": {
+   "rule": "xref_hop1",
+   "from": [
+    "215.403-1",
+    "215.408",
+    "252.215-7008"
+   ],
+   "tokens": 985,
+   "src": "DFARS"
+  },
+  "225.872": {
+   "rule": "xref_hop1",
+   "from": [
+    "252.225-7002"
+   ],
+   "tokens": 10,
+   "src": "DFARS"
+  },
+  "225.1100": {
+   "rule": "prescription_sibling",
+   "from": [
+    "225.1101"
+   ],
+   "tokens": 87,
+   "src": "DFARS"
+  },
+  "225.7002-2": {
+   "rule": "xref_hop1",
+   "from": [
+    "225.7002-3",
+    "252.225-7012"
+   ],
+   "tokens": 1143,
+   "src": "DFARS"
+  },
+  "225.7003": {
+   "rule": "prescription_sibling",
+   "from": [
+    "225.7002-3"
+   ],
+   "tokens": 11,
+   "src": "DFARS"
+  },
+  "225.7011-2": {
+   "rule": "prescription_sibling",
+   "from": [
+    "225.7011-3"
+   ],
+   "tokens": 123,
+   "src": "DFARS"
+  },
+  "225.7012": {
+   "rule": "prescription_sibling",
+   "from": [
+    "225.7011-3"
+   ],
+   "tokens": 11,
+   "src": "DFARS"
+  },
+  "225.7018-4": {
+   "rule": "xref_hop1",
+   "from": [
+    "225.7018-5",
+    "252.225-7052"
+   ],
+   "tokens": 523,
+   "src": "DFARS"
+  },
+  "225.7019": {
+   "rule": "prescription_sibling",
+   "from": [
+    "225.7018-5"
+   ],
+   "tokens": 39,
+   "src": "DFARS"
+  },
+  "225.7021": {
+   "rule": "prescription_sibling",
+   "from": [
+    "225.7020-5"
+   ],
+   "tokens": 51,
+   "src": "DFARS"
+  },
+  "225.7102-3": {
+   "rule": "xref_hop1",
+   "from": [
+    "252.225-7025"
+   ],
+   "tokens": 38,
+   "src": "DFARS"
+  },
+  "225.7901-3": {
+   "rule": "prescription_sibling",
+   "from": [
+    "225.7901-4"
+   ],
+   "tokens": 77,
+   "src": "DFARS"
+  },
+  "225.7902": {
+   "rule": "prescription_sibling",
+   "from": [
+    "225.7901-4"
+   ],
+   "tokens": 72,
+   "src": "DFARS"
+  },
+  "226.103": {
+   "rule": "prescription_sibling",
+   "from": [
+    "226.104"
+   ],
+   "tokens": 42,
+   "src": "DFARS"
+  },
+  "226.7202": {
+   "rule": "prescription_sibling",
+   "from": [
+    "226.7203"
+   ],
+   "tokens": 398,
+   "src": "DFARS"
+  },
+  "227.7103": {
+   "rule": "prescription_sibling",
+   "from": [
+    "227.7102-4"
+   ],
+   "tokens": 16,
+   "src": "DFARS"
+  },
+  "227.7103-2": {
+   "rule": "prescription_sibling",
+   "from": [
+    "227.7103-3"
+   ],
+   "tokens": 506,
+   "src": "DFARS"
+  },
+  "227.7103-4": {
+   "rule": "prescription_sibling",
+   "from": [
+    "227.7103-3"
+   ],
+   "tokens": 545,
+   "src": "DFARS"
+  },
+  "227.7103-5": {
+   "rule": "prescription_sibling",
+   "from": [
+    "227.7103-6"
+   ],
+   "tokens": 1969,
+   "src": "DFARS"
+  },
+  "227.7103-7": {
+   "rule": "xref_hop1",
+   "from": [
+    "252.227-7013",
+    "252.227-7014",
+    "252.227-7019",
+    "252.227-7025"
+   ],
+   "tokens": 1474,
+   "src": "DFARS"
+  },
+  "227.7103-9": {
+   "rule": "prescription_sibling",
+   "from": [
+    "227.7103-8"
+   ],
+   "tokens": 391,
+   "src": "DFARS"
+  },
+  "227.7103-13": {
+   "rule": "xref_hop1",
+   "from": [
+    "227.7102-3",
+    "227.7103-15",
+    "227.7203-15"
+   ],
+   "tokens": 1651,
+   "src": "DFARS"
+  },
+  "227.7104": {
+   "rule": "xref_hop1",
+   "from": [
+    "227.7203-6"
+   ],
+   "tokens": 35,
+   "src": "DFARS"
+  },
+  "227.7104-3": {
+   "rule": "prescription_sibling",
+   "from": [
+    "227.7104-4"
+   ],
+   "tokens": 289,
+   "src": "DFARS"
+  },
+  "227.7105": {
+   "rule": "xref_hop1",
+   "from": [
+    "227.7103-6"
+   ],
+   "tokens": 12,
+   "src": "DFARS"
+  },
+  "227.7203-2": {
+   "rule": "prescription_sibling",
+   "from": [
+    "227.7203-3"
+   ],
+   "tokens": 1075,
+   "src": "DFARS"
+  },
+  "227.7203-4": {
+   "rule": "prescription_sibling",
+   "from": [
+    "227.7203-3"
+   ],
+   "tokens": 338,
+   "src": "DFARS"
+  },
+  "227.7203-5": {
+   "rule": "prescription_sibling",
+   "from": [
+    "227.7203-6"
+   ],
+   "tokens": 1483,
+   "src": "DFARS"
+  },
+  "227.7203-8": {
+   "rule": "prescription_sibling",
+   "from": [
+    "227.7203-6"
+   ],
+   "tokens": 384,
+   "src": "DFARS"
+  },
+  "229.402": {
+   "rule": "xref_hop1",
+   "from": [
+    "52.204-10"
+   ],
+   "tokens": 6,
+   "src": "DFARS"
+  },
+  "231.100": {
+   "rule": "prescription_sibling",
+   "from": [
+    "231.100-70"
+   ],
+   "tokens": 8,
+   "src": "DFARS"
+  },
+  "232.611": {
+   "rule": "supplement_mirror",
+   "from": [
+    "32.611"
+   ],
+   "tokens": 202,
+   "src": "DFARS"
+  },
+  "232.1004": {
+   "rule": "prescription_sibling",
+   "from": [
+    "232.1005-70"
+   ],
+   "tokens": 474,
+   "src": "DFARS"
+  },
+  "232.7003": {
+   "rule": "prescription_sibling",
+   "from": [
+    "232.7004"
+   ],
+   "tokens": 258,
+   "src": "DFARS"
+  },
+  "232.7101": {
+   "rule": "prescription_sibling",
+   "from": [
+    "232.7102"
+   ],
+   "tokens": 280,
+   "src": "DFARS"
+  },
+  "233.215": {
+   "rule": "supplement_mirror",
+   "from": [
+    "33.215"
+   ],
+   "tokens": 171,
+   "src": "DFARS"
+  },
+  "239.101": {
+   "rule": "supplement_mirror",
+   "from": [
+    "39.101"
+   ],
+   "tokens": 244,
+   "src": "DFARS"
+  },
+  "239.7306": {
+   "rule": "xref_hop1",
+   "from": [
+    "212.301",
+    "225.772-5",
+    "252.239-7018"
+   ],
+   "tokens": 236,
+   "src": "DFARS"
+  },
+  "242.202": {
+   "rule": "supplement_mirror",
+   "from": [
+    "42.202"
+   ],
+   "tokens": 751,
+   "src": "DFARS"
+  },
+  "242.302": {
+   "rule": "supplement_mirror",
+   "from": [
+    "42.302"
+   ],
+   "tokens": 1035,
+   "src": "DFARS"
+  },
+  "243.205": {
+   "rule": "prescription_sibling",
+   "from": [
+    "243.205-70"
+   ],
+   "tokens": 6,
+   "src": "DFARS"
+  },
+  "243.205-72": {
+   "rule": "prescription_sibling",
+   "from": [
+    "243.205-71"
+   ],
+   "tokens": 112,
+   "src": "DFARS"
+  },
+  "244.402": {
+   "rule": "prescription_sibling",
+   "from": [
+    "244.403"
+   ],
+   "tokens": 248,
+   "src": "DFARS"
+  },
+  "245.105": {
+   "rule": "prescription_sibling",
+   "from": [
+    "245.107"
+   ],
+   "tokens": 802,
+   "src": "DFARS"
+  },
+  "245.201": {
+   "rule": "supplement_mirror",
+   "from": [
+    "45.201"
+   ],
+   "tokens": 6,
+   "src": "DFARS"
+  },
+  "247.573": {
+   "rule": "prescription_sibling",
+   "from": [
+    "247.574"
+   ],
+   "tokens": 411,
+   "src": "DFARS"
+  },
+  "252.204-7009": {
+   "rule": "xref_hop1",
+   "from": [
+    "204.7304",
+    "212.301",
+    "252.204-7012"
+   ],
+   "tokens": 1015,
+   "src": "DFARS"
+  },
+  "252.204-7014": {
+   "rule": "xref_hop1",
+   "from": [
+    "204.7403",
+    "212.301",
+    "227.7103-6",
+    "227.7203-6",
+    "252.204-7015"
+   ],
+   "tokens": 849,
+   "src": "DFARS"
+  },
+  "252.211-7008": {
+   "rule": "xref_hop1",
+   "from": [
+    "211.274-5",
+    "212.301"
+   ],
+   "tokens": 492,
+   "src": "DFARS"
+  },
+  "252.215-7003": {
+   "rule": "xref_hop1",
+   "from": [
+    "212.301",
+    "215.408"
+   ],
+   "tokens": 333,
+   "src": "DFARS"
+  },
+  "252.215-7010": {
+   "rule": "xref_hop1",
+   "from": [
+    "212.301",
+    "215.408",
+    "252.215-7008"
+   ],
+   "tokens": 4201,
+   "src": "DFARS"
+  },
+  "252.225-7006": {
+   "rule": "xref_hop1",
+   "from": [
+    "212.301",
+    "225.7002-3"
+   ],
+   "tokens": 213,
+   "src": "DFARS"
+  },
+  "252.225-7015": {
+   "rule": "xref_hop1",
+   "from": [
+    "212.301",
+    "225.7002-3"
+   ],
+   "tokens": 107,
+   "src": "DFARS"
+  },
+  "252.225-7024": {
+   "rule": "xref_hop1",
+   "from": [
+    "212.301",
+    "225.1101"
+   ],
+   "tokens": 168,
+   "src": "DFARS"
+  },
+  "252.225-7026": {
+   "rule": "xref_hop1",
+   "from": [
+    "212.301",
+    "225.1101"
+   ],
+   "tokens": 146,
+   "src": "DFARS"
+  },
+  "252.225-7051": {
+   "rule": "xref_hop1",
+   "from": [
+    "212.301",
+    "225.772-5",
+    "252.225-7049"
+   ],
+   "tokens": 769,
+   "src": "DFARS"
+  },
+  "252.227-7040": {
+   "rule": "xref_hop1",
+   "from": [
+    "212.301",
+    "227.7104-4"
+   ],
+   "tokens": 476,
+   "src": "DFARS"
+  },
+  "252.227-7041": {
+   "rule": "xref_hop1",
+   "from": [
+    "212.301",
+    "227.7104-4"
+   ],
+   "tokens": 774,
+   "src": "DFARS"
+  },
+  "252.229-7003": {
+   "rule": "xref_hop1",
+   "from": [
+    "229.402-70",
+    "252.229-7012"
+   ],
+   "tokens": 610,
+   "src": "DFARS"
+  },
+  "252.229-7005": {
+   "rule": "xref_hop1",
+   "from": [
+    "229.402-70",
+    "252.229-7013"
+   ],
+   "tokens": 450,
+   "src": "DFARS"
+  },
+  "252.229-7014": {
+   "rule": "xref_hop1",
+   "from": [
+    "212.301",
+    "229.402-70"
+   ],
+   "tokens": 238,
+   "src": "DFARS"
+  },
+  "252.232-7014": {
+   "rule": "xref_hop1",
+   "from": [
+    "212.301"
+   ],
+   "tokens": 9,
+   "src": "DFARS"
+  },
+  "252.239-7010": {
+   "rule": "xref_hop1",
+   "from": [
+    "212.301",
+    "252.204-7012"
+   ],
+   "tokens": 1670,
+   "src": "DFARS"
+  },
+  "252.247-7025": {
+   "rule": "xref_hop1",
+   "from": [
+    "212.301",
+    "247.574"
+   ],
+   "tokens": 283,
+   "src": "DFARS"
+  },
+  "252.247-7026": {
+   "rule": "xref_hop1",
+   "from": [
+    "212.301",
+    "247.574"
+   ],
+   "tokens": 631,
+   "src": "DFARS"
+  },
+  "252.247-7027": {
+   "rule": "xref_hop1",
+   "from": [
+    "212.301",
+    "247.574"
+   ],
+   "tokens": 627,
+   "src": "DFARS"
+  },
+  "252.270-7000": {
+   "rule": "xref_hop1",
+   "from": [
+    "212.301",
+    "212.371"
+   ],
+   "tokens": 140,
+   "src": "DFARS"
+  },
+  "252.270-7001": {
+   "rule": "xref_hop1",
+   "from": [
+    "212.301",
+    "212.371"
+   ],
+   "tokens": 214,
+   "src": "DFARS"
+  },
+  "252.270-7002": {
+   "rule": "xref_hop1",
+   "from": [
+    "212.301",
+    "212.371"
+   ],
+   "tokens": 432,
+   "src": "DFARS"
+  }
+ }
+}

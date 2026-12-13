@@ -1,0 +1,19 @@
+# Cloudflare Worker for the Clause X-Ray demo: static export in web/out plus POST /api/analyze.
+# Deploy with scripts/deploy-worker.sh. Credentials come from the environment
+# (CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID); nothing secret lives in this file.
+name = "clause-xray"
+main = "_worker-src/worker.ts"
+compatibility_date = "2025-09-01"
+tsconfig = "web/tsconfig.json"
+workers_dev = false
+routes = [{ pattern = "clause-xray.tylerjharden.dev", custom_domain = true }]
+
+[assets]
+directory = "web/out"
+binding = "ASSETS"
+
+[alias]
+"next/server" = "./_worker-src/next-server-shim.ts"
+
+[observability]
+enabled = true

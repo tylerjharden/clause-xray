@@ -4,6 +4,7 @@ import { useState } from "react";
 
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { OptionBView } from "@/components/option-b-view";
 import { formatRatio, formatTokens } from "@/lib/format";
 import type {
   LiveArm,
@@ -313,6 +314,7 @@ export function BenchmarkView({ live }: { live: LiveBenchmark }) {
         title={naiveList.conflicts.length + " conflicts in the " + armLabel(naive) + " run"}
         items={naiveList.conflicts}
       />
+      {live.option_b ? <OptionBView data={live.option_b} /> : null}
     </section>
   );
 }

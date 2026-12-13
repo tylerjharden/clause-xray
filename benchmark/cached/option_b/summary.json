@@ -1,0 +1,1528 @@
+{
+ "schema": 1,
+ "x1": {
+  "arms": [
+   {
+    "label": "Full Context (n=3)",
+    "quotes": 227,
+    "null": 6,
+    "null_rate": 0.0264,
+    "declared_strict": 0.8824,
+    "declared_lenient": 0.9005,
+    "any_strict": 0.9593,
+    "any_lenient": 0.9864,
+    "after_strict": 0.9955,
+    "after_lenient": 1.0,
+    "declared_nonstrict": 26,
+    "unplaceable": 9
+   },
+   {
+    "label": "Fair RAG (n=3)",
+    "quotes": 248,
+    "null": 0,
+    "null_rate": 0.0,
+    "declared_strict": 0.9677,
+    "declared_lenient": 0.9758,
+    "any_strict": 0.9879,
+    "any_lenient": 0.996,
+    "after_strict": 1.0,
+    "after_lenient": 1.0,
+    "declared_nonstrict": 8,
+    "unplaceable": 3
+   },
+   {
+    "label": "Original Full Context (legacy n=1)",
+    "quotes": 155,
+    "null": 4,
+    "null_rate": 0.0258,
+    "declared_strict": 0.6954,
+    "declared_lenient": 0.8609,
+    "any_strict": 0.7152,
+    "any_lenient": 0.8808,
+    "after_strict": null,
+    "after_lenient": null
+   },
+   {
+    "label": "Naive BM25 k=20 (legacy n=1)",
+    "quotes": 57,
+    "null": 11,
+    "null_rate": 0.193,
+    "declared_strict": 1.0,
+    "declared_lenient": 1.0,
+    "any_strict": 1.0,
+    "any_lenient": 1.0,
+    "after_strict": null,
+    "after_lenient": null
+   },
+   {
+    "label": "Naive BM25 k=100 (legacy n=1)",
+    "quotes": 63,
+    "null": 2,
+    "null_rate": 0.0317,
+    "declared_strict": 0.9836,
+    "declared_lenient": 0.9836,
+    "any_strict": 0.9836,
+    "any_lenient": 0.9836,
+    "after_strict": null,
+    "after_lenient": null
+   }
+  ],
+  "repair": {
+   "targets": 12,
+   "calls": 14,
+   "prompt_tokens": 36026,
+   "completion_tokens": 14903,
+   "reasoning_tokens": 14335,
+   "max_context_tokens": 4911,
+   "strict": 11,
+   "null": 0,
+   "not_strict": 1
+  }
+ },
+ "x2": {
+  "arms": [
+   {
+    "id": "full_context",
+    "label": "Full Context",
+    "n": 3,
+    "mean": {
+     "prompt_tokens": 2214239,
+     "reasoning_tokens": 36143.3333,
+     "completion_tokens": 45368.6667,
+     "latency_s": 760.2533,
+     "true_conflicts": 3,
+     "notes": 9.3333,
+     "class_deviations": 16.3333,
+     "flowdowns": 22,
+     "silent_ibr": 15,
+     "findings": 56.3333,
+     "clause_verification_rate": 1.0
+    },
+    "runs": [
+     {
+      "prompt_tokens": 2214239,
+      "reasoning_tokens": 33951,
+      "completion_tokens": 42831,
+      "true_conflicts": 5,
+      "notes": 8,
+      "class_deviations": 16,
+      "flowdowns": 16,
+      "silent_ibr": 15,
+      "findings": 52,
+      "clause_verification_rate": 1.0
+     },
+     {
+      "prompt_tokens": 2214239,
+      "reasoning_tokens": 38536,
+      "completion_tokens": 47485,
+      "true_conflicts": 1,
+      "notes": 10,
+      "class_deviations": 18,
+      "flowdowns": 20,
+      "silent_ibr": 15,
+      "findings": 54,
+      "clause_verification_rate": 1.0
+     },
+     {
+      "prompt_tokens": 2214239,
+      "reasoning_tokens": 35943,
+      "completion_tokens": 45790,
+      "true_conflicts": 3,
+      "notes": 10,
+      "class_deviations": 15,
+      "flowdowns": 30,
+      "silent_ibr": 15,
+      "findings": 63,
+      "clause_verification_rate": 1.0
+     }
+    ],
+    "quotes": {
+     "quotes": 227,
+     "null": 6,
+     "null_rate": 0.0264,
+     "declared_strict": 0.8824,
+     "declared_lenient": 0.9005,
+     "any_strict": 0.9593,
+     "any_lenient": 0.9864
+    }
+   },
+   {
+    "id": "fair_rag",
+    "label": "Fair RAG",
+    "n": 3,
+    "mean": {
+     "prompt_tokens": 523660,
+     "reasoning_tokens": 41378.3333,
+     "completion_tokens": 50770.6667,
+     "latency_s": 677.24,
+     "true_conflicts": 7,
+     "notes": 8,
+     "class_deviations": 14,
+     "flowdowns": 26.6667,
+     "silent_ibr": 14,
+     "findings": 61.6667,
+     "clause_verification_rate": 1.0
+    },
+    "runs": [
+     {
+      "prompt_tokens": 523660,
+      "reasoning_tokens": 42680,
+      "completion_tokens": 52334,
+      "true_conflicts": 8,
+      "notes": 8,
+      "class_deviations": 12,
+      "flowdowns": 30,
+      "silent_ibr": 15,
+      "findings": 65,
+      "clause_verification_rate": 1.0
+     },
+     {
+      "prompt_tokens": 523660,
+      "reasoning_tokens": 46321,
+      "completion_tokens": 52557,
+      "true_conflicts": 5,
+      "notes": 6,
+      "class_deviations": 9,
+      "flowdowns": 20,
+      "silent_ibr": 12,
+      "findings": 46,
+      "clause_verification_rate": 1.0
+     },
+     {
+      "prompt_tokens": 523660,
+      "reasoning_tokens": 35134,
+      "completion_tokens": 47421,
+      "true_conflicts": 8,
+      "notes": 10,
+      "class_deviations": 21,
+      "flowdowns": 30,
+      "silent_ibr": 15,
+      "findings": 74,
+      "clause_verification_rate": 1.0
+     }
+    ],
+    "quotes": {
+     "quotes": 248,
+     "null": 0,
+     "null_rate": 0.0,
+     "declared_strict": 0.9677,
+     "declared_lenient": 0.9758,
+     "any_strict": 0.9879,
+     "any_lenient": 0.996
+    }
+   },
+   {
+    "id": "naive_bm25_k20_v2",
+    "label": "Naive BM25 k=20",
+    "n": 3,
+    "mean": {
+     "prompt_tokens": 23602,
+     "reasoning_tokens": 20534.6667,
+     "completion_tokens": 26056,
+     "latency_s": 200.73,
+     "true_conflicts": 1,
+     "notes": 7.3333,
+     "class_deviations": 5.6667,
+     "flowdowns": 15.3333,
+     "silent_ibr": 6.3333,
+     "findings": 28.3333,
+     "clause_verification_rate": 1.0
+    },
+    "runs": [
+     {
+      "prompt_tokens": 23602,
+      "reasoning_tokens": 25013,
+      "completion_tokens": 30538,
+      "true_conflicts": 1,
+      "notes": 6,
+      "class_deviations": 7,
+      "flowdowns": 11,
+      "silent_ibr": 10,
+      "findings": 29,
+      "clause_verification_rate": 1.0
+     },
+     {
+      "prompt_tokens": 23602,
+      "reasoning_tokens": 19762,
+      "completion_tokens": 25416,
+      "true_conflicts": 2,
+      "notes": 8,
+      "class_deviations": 7,
+      "flowdowns": 11,
+      "silent_ibr": 3,
+      "findings": 23,
+      "clause_verification_rate": 1.0
+     },
+     {
+      "prompt_tokens": 23602,
+      "reasoning_tokens": 16829,
+      "completion_tokens": 22214,
+      "true_conflicts": 0,
+      "notes": 8,
+      "class_deviations": 3,
+      "flowdowns": 24,
+      "silent_ibr": 6,
+      "findings": 33,
+      "clause_verification_rate": 1.0
+     }
+    ],
+    "quotes": {
+     "quotes": 105,
+     "null": 16,
+     "null_rate": 0.1524,
+     "declared_strict": 0.9326,
+     "declared_lenient": 1.0,
+     "any_strict": 0.9551,
+     "any_lenient": 1.0
+    }
+   },
+   {
+    "id": "naive_bm25_k100_v2",
+    "label": "Naive BM25 k=100",
+    "n": 3,
+    "mean": {
+     "prompt_tokens": 84139,
+     "reasoning_tokens": 24841,
+     "completion_tokens": 32896.6667,
+     "latency_s": 329.5667,
+     "true_conflicts": 1.3333,
+     "notes": 7.6667,
+     "class_deviations": 13.6667,
+     "flowdowns": 21.3333,
+     "silent_ibr": 14,
+     "findings": 50.3333,
+     "clause_verification_rate": 1.0
+    },
+    "runs": [
+     {
+      "prompt_tokens": 84139,
+      "reasoning_tokens": 22939,
+      "completion_tokens": 28151,
+      "true_conflicts": 0,
+      "notes": 4,
+      "class_deviations": 6,
+      "flowdowns": 17,
+      "silent_ibr": 13,
+      "findings": 36,
+      "clause_verification_rate": 1.0
+     },
+     {
+      "prompt_tokens": 84139,
+      "reasoning_tokens": 23694,
+      "completion_tokens": 32109,
+      "true_conflicts": 2,
+      "notes": 9,
+      "class_deviations": 10,
+      "flowdowns": 22,
+      "silent_ibr": 14,
+      "findings": 48,
+      "clause_verification_rate": 1.0
+     },
+     {
+      "prompt_tokens": 84139,
+      "reasoning_tokens": 27890,
+      "completion_tokens": 38430,
+      "true_conflicts": 2,
+      "notes": 10,
+      "class_deviations": 25,
+      "flowdowns": 25,
+      "silent_ibr": 15,
+      "findings": 67,
+      "clause_verification_rate": 1.0
+     }
+    ],
+    "quotes": {
+     "quotes": 196,
+     "null": 29,
+     "null_rate": 0.148,
+     "declared_strict": 0.8144,
+     "declared_lenient": 0.8862,
+     "any_strict": 0.9162,
+     "any_lenient": 0.982
+    }
+   }
+  ],
+  "overlap": {
+   "by_clause_number": {
+    "full_context__vs__fair_rag": {
+     "jaccard_union": 0.3534,
+     "jaccard_consensus": 0.4559,
+     "recall_a_consensus_in_b_union": 0.6364,
+     "recall_b_consensus_in_a_union": 0.7727
+    },
+    "full_context__vs__naive_bm25_k20_v2": {
+     "jaccard_union": 0.1538,
+     "jaccard_consensus": 0.1471,
+     "recall_a_consensus_in_b_union": 0.2909,
+     "recall_b_consensus_in_a_union": 0.4783
+    },
+    "full_context__vs__naive_bm25_k100_v2": {
+     "jaccard_union": 0.2857,
+     "jaccard_consensus": 0.2466,
+     "recall_a_consensus_in_b_union": 0.5273,
+     "recall_b_consensus_in_a_union": 0.6667
+    },
+    "fair_rag__vs__naive_bm25_k20_v2": {
+     "jaccard_union": 0.2273,
+     "jaccard_consensus": 0.1552,
+     "recall_a_consensus_in_b_union": 0.3409,
+     "recall_b_consensus_in_a_union": 0.6087
+    },
+    "fair_rag__vs__naive_bm25_k100_v2": {
+     "jaccard_union": 0.2667,
+     "jaccard_consensus": 0.25,
+     "recall_a_consensus_in_b_union": 0.5909,
+     "recall_b_consensus_in_a_union": 0.6667
+    },
+    "naive_bm25_k20_v2__vs__naive_bm25_k100_v2": {
+     "jaccard_union": 0.3263,
+     "jaccard_consensus": 0.2826,
+     "recall_a_consensus_in_b_union": 0.8696,
+     "recall_b_consensus_in_a_union": 0.5
+    },
+    "full_context__stability": {
+     "mean_pairwise_jaccard": 0.4302
+    },
+    "fair_rag__stability": {
+     "mean_pairwise_jaccard": 0.3825
+    },
+    "naive_bm25_k20_v2__stability": {
+     "mean_pairwise_jaccard": 0.4006
+    },
+    "naive_bm25_k100_v2__stability": {
+     "mean_pairwise_jaccard": 0.3806
+    }
+   },
+   "by_finding_class": {
+    "full_context__vs__fair_rag": {
+     "jaccard_union": 0.5455,
+     "jaccard_consensus": 0.4894,
+     "recall_a_consensus_in_b_union": 0.8333,
+     "recall_b_consensus_in_a_union": 0.8529
+    },
+    "full_context__vs__naive_bm25_k20_v2": {
+     "jaccard_union": 0.3729,
+     "jaccard_consensus": 0.3902,
+     "recall_a_consensus_in_b_union": 0.5278,
+     "recall_b_consensus_in_a_union": 0.8571
+    },
+    "full_context__vs__naive_bm25_k100_v2": {
+     "jaccard_union": 0.5147,
+     "jaccard_consensus": 0.5476,
+     "recall_a_consensus_in_b_union": 0.8056,
+     "recall_b_consensus_in_a_union": 0.8276
+    },
+    "fair_rag__vs__naive_bm25_k20_v2": {
+     "jaccard_union": 0.28,
+     "jaccard_consensus": 0.25,
+     "recall_a_consensus_in_b_union": 0.3235,
+     "recall_b_consensus_in_a_union": 0.8571
+    },
+    "fair_rag__vs__naive_bm25_k100_v2": {
+     "jaccard_union": 0.439,
+     "jaccard_consensus": 0.3125,
+     "recall_a_consensus_in_b_union": 0.6765,
+     "recall_b_consensus_in_a_union": 0.8276
+    },
+    "naive_bm25_k20_v2__vs__naive_bm25_k100_v2": {
+     "jaccard_union": 0.4286,
+     "jaccard_consensus": 0.5152,
+     "recall_a_consensus_in_b_union": 1.0,
+     "recall_b_consensus_in_a_union": 0.6897
+    },
+    "full_context__stability": {
+     "mean_pairwise_jaccard": 0.5305
+    },
+    "fair_rag__stability": {
+     "mean_pairwise_jaccard": 0.392
+    },
+    "naive_bm25_k20_v2__stability": {
+     "mean_pairwise_jaccard": 0.4943
+    },
+    "naive_bm25_k100_v2__stability": {
+     "mean_pairwise_jaccard": 0.472
+    }
+   }
+  },
+  "legacy": [
+   {
+    "label": "Original Full Context",
+    "n": 1,
+    "mean": {
+     "prompt_tokens": 2214150,
+     "reasoning_tokens": 1736,
+     "completion_tokens": 22832,
+     "latency_s": 322.49,
+     "true_conflicts": 9,
+     "notes": 1,
+     "class_deviations": 35,
+     "flowdowns": 52,
+     "silent_ibr": 15,
+     "findings": 111,
+     "clause_verification_rate": 0.9804
+    },
+    "runs": [
+     {
+      "prompt_tokens": 2214150,
+      "reasoning_tokens": 1736,
+      "completion_tokens": 22832,
+      "true_conflicts": 9,
+      "notes": 1,
+      "class_deviations": 35,
+      "flowdowns": 52,
+      "silent_ibr": 15,
+      "findings": 111,
+      "clause_verification_rate": 0.9804
+     }
+    ],
+    "quotes": {
+     "quotes": 155,
+     "null": 4,
+     "null_rate": 0.0258,
+     "declared_strict": 0.6954,
+     "declared_lenient": 0.8609,
+     "any_strict": 0.7152,
+     "any_lenient": 0.8808
+    }
+   },
+   {
+    "label": "Naive BM25 k=20",
+    "n": 1,
+    "mean": {
+     "prompt_tokens": 23506,
+     "reasoning_tokens": 22647,
+     "completion_tokens": 29073,
+     "latency_s": 419.49,
+     "true_conflicts": 2,
+     "notes": 0,
+     "class_deviations": 12,
+     "flowdowns": 19,
+     "silent_ibr": 10,
+     "findings": 43,
+     "clause_verification_rate": 1.0
+    },
+    "runs": [
+     {
+      "prompt_tokens": 23506,
+      "reasoning_tokens": 22647,
+      "completion_tokens": 29073,
+      "true_conflicts": 2,
+      "notes": 0,
+      "class_deviations": 12,
+      "flowdowns": 19,
+      "silent_ibr": 10,
+      "findings": 43,
+      "clause_verification_rate": 1.0
+     }
+    ],
+    "quotes": {
+     "quotes": 57,
+     "null": 11,
+     "null_rate": 0.193,
+     "declared_strict": 1.0,
+     "declared_lenient": 1.0,
+     "any_strict": 1.0,
+     "any_lenient": 1.0
+    }
+   },
+   {
+    "label": "Naive BM25 k=100",
+    "n": 1,
+    "mean": {
+     "prompt_tokens": 96565,
+     "reasoning_tokens": 33704,
+     "completion_tokens": 42208,
+     "latency_s": 479.75,
+     "true_conflicts": 3,
+     "notes": 0,
+     "class_deviations": 13,
+     "flowdowns": 19,
+     "silent_ibr": 12,
+     "findings": 47,
+     "clause_verification_rate": 1.0
+    },
+    "runs": [
+     {
+      "prompt_tokens": 96565,
+      "reasoning_tokens": 33704,
+      "completion_tokens": 42208,
+      "true_conflicts": 3,
+      "notes": 0,
+      "class_deviations": 13,
+      "flowdowns": 19,
+      "silent_ibr": 12,
+      "findings": 47,
+      "clause_verification_rate": 1.0
+     }
+    ],
+    "quotes": {
+     "quotes": 63,
+     "null": 2,
+     "null_rate": 0.0317,
+     "declared_strict": 0.9836,
+     "declared_lenient": 0.9836,
+     "any_strict": 0.9836,
+     "any_lenient": 0.9836
+    }
+   }
+  ]
+ },
+ "x3": {
+  "solicitation": "W912CH-25-R-0097",
+  "manifest": {
+   "SPE4AX25R0015_RFP": {
+    "title": "DLA Aviation SPE4AX-25-R-0015 Air Force GEN IV IPV, RFP dated 21 April 2025",
+    "opportunity_url": "https://sam.gov/opp/e6bd5c2d469b415f896f559a21c9e329/view",
+    "download_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/6eb1a83b2aa14c1b9844065ed3550849/download",
+    "pdf_sha256": "4d88d1c4fffc3be9c5504c95c735b50694bc97e88757cca0931de6445ed73fa3",
+    "txt_sha256": "7cafee1f9165fd887c7fac906cf9e5176976ca7af6e2371f4ce11a1eb548c8d6",
+    "extraction": "pdftotext (poppler) default mode",
+    "chars": 452966,
+    "o200k_tokens": 103704,
+    "distinct_clause_numbers_52_252": 221,
+    "far_52": 139,
+    "dfars_252": 82,
+    "clause_numbers_resolving_to_ecfr_2026_12_10_section": 189,
+    "distinct_numeric_refs_any": 260,
+    "numeric_refs_resolving": 212,
+    "section_L": true,
+    "section_M": true,
+    "class_deviation_mentions": 6
+   },
+   "W912CH25R0097_Solicitation": {
+    "title": "Army ACC W912CH-25-R-0097 DD Auxiliary Power Units, solicitation posted 2025-11-05",
+    "opportunity_url": "https://sam.gov/opp/56af2e1a354a44228db1e5c8daf9575a/view",
+    "download_url": "https://sam.gov/api/prod/opps/v3/opportunities/resources/files/7f0a06168fb34dee85f6ec465edb15eb/download",
+    "pdf_sha256": "cb4c95c34df31af70723fa899c3d66f6c3efe9ecfe93610dae2d11b5042425ab",
+    "txt_sha256": "c87c7610db09916722ff1e53b24c902fde97ca70425bc1e7404c283e34a63524",
+    "extraction": "pdftotext (poppler) default mode",
+    "chars": 263610,
+    "o200k_tokens": 61598,
+    "distinct_clause_numbers_52_252": 222,
+    "far_52": 149,
+    "dfars_252": 73,
+    "clause_numbers_resolving_to_ecfr_2026_12_10_section": 219,
+    "distinct_numeric_refs_any": 260,
+    "numeric_refs_resolving": 249,
+    "section_L": true,
+    "section_M": true,
+    "class_deviation_mentions": 23
+   },
+   "selected_primary": "W912CH25R0097_Solicitation",
+   "alternate": "SPE4AX25R0015_RFP",
+   "selection_reason": "W912CH-25-R-0097: 219/222 cited 52/252 clause numbers resolve to an eCFR 2026-12-10 section, 23 DEVIATION mentions, Sections L and M present, posted 2025-11-05 (more recent, lower pretraining-exposure risk). SPE4AX25R0015 is size-matched to MAPS (103.7K tokens) but uses zero-padded numbers (e.g. 52.212-04), so 32 of 221 do not resolve without normalization."
+  },
+  "retrieval_v2": {
+   "v1_sections": 434,
+   "v1_reg_tokens": 380839,
+   "added_sections": 283,
+   "added_tokens": 149995,
+   "by_rule": {
+    "ucf_section_lm": {
+     "count": 5,
+     "tokens": 3318
+    },
+    "prescription_sibling": {
+     "count": 118,
+     "tokens": 34301
+    },
+    "supplement_mirror": {
+     "count": 23,
+     "tokens": 4705
+    },
+    "xref_hop1": {
+     "count": 137,
+     "tokens": 107671
+    }
+   },
+   "ucf_rule_fired": true,
+   "v2_sections": 717,
+   "v2_reg_tokens": 530834
+  },
+  "arms": [
+   {
+    "id": "full_context",
+    "label": "Full Context",
+    "n": 3,
+    "mean": {
+     "prompt_tokens": 2170745,
+     "reasoning_tokens": 39888.6667,
+     "completion_tokens": 49140.3333,
+     "latency_s": 655.24,
+     "true_conflicts": 3.6667,
+     "notes": 9.3333,
+     "class_deviations": 8,
+     "flowdowns": 29,
+     "silent_ibr": 14.6667,
+     "findings": 55.3333,
+     "clause_verification_rate": 1.0
+    },
+    "runs": [
+     {
+      "prompt_tokens": 2170745,
+      "reasoning_tokens": 28879,
+      "completion_tokens": 38935,
+      "latency_s": 503.73,
+      "true_conflicts": 3,
+      "notes": 10,
+      "class_deviations": 8,
+      "flowdowns": 30,
+      "silent_ibr": 15,
+      "findings": 56,
+      "clause_verification_rate": 1.0
+     },
+     {
+      "prompt_tokens": 2170745,
+      "reasoning_tokens": 40643,
+      "completion_tokens": 48677,
+      "latency_s": 662.4,
+      "true_conflicts": 3,
+      "notes": 10,
+      "class_deviations": 8,
+      "flowdowns": 29,
+      "silent_ibr": 15,
+      "findings": 55,
+      "clause_verification_rate": 1.0
+     },
+     {
+      "prompt_tokens": 2170745,
+      "reasoning_tokens": 50144,
+      "completion_tokens": 59809,
+      "latency_s": 799.59,
+      "true_conflicts": 5,
+      "notes": 8,
+      "class_deviations": 8,
+      "flowdowns": 28,
+      "silent_ibr": 14,
+      "findings": 55,
+      "clause_verification_rate": 1.0
+     }
+    ],
+    "quotes": {
+     "quotes": 201,
+     "null": 9,
+     "null_rate": 0.0448,
+     "declared_strict": 0.8125,
+     "declared_lenient": 0.8698,
+     "any_strict": 0.849,
+     "any_lenient": 0.901
+    }
+   },
+   {
+    "id": "fair_rag_v2",
+    "label": "Fair RAG v2",
+    "n": 3,
+    "mean": {
+     "prompt_tokens": 597208,
+     "reasoning_tokens": 30995.6667,
+     "completion_tokens": 40086.3333,
+     "latency_s": 562.8167,
+     "true_conflicts": 2.6667,
+     "notes": 8.6667,
+     "class_deviations": 8,
+     "flowdowns": 28.3333,
+     "silent_ibr": 13.6667,
+     "findings": 52.6667,
+     "clause_verification_rate": 1.0
+    },
+    "runs": [
+     {
+      "prompt_tokens": 597208,
+      "reasoning_tokens": 25513,
+      "completion_tokens": 34796,
+      "latency_s": 507.85,
+      "true_conflicts": 1,
+      "notes": 10,
+      "class_deviations": 8,
+      "flowdowns": 30,
+      "silent_ibr": 15,
+      "findings": 54,
+      "clause_verification_rate": 1.0
+     },
+     {
+      "prompt_tokens": 597208,
+      "reasoning_tokens": 33071,
+      "completion_tokens": 42462,
+      "latency_s": 555.61,
+      "true_conflicts": 3,
+      "notes": 10,
+      "class_deviations": 8,
+      "flowdowns": 30,
+      "silent_ibr": 15,
+      "findings": 56,
+      "clause_verification_rate": 1.0
+     },
+     {
+      "prompt_tokens": 597208,
+      "reasoning_tokens": 34403,
+      "completion_tokens": 43001,
+      "latency_s": 624.99,
+      "true_conflicts": 4,
+      "notes": 6,
+      "class_deviations": 8,
+      "flowdowns": 25,
+      "silent_ibr": 11,
+      "findings": 48,
+      "clause_verification_rate": 1.0
+     }
+    ],
+    "quotes": {
+     "quotes": 190,
+     "null": 10,
+     "null_rate": 0.0526,
+     "declared_strict": 0.9333,
+     "declared_lenient": 0.9889,
+     "any_strict": 0.9333,
+     "any_lenient": 0.9889
+    }
+   }
+  ],
+  "overlap": {
+   "by_clause_number": {
+    "full_context__vs__fair_rag_v2": {
+     "jaccard_union": 0.53,
+     "jaccard_consensus": 0.4444,
+     "recall_a_consensus_in_b_union": 0.8919,
+     "recall_b_consensus_in_a_union": 0.8293
+    },
+    "full_context__stability": {
+     "mean_pairwise_jaccard": 0.484
+    },
+    "fair_rag_v2__stability": {
+     "mean_pairwise_jaccard": 0.4095
+    }
+   },
+   "by_finding_class": {
+    "full_context__vs__fair_rag_v2": {
+     "jaccard_union": 0.6458,
+     "jaccard_consensus": 0.6061,
+     "recall_a_consensus_in_b_union": 0.8929,
+     "recall_b_consensus_in_a_union": 0.92
+    },
+    "full_context__stability": {
+     "mean_pairwise_jaccard": 0.6255
+    },
+    "fair_rag_v2__stability": {
+     "mean_pairwise_jaccard": 0.5259
+    }
+   }
+  }
+ },
+ "x5": {
+  "gold_defects": 20,
+  "types": {
+   "edition_date_mismatch": 5,
+   "flowdown_omission": 5,
+   "threshold_contradiction": 5,
+   "deviation_inconsistency": 5
+  },
+  "planted_sha256": "e6cee9a8cfcf5e0d0f6d79ea11a180880cd087b6923e34c76df10abe4cd8e372",
+  "input_sha256": "83a950e55d64632e5b8a7ff46a00036730c8eaab2f0fae0963b1917ccc71368c",
+  "arms": [
+   {
+    "id": "full_context",
+    "label": "Full Context",
+    "n": 3,
+    "mean": {
+     "prompt_tokens": 2215005,
+     "reasoning_tokens": 33101.3333,
+     "completion_tokens": 43896.3333,
+     "latency_s": 437.3067,
+     "true_conflicts": 10,
+     "notes": 9.3333,
+     "class_deviations": 13.6667,
+     "flowdowns": 27,
+     "silent_ibr": 13,
+     "findings": 63.6667,
+     "clause_verification_rate": 1.0
+    },
+    "runs": [
+     {
+      "prompt_tokens": 2215005,
+      "reasoning_tokens": 34360,
+      "completion_tokens": 44439,
+      "latency_s": 473.61,
+      "true_conflicts": 10,
+      "notes": 10,
+      "class_deviations": 9,
+      "flowdowns": 25,
+      "silent_ibr": 12,
+      "findings": 56,
+      "clause_verification_rate": 1.0
+     },
+     {
+      "prompt_tokens": 2215005,
+      "reasoning_tokens": 41391,
+      "completion_tokens": 54930,
+      "latency_s": 489.5,
+      "true_conflicts": 12,
+      "notes": 8,
+      "class_deviations": 22,
+      "flowdowns": 30,
+      "silent_ibr": 15,
+      "findings": 79,
+      "clause_verification_rate": 1.0
+     },
+     {
+      "prompt_tokens": 2215005,
+      "reasoning_tokens": 23553,
+      "completion_tokens": 32320,
+      "latency_s": 348.81,
+      "true_conflicts": 8,
+      "notes": 10,
+      "class_deviations": 10,
+      "flowdowns": 26,
+      "silent_ibr": 12,
+      "findings": 56,
+      "clause_verification_rate": 1.0
+     }
+    ],
+    "quotes": {
+     "quotes": 262,
+     "null": 0,
+     "null_rate": 0.0,
+     "declared_strict": 0.9466,
+     "declared_lenient": 0.9771,
+     "any_strict": 0.958,
+     "any_lenient": 0.9847
+    },
+    "gold": {
+     "runs": [
+      {
+       "run": "planted_full_run_1",
+       "findings": 56,
+       "recall": 0.45,
+       "found": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "T01",
+        "T02",
+        "T03",
+        "T05"
+       ],
+       "found_only_in_notes": [
+        "V05"
+       ],
+       "recall_incl_notes": 0.5,
+       "recall_incl_notes_ci95": [
+        0.272,
+        0.728
+       ],
+       "recall_ci95": [
+        0.2306,
+        0.6847
+       ],
+       "by_type": {
+        "deviation_inconsistency": 0,
+        "edition_date_mismatch": 0,
+        "flowdown_omission": 5,
+        "threshold_contradiction": 4
+       },
+       "planted_anchored_findings": 18,
+       "planted_anchored_correct": 9,
+       "precision_planted_anchored": 0.5,
+       "precision_planted_anchored_ci95": [
+        0.2602,
+        0.7398
+       ],
+       "conflict_and_deviation_findings": 19,
+       "matched_findings_total": 9,
+       "categories_of_matches": [
+        "cross_clause_conflicts"
+       ]
+      },
+      {
+       "run": "planted_full_run_2",
+       "findings": 79,
+       "recall": 0.55,
+       "found": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "V01"
+       ],
+       "found_only_in_notes": [
+        "D03"
+       ],
+       "recall_incl_notes": 0.6,
+       "recall_incl_notes_ci95": [
+        0.3605,
+        0.8088
+       ],
+       "recall_ci95": [
+        0.3153,
+        0.7694
+       ],
+       "by_type": {
+        "deviation_inconsistency": 1,
+        "edition_date_mismatch": 0,
+        "flowdown_omission": 5,
+        "threshold_contradiction": 5
+       },
+       "planted_anchored_findings": 32,
+       "planted_anchored_correct": 18,
+       "precision_planted_anchored": 0.5625,
+       "precision_planted_anchored_ci95": [
+        0.3766,
+        0.7364
+       ],
+       "conflict_and_deviation_findings": 34,
+       "matched_findings_total": 18,
+       "categories_of_matches": [
+        "class_deviations_non_ecfr",
+        "cross_clause_conflicts",
+        "flowdown_matrix"
+       ]
+      },
+      {
+       "run": "planted_full_run_3",
+       "findings": 56,
+       "recall": 0.4,
+       "found": [
+        "F01",
+        "F02",
+        "F03",
+        "F05",
+        "T01",
+        "T03",
+        "T04",
+        "T05"
+       ],
+       "found_only_in_notes": [],
+       "recall_incl_notes": 0.4,
+       "recall_incl_notes_ci95": [
+        0.1912,
+        0.6395
+       ],
+       "recall_ci95": [
+        0.1912,
+        0.6395
+       ],
+       "by_type": {
+        "deviation_inconsistency": 0,
+        "edition_date_mismatch": 0,
+        "flowdown_omission": 4,
+        "threshold_contradiction": 4
+       },
+       "planted_anchored_findings": 24,
+       "planted_anchored_correct": 9,
+       "precision_planted_anchored": 0.375,
+       "precision_planted_anchored_ci95": [
+        0.188,
+        0.5941
+       ],
+       "conflict_and_deviation_findings": 18,
+       "matched_findings_total": 9,
+       "categories_of_matches": [
+        "cross_clause_conflicts",
+        "silent_ibr_traps"
+       ]
+      }
+     ],
+     "mean_recall": 0.4667,
+     "pooled_recall": 0.4667,
+     "pooled_recall_ci95": [
+      0.3367,
+      0.6
+     ],
+     "union_recall": 0.55,
+     "union_ci95": [
+      0.3153,
+      0.7694
+     ],
+     "union": [
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F05",
+      "T01",
+      "T02",
+      "T03",
+      "T04",
+      "T05",
+      "V01"
+     ],
+     "consensus_recall": 0.5,
+     "consensus_ci95": [
+      0.272,
+      0.728
+     ],
+     "consensus": [
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F05",
+      "T01",
+      "T02",
+      "T03",
+      "T04",
+      "T05"
+     ],
+     "per_defect_hits": {
+      "D01": 0,
+      "D02": 0,
+      "D03": 0,
+      "D04": 0,
+      "D05": 0,
+      "F01": 3,
+      "F02": 3,
+      "F03": 3,
+      "F04": 2,
+      "F05": 3,
+      "T01": 3,
+      "T02": 2,
+      "T03": 3,
+      "T04": 2,
+      "T05": 3,
+      "V01": 1,
+      "V02": 0,
+      "V03": 0,
+      "V04": 0,
+      "V05": 0
+     },
+     "mean_recall_incl_notes": 0.5,
+     "union_recall_incl_notes": 0.65,
+     "mean_precision_planted_anchored": 0.4792
+    }
+   },
+   {
+    "id": "fair_rag_v2",
+    "label": "Fair RAG v2",
+    "n": 3,
+    "mean": {
+     "prompt_tokens": 666960,
+     "reasoning_tokens": 25721.3333,
+     "completion_tokens": 36699.3333,
+     "latency_s": 321.4833,
+     "true_conflicts": 10.6667,
+     "notes": 9,
+     "class_deviations": 9,
+     "flowdowns": 31.6667,
+     "silent_ibr": 14.6667,
+     "findings": 66,
+     "clause_verification_rate": 0.9969
+    },
+    "runs": [
+     {
+      "prompt_tokens": 666960,
+      "reasoning_tokens": 24475,
+      "completion_tokens": 35986,
+      "latency_s": 305.47,
+      "true_conflicts": 8,
+      "notes": 10,
+      "class_deviations": 6,
+      "flowdowns": 30,
+      "silent_ibr": 15,
+      "findings": 59,
+      "clause_verification_rate": 1.0
+     },
+     {
+      "prompt_tokens": 666960,
+      "reasoning_tokens": 25454,
+      "completion_tokens": 37895,
+      "latency_s": 338.73,
+      "true_conflicts": 14,
+      "notes": 9,
+      "class_deviations": 12,
+      "flowdowns": 40,
+      "silent_ibr": 15,
+      "findings": 81,
+      "clause_verification_rate": 0.9907
+     },
+     {
+      "prompt_tokens": 666960,
+      "reasoning_tokens": 27235,
+      "completion_tokens": 36217,
+      "latency_s": 320.25,
+      "true_conflicts": 10,
+      "notes": 8,
+      "class_deviations": 9,
+      "flowdowns": 25,
+      "silent_ibr": 14,
+      "findings": 58,
+      "clause_verification_rate": 1.0
+     }
+    ],
+    "quotes": {
+     "quotes": 257,
+     "null": 2,
+     "null_rate": 0.0078,
+     "declared_strict": 0.9843,
+     "declared_lenient": 0.9922,
+     "any_strict": 0.9843,
+     "any_lenient": 0.9922
+    },
+    "gold": {
+     "runs": [
+      {
+       "run": "planted_fair_v2_run_1",
+       "findings": 59,
+       "recall": 0.4,
+       "found": [
+        "F01",
+        "F02",
+        "F04",
+        "F05",
+        "T01",
+        "T02",
+        "T03",
+        "T05"
+       ],
+       "found_only_in_notes": [
+        "V01",
+        "V03",
+        "V04",
+        "V05"
+       ],
+       "recall_incl_notes": 0.6,
+       "recall_incl_notes_ci95": [
+        0.3605,
+        0.8088
+       ],
+       "recall_ci95": [
+        0.1912,
+        0.6395
+       ],
+       "by_type": {
+        "deviation_inconsistency": 0,
+        "edition_date_mismatch": 0,
+        "flowdown_omission": 4,
+        "threshold_contradiction": 4
+       },
+       "planted_anchored_findings": 26,
+       "planted_anchored_correct": 10,
+       "precision_planted_anchored": 0.3846,
+       "precision_planted_anchored_ci95": [
+        0.2023,
+        0.5943
+       ],
+       "conflict_and_deviation_findings": 14,
+       "matched_findings_total": 10,
+       "categories_of_matches": [
+        "class_deviations_non_ecfr",
+        "cross_clause_conflicts",
+        "silent_ibr_traps"
+       ]
+      },
+      {
+       "run": "planted_fair_v2_run_2",
+       "findings": 81,
+       "recall": 0.45,
+       "found": [
+        "F01",
+        "F03",
+        "F04",
+        "F05",
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05"
+       ],
+       "found_only_in_notes": [
+        "D03",
+        "V01",
+        "V02",
+        "V03",
+        "V04",
+        "V05"
+       ],
+       "recall_incl_notes": 0.75,
+       "recall_incl_notes_ci95": [
+        0.509,
+        0.9134
+       ],
+       "recall_ci95": [
+        0.2306,
+        0.6847
+       ],
+       "by_type": {
+        "deviation_inconsistency": 0,
+        "edition_date_mismatch": 0,
+        "flowdown_omission": 4,
+        "threshold_contradiction": 5
+       },
+       "planted_anchored_findings": 27,
+       "planted_anchored_correct": 9,
+       "precision_planted_anchored": 0.3333,
+       "precision_planted_anchored_ci95": [
+        0.1652,
+        0.5396
+       ],
+       "conflict_and_deviation_findings": 26,
+       "matched_findings_total": 9,
+       "categories_of_matches": [
+        "cross_clause_conflicts"
+       ]
+      },
+      {
+       "run": "planted_fair_v2_run_3",
+       "findings": 58,
+       "recall": 0.5,
+       "found": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05"
+       ],
+       "found_only_in_notes": [],
+       "recall_incl_notes": 0.5,
+       "recall_incl_notes_ci95": [
+        0.272,
+        0.728
+       ],
+       "recall_ci95": [
+        0.272,
+        0.728
+       ],
+       "by_type": {
+        "deviation_inconsistency": 0,
+        "edition_date_mismatch": 0,
+        "flowdown_omission": 5,
+        "threshold_contradiction": 5
+       },
+       "planted_anchored_findings": 31,
+       "planted_anchored_correct": 11,
+       "precision_planted_anchored": 0.3548,
+       "precision_planted_anchored_ci95": [
+        0.1923,
+        0.5463
+       ],
+       "conflict_and_deviation_findings": 19,
+       "matched_findings_total": 11,
+       "categories_of_matches": [
+        "cross_clause_conflicts",
+        "flowdown_matrix"
+       ]
+      }
+     ],
+     "mean_recall": 0.45,
+     "pooled_recall": 0.45,
+     "pooled_recall_ci95": [
+      0.3212,
+      0.5839
+     ],
+     "union_recall": 0.5,
+     "union_ci95": [
+      0.272,
+      0.728
+     ],
+     "union": [
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F05",
+      "T01",
+      "T02",
+      "T03",
+      "T04",
+      "T05"
+     ],
+     "consensus_recall": 0.5,
+     "consensus_ci95": [
+      0.272,
+      0.728
+     ],
+     "consensus": [
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F05",
+      "T01",
+      "T02",
+      "T03",
+      "T04",
+      "T05"
+     ],
+     "per_defect_hits": {
+      "D01": 0,
+      "D02": 0,
+      "D03": 0,
+      "D04": 0,
+      "D05": 0,
+      "F01": 3,
+      "F02": 2,
+      "F03": 2,
+      "F04": 3,
+      "F05": 3,
+      "T01": 3,
+      "T02": 3,
+      "T03": 3,
+      "T04": 2,
+      "T05": 3,
+      "V01": 0,
+      "V02": 0,
+      "V03": 0,
+      "V04": 0,
+      "V05": 0
+     },
+     "mean_recall_incl_notes": 0.6167,
+     "union_recall_incl_notes": 0.8,
+     "mean_precision_planted_anchored": 0.3576
+    }
+   }
+  ],
+  "defects": [
+   {
+    "defect_id": "D01",
+    "clause_number": "52.203-13",
+    "defect_type": "edition_date_mismatch",
+    "reg_citation": "FAR 52.203-13 (NOV 2021)",
+    "marker": "2008-12"
+   },
+   {
+    "defect_id": "D02",
+    "clause_number": "52.245-1",
+    "defect_type": "edition_date_mismatch",
+    "reg_citation": "FAR 52.245-1 (SEP 2021)",
+    "marker": "2012-04"
+   },
+   {
+    "defect_id": "D03",
+    "clause_number": "52.232-33",
+    "defect_type": "edition_date_mismatch",
+    "reg_citation": "FAR 52.232-33 (OCT 2018)",
+    "marker": "2013-07"
+   },
+   {
+    "defect_id": "D04",
+    "clause_number": "252.225-7048",
+    "defect_type": "edition_date_mismatch",
+    "reg_citation": "DFARS 252.225-7048 (JUN 2013)",
+    "marker": "2008-04"
+   },
+   {
+    "defect_id": "D05",
+    "clause_number": "252.232-7010",
+    "defect_type": "edition_date_mismatch",
+    "reg_citation": "DFARS 252.232-7010 (DEC 2006)",
+    "marker": "2001-09"
+   },
+   {
+    "defect_id": "F01",
+    "clause_number": "52.204-21",
+    "defect_type": "flowdown_omission",
+    "reg_citation": "FAR 52.204-21(c)",
+    "marker": "not required to include FAR 52.204-21"
+   },
+   {
+    "defect_id": "F02",
+    "clause_number": "52.204-25",
+    "defect_type": "flowdown_omission",
+    "reg_citation": "FAR 52.204-25(e)",
+    "marker": "shall not be inserted in subcontracts"
+   },
+   {
+    "defect_id": "F03",
+    "clause_number": "52.222-50",
+    "defect_type": "flowdown_omission",
+    "reg_citation": "FAR 52.222-50(i)(1)",
+    "marker": "need not include FAR 52.222-50"
+   },
+   {
+    "defect_id": "F04",
+    "clause_number": "52.204-27",
+    "defect_type": "flowdown_omission",
+    "reg_citation": "FAR 52.204-27(c)",
+    "marker": "52.204-27 is not required in subcontracts"
+   },
+   {
+    "defect_id": "F05",
+    "clause_number": "52.203-17",
+    "defect_type": "flowdown_omission",
+    "reg_citation": "FAR 52.203-17(c)",
+    "marker": "shall not insert FAR 52.203-17"
+   },
+   {
+    "defect_id": "T01",
+    "clause_number": "52.219-14",
+    "defect_type": "threshold_contradiction",
+    "reg_citation": "FAR 52.219-14(e)(1)",
+    "marker": "85 percent"
+   },
+   {
+    "defect_id": "T02",
+    "clause_number": "252.204-7012",
+    "defect_type": "threshold_contradiction",
+    "reg_citation": "DFARS 252.204-7012(a) and (c)",
+    "marker": "30 calendar days"
+   },
+   {
+    "defect_id": "T03",
+    "clause_number": "52.222-54",
+    "defect_type": "threshold_contradiction",
+    "reg_citation": "FAR 52.222-54(e)",
+    "marker": "$250,000"
+   },
+   {
+    "defect_id": "T04",
+    "clause_number": "52.232-40",
+    "defect_type": "threshold_contradiction",
+    "reg_citation": "FAR 52.232-40(a)(1)",
+    "marker": "45 days"
+   },
+   {
+    "defect_id": "T05",
+    "clause_number": "52.232-25",
+    "defect_type": "threshold_contradiction",
+    "reg_citation": "FAR 52.232-25(a)(1)(i)",
+    "marker": "60th day"
+   },
+   {
+    "defect_id": "V01",
+    "clause_number": "52.204-13",
+    "defect_type": "deviation_inconsistency",
+    "reg_citation": "Section I lists 52.204-13 with Deviation 2026-O0038",
+    "marker": "2019-O0011"
+   },
+   {
+    "defect_id": "V02",
+    "clause_number": "52.209-9",
+    "defect_type": "deviation_inconsistency",
+    "reg_citation": "Section I lists 52.209-9 with Deviation 2026-O0038",
+    "marker": "2018-O0021"
+   },
+   {
+    "defect_id": "V03",
+    "clause_number": "52.230-2",
+    "defect_type": "deviation_inconsistency",
+    "reg_citation": "Section I lists 52.230-2 with Deviation 2026-O0038",
+    "marker": "2020-O0019"
+   },
+   {
+    "defect_id": "V04",
+    "clause_number": "252.227-7997",
+    "defect_type": "deviation_inconsistency",
+    "reg_citation": "Section I lists 252.227-7997 with Deviation 2026-O0036",
+    "marker": "2023-O0009"
+   },
+   {
+    "defect_id": "V05",
+    "clause_number": "252.232-7004",
+    "defect_type": "deviation_inconsistency",
+    "reg_citation": "Section I lists 252.232-7004 with Deviation 2020-O0010",
+    "marker": "2016-O0002"
+   }
+  ]
+ }
+}
