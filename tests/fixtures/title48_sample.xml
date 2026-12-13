@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<DIV5 N="52" TYPE="PART">
+  <HEAD>PART 52</HEAD>
+  <DIV8 N="52.204-21" TYPE="SECTION">
+    <HEAD>52.204-21 Basic Safeguarding of Covered Contractor Information Systems.</HEAD>
+    <P>The Contractor shall apply the following basic safeguarding requirements.</P>
+  </DIV8>
+  <DIV8 N="252.204-7012" TYPE="SECTION">
+    <HEAD>252.204-7012 Safeguarding Covered Defense Information and Cyber Incident Reporting.</HEAD>
+    <P>Rapidly report means within 72 hours of discovery of any cyber incident.</P>
+  </DIV8>
+</DIV5>

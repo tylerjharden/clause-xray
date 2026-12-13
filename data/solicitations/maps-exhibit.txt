@@ -1,0 +1,85 @@
+Marketplace for the Acquisition of Professional Services (MAPS)
+Solicitation W15P7T-26-R-A006, Amendment 0013
+Agency: Department of the Army, Army Contracting Command, Aberdeen Proving Ground
+
+This file is an exhibit for the local clause engine. It is not the official
+Amend 0013 PDF. The official solicitation is posted on SAM.gov. Clause text
+quoted by the engine comes from eCFR Title 48 as of 2026-11-19, except the
+two exhibit-only citations at the end of this file.
+
+The lines below incorporate clauses by reference. The solicitation states the
+clause number and title. It does not restate the clause body.
+
+CLAUSES INCORPORATED BY REFERENCE
+
+52.212-4  52.212-4 Contract Terms and Conditions—Commercial Products and Commercial Services.
+52.204-21  52.204-21 Basic Safeguarding of Covered Contractor Information Systems.
+52.215-2  52.215-2 Audit and Records—Negotiation.
+52.222-50  52.222-50 Combating Trafficking in Persons.
+52.225-1  52.225-1 Buy American—Supplies.
+52.225-5  52.225-5 Trade Agreements.
+52.203-13  52.203-13 Contractor Code of Business Ethics and Conduct.
+252.204-7012  252.204-7012 Safeguarding Covered Defense Information and Cyber Incident Reporting.
+252.204-7020  252.204-7020 NIST SP 800-171 DoD Assessment Requirements.
+252.204-7021  252.204-7021 Contractor Compliance With the Cybersecurity Maturity Model Certification Level Requirements.
+252.227-7013  252.227-7013 Rights in Technical Data—Other Than Commercial Products and Commercial Services.
+252.227-7014  252.227-7014 Rights in Other Than Commercial Computer Software and Other Than Commercial Computer Software Documentation.
+252.227-7015  252.227-7015 Technical Data—Commercial Products and Commercial Services.
+52.242-15  52.242-15 Stop-Work Order.
+52.246-2  52.246-2 Inspection of Supplies—Fixed-Price.
+52.246-3  52.246-3 Inspection of Supplies—Cost-Reimbursement.
+52.246-4  52.246-4 Inspection of Services—Fixed-Price.
+52.246-6  52.246-6 Inspection—Time-and-Material and Labor-Hour.
+52.246-9  52.246-9 Inspection of Research and Development (Short Form).
+52.246-16  52.246-16 Responsibility for Supplies.
+252.204-7006  252.204-7006 Billing Instructions—Cost Vouchers.
+252.223-7003  252.223-7003 Change in place of performance—ammunition and explosives.
+252.232-7003  252.232-7003 Electronic Submission of Payment Requests and Receiving Reports.
+252.232-7006  252.232-7006 Wide Area WorkFlow Payment Instructions.
+252.201-7000  252.201-7000 Contracting officer's representative.
+252.203-7000  252.203-7000 Requirements Relating to Compensation of Former DoD Officials.
+252.203-7001  252.203-7001 Prohibition on Persons Convicted of Fraud or Other Defense-Contract-Related Felonies.
+252.203-7002  252.203-7002 Requirement to Inform Employees of Whistleblower Rights.
+252.203-7003  252.203-7003 Agency Office of the Inspector General.
+252.203-7004  252.203-7004 Display of Hotline Posters.
+252.203-7005  252.203-7005 Representation Relating to Compensation of Former DoD Officials.
+252.204-7000  252.204-7000 Disclosure of information.
+252.204-7001  252.204-7001 [Reserved]
+252.204-7002  252.204-7002 Payment for Contract Line or Subline Items Not Separately Priced.
+252.204-7003  252.204-7003 Control of government personnel work product.
+252.204-7004  252.204-7004 Antiterrorism Awareness Training for Contractors.
+252.204-7005  252.204-7005 [Reserved]
+252.204-7007  252.204-7007 Alternate A, Annual Representations and Certifications.
+252.204-7008  252.204-7008 Compliance with safeguarding covered defense information controls.
+252.204-7009  252.204-7009 Limitations on the Use or Disclosure of Third-Party Contractor Reported Cyber Incident Information.
+252.204-7010  252.204-7010 Requirement for Contractor To Notify DoD if the Contractor's Activities are Subject to Reporting Under the U.S.-International Atomic Energy Agency Additional Protocol.
+252.204-7011  252.204-7011 [Reserved]
+252.204-7013  252.204-7013 [Reserved]
+252.204-7014  252.204-7014 Limitations on the Use or Disclosure of Information by Litigation Support Contractors.
+252.204-7015  252.204-7015 Notice of Authorized Disclosure of Information for Litigation Support.
+252.204-7016  252.204-7016 Covered Defense Telecommunications Equipment or Services—Representation.
+252.204-7017  252.204-7017 Prohibition on the Acquisition of Covered Defense Telecommunications Equipment or Services—Representation.
+252.204-7018  252.204-7018 Prohibition on the Acquisition of Covered Defense Telecommunications Equipment or Services.
+252.204-7019  252.204-7019 Notice of NIST SP 800-171 DoD Assessment Requirements.
+252.204-7022  252.204-7022 Expediting Contract Closeout.
+252.204-7023  252.204-7023 Reporting Requirements for Contracted Services.
+252.204-7024  252.204-7024 Notice on the Use of the Supplier Performance Risk System.
+252.204-7025  252.204-7025 Notice of Cybersecurity Maturity Model Certification Level Requirements.
+252.205-7000  252.205-7000 Provision of Information to Cooperative Agreement Holders.
+252.206-7000  252.206-7000 Domestic Source Restriction.
+252.208-7000  252.208-7000 Intent to furnish precious metals as Government-furnished material.
+252.209-7002  252.209-7002 Disclosure of Ownership or Control by a Foreign Government.
+252.209-7003  252.209-7003 [Reserved]
+252.209-7004  252.209-7004 Subcontracting with Firms that are Owned or Controlled by the Government of a Country that is a State Sponsor of Terrorism.
+252.209-7005  252.209-7005 [Reserved]
+252.209-7006  252.209-7006 Limitations on Contractors Acting as Lead System Integrators.
+252.209-7007  252.209-7007 Prohibited Financial Interests for Lead System Integrators.
+252.209-7008  252.209-7008 Notice of Prohibition Relating to Organizational Conflict of Interest—Major Defense Acquisition Program.
+252.209-7009  252.209-7009 Organizational Conflict of Interest—Major Defense Acquisition Program.
+
+EXHIBIT-ONLY CITATIONS
+
+252.299-9001 (CLASS DEVIATION EXHIBIT-DEV-001) Invoice submission under this exhibit.
+The contractor shall submit invoices for this exhibit clause only through the system named in the order.
+52.299-99  Exhibit citation with no class-deviation marker.
+

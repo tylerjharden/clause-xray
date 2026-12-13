@@ -1,0 +1,122 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/tylerjharden/clause-xray/schema/analysis.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "provenance",
+    "exhibit",
+    "solicitation",
+    "source",
+    "budget",
+    "measured",
+    "verification",
+    "findings",
+    "benchmark"
+  ],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "provenance": { "enum": ["local-engine", "subq-savant-1.4", "fixture"] },
+    "exhibit": { "type": "boolean" },
+    "solicitation": { "type": "object" },
+    "source": { "type": "object" },
+    "budget": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "window_tokens",
+        "far_tokens",
+        "dfars_tokens",
+        "solicitation_tokens",
+        "loaded_tokens",
+        "headroom_tokens"
+      ],
+      "properties": {
+        "window_tokens": { "const": 4000000 },
+        "far_tokens": { "const": 1400000 },
+        "dfars_tokens": { "const": 700000 },
+        "solicitation_tokens": { "const": 105000 },
+        "loaded_tokens": { "const": 2205000 },
+        "headroom_tokens": { "const": 1795000 }
+      }
+    },
+    "measured": { "type": "object" },
+    "verification": {
+      "type": "object",
+      "required": ["quotes_checked", "quotes_failed"],
+      "properties": {
+        "quotes_checked": { "type": "integer", "minimum": 0 },
+        "quotes_failed": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "findings": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/finding" }
+    },
+    "benchmark": { "type": "object" }
+  },
+  "$defs": {
+    "finding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "kind", "severity", "title", "summary", "clauses", "flowdown", "deviation"],
+      "properties": {
+        "id": { "type": "string" },
+        "kind": {
+          "enum": ["conflict", "class_deviation", "flowdown", "silent_ibr"]
+        },
+        "severity": { "enum": ["high", "medium", "low"] },
+        "title": { "type": "string" },
+        "summary": { "type": "string" },
+        "clauses": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["number", "title", "system", "quote", "quote_verified"],
+            "properties": {
+              "number": { "type": "string" },
+              "title": { "type": "string" },
+              "system": { "enum": ["far", "dfars", "gsam", "other"] },
+              "quote": { "type": "string", "minLength": 1 },
+              "quote_verified": { "type": "boolean" }
+            }
+          }
+        },
+        "flowdown": {
+          "anyOf": [
+            { "type": "null" },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["obligation", "trigger", "threshold_usd", "prescription"],
+              "properties": {
+                "obligation": { "enum": ["mandatory", "conditional"] },
+                "trigger": { "type": "string" },
+                "threshold_usd": { "type": ["integer", "null"] },
+                "prescription": { "type": "string" }
+              }
+            }
+          ]
+        },
+        "deviation": {
+          "anyOf": [
+            { "type": "null" },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["clause_number", "authority", "baseline", "mark"],
+              "properties": {
+                "clause_number": { "type": "string" },
+                "authority": { "type": ["string", "null"] },
+                "baseline": { "enum": ["not_in_ecfr", "modifies_ecfr"] },
+                "mark": { "enum": ["marked", "unmarked"] }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

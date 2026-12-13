@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "provenance",
+    "model",
+    "temperature",
+    "reasoning_effort",
+    "note",
+    "request",
+    "response",
+    "usage",
+    "findings",
+    "metrics"
+  ],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "provenance": { "enum": ["fixture", "subq-savant-1.4"] },
+    "model": { "const": "subq-savant-1.4" },
+    "temperature": { "const": 1 },
+    "reasoning_effort": { "enum": ["low", "high", "max"] },
+    "note": { "type": "string" },
+    "request": { "type": "object" },
+    "response": {},
+    "usage": {},
+    "findings": {},
+    "metrics": {}
+  }
+}

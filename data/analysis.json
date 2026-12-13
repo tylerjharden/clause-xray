@@ -1,0 +1,740 @@
+{
+  "schema_version": 1,
+  "provenance": "local-engine",
+  "exhibit": true,
+  "solicitation": {
+    "number": "W15P7T-26-R-A006",
+    "amendment": "0013",
+    "title": "Marketplace for the Acquisition of Professional Services",
+    "agency": "Department of the Army",
+    "exhibit": true,
+    "note": "Constructed exhibit using public eCFR clause text and the solicitation number. Not the official Amend 0013 PDF."
+  },
+  "source": {
+    "ecfr_title": "48",
+    "ecfr_date": "2026-11-19",
+    "parts": [
+      "52",
+      "252"
+    ],
+    "prescriptions": [
+      "3.1004",
+      "25.1101"
+    ]
+  },
+  "budget": {
+    "window_tokens": 4000000,
+    "far_tokens": 1400000,
+    "dfars_tokens": 700000,
+    "solicitation_tokens": 105000,
+    "loaded_tokens": 2205000,
+    "headroom_tokens": 1795000
+  },
+  "measured": {
+    "encoding": "o200k_base",
+    "solicitation_tokens": 1704,
+    "clause_store_tokens": 43700,
+    "baseline_sections": 1087
+  },
+  "verification": {
+    "quotes_checked": 25,
+    "quotes_failed": 0
+  },
+  "findings": [
+    {
+      "id": "conflict-buy-american-taa",
+      "kind": "conflict",
+      "severity": "high",
+      "title": "Buy American supplies and Trade Agreements are alternative prescriptions",
+      "summary": "FAR 52.225-1 requires delivery of domestic end products. FAR 52.225-5 requires delivery of U.S.-made or designated country end products. FAR 25.1101(a) inserts 52.225-1 when paragraph (c) does not apply. FAR 25.1101(c) inserts 52.225-5 at $174,000 or more when the acquisition is covered by the WTO GPA and the agency has determined that Buy American restrictions do not apply to U.S.-made end products. Citing both clauses puts those prescriptions in the same solicitation.",
+      "clauses": [
+        {
+          "number": "52.225-1",
+          "title": "52.225-1 Buy American\u2014Supplies.",
+          "system": "far",
+          "quote": "(d) The Contractor shall deliver only domestic end products except to the extent that it specified delivery of foreign end products in the provision of the solicitation entitled \u201cBuy American Certificate.\u201d (End of clause) Alternate I (OCT 2022).",
+          "quote_verified": true
+        },
+        {
+          "number": "52.225-5",
+          "title": "52.225-5 Trade Agreements.",
+          "system": "far",
+          "quote": "The Contractor shall deliver under this contract only U.S.-made or designated country end products except to the extent that, in its offer, it specified delivery of other end products in the provision entitled \u201cTrade Agreements Certificate.\u201d (End of clause) [64 FR 72435, Dec.",
+          "quote_verified": true
+        },
+        {
+          "number": "25.1101",
+          "title": "25.1101 Acquisition of supplies.",
+          "system": "far",
+          "quote": "(c)(1) Insert the clause at 52.225-5, Trade Agreements, in solicitations and contracts valued at $174,000 or more, if the acquisition is covered by the WTO GPA (see subpart 25.4) and the agency has determined that the restrictions of the Buy American statute are not applicable to U.S.-made end products.",
+          "quote_verified": true
+        }
+      ],
+      "flowdown": null,
+      "deviation": null
+    },
+    {
+      "id": "conflict-commercial-data-rights",
+      "kind": "conflict",
+      "severity": "high",
+      "title": "Commercial terms and noncommercial technical-data rights are both incorporated",
+      "summary": "FAR 52.212-4 is the commercial products terms clause. Its order of precedence ranks the schedule, selected paragraphs of that clause, and FAR 52.212-5 ahead of other documents. DFARS 252.227-7013 states unlimited rights in technical data for other than commercial products. A solicitation that cites both has two data-rights regimes in one contract.",
+      "clauses": [
+        {
+          "number": "52.212-4",
+          "title": "52.212-4 Contract Terms and Conditions\u2014Commercial Products and Commercial Services.",
+          "system": "far",
+          "quote": "(s) Order of precedence. Any inconsistencies in this solicitation or contract shall be resolved by giving precedence in the following order: (1) the schedule of supplies/services; (2) The Assignments, Disputes, Payments, Invoice, Other Compliances, Compliance with Laws Unique to Government Contracts, and Unauthorized Obligations paragraphs of this clause; (3) the clause at 52.212-5; (4) addenda to this solicitation o",
+          "quote_verified": true
+        },
+        {
+          "number": "252.227-7013",
+          "title": "252.227-7013 Rights in Technical Data\u2014Other Than Commercial Products and Commercial Services.",
+          "system": "dfars",
+          "quote": "Unlimited rights means rights to use, modify, reproduce, perform, display, release, or disclose technical data in whole or in part, in any manner, and for any purpose whatsoever, and to have or authorize others to do so.",
+          "quote_verified": true
+        }
+      ],
+      "flowdown": null,
+      "deviation": null
+    },
+    {
+      "id": "conflict-cyber-stack",
+      "kind": "conflict",
+      "severity": "high",
+      "title": "Basic safeguarding, NIST SP 800-171, and CMMC are separate duties",
+      "summary": "FAR 52.204-21 requires basic safeguarding when Federal contract information is on a contractor information system. DFARS 252.204-7012 requires covered contractor information systems to meet NIST SP 800-171 and requires a cyber incident report within 72 hours. DFARS 252.204-7021 requires a current CMMC status and an annual affirmation. Satisfying 52.204-21 leaves the DFARS duties in place.",
+      "clauses": [
+        {
+          "number": "52.204-21",
+          "title": "52.204-21 Basic Safeguarding of Covered Contractor Information Systems.",
+          "system": "far",
+          "quote": "(1) The Contractor shall apply the following basic safeguarding requirements and procedures to protect covered contractor information systems.",
+          "quote_verified": true
+        },
+        {
+          "number": "252.204-7012",
+          "title": "252.204-7012 Safeguarding Covered Defense Information and Cyber Incident Reporting.",
+          "system": "dfars",
+          "quote": "the covered contractor information system shall be subject to the security requirements in National Institute of Standards and Technology (NIST) Special Publication (SP) 800-171, \u201cProtecting Controlled Unclassified Information in Nonfederal Information Systems and Organizations\u201d (available via the internet at https://csrc.nist.gov/publications/sp800) in effect at the time the solicitation is issued or as authorized b",
+          "quote_verified": true
+        },
+        {
+          "number": "252.204-7012",
+          "title": "252.204-7012 Safeguarding Covered Defense Information and Cyber Incident Reporting.",
+          "system": "dfars",
+          "quote": "Rapidly report means within 72 hours of discovery of any cyber incident. Technical information means technical data or computer software, as those terms are defined in the clause at DFARS 252.227-7013, Rights in Technical Data\u2014Other Than Commercial Products and Commercial Services, regardless of whether or not the clause is incorporated in this solicitation or contract.",
+          "quote_verified": true
+        },
+        {
+          "number": "252.204-7021",
+          "title": "252.204-7021 Contractor Compliance With the Cybersecurity Maturity Model Certification Level Requirements.",
+          "system": "dfars",
+          "quote": "Complete on an annual basis, and maintain as current, an affirmation, by the affirming official (see 32 CFR 170.4), of continuous compliance with the requirements associated with the CMMC level required in paragraph (d)(1) of this clause in the Supplier Performance Risk System (SPRS) (https://piee.eb.mil) for each CMMC UID applicable to each of the contractor information systems that process, store, or transmit FCI o",
+          "quote_verified": true
+        }
+      ],
+      "flowdown": null,
+      "deviation": null
+    },
+    {
+      "id": "conflict-data-rights",
+      "kind": "conflict",
+      "severity": "high",
+      "title": "Three DFARS data-rights clauses cover different kinds of items",
+      "summary": "DFARS 252.227-7013 governs technical data for other than commercial products. DFARS 252.227-7014 governs other than commercial computer software. DFARS 252.227-7015 governs technical data for a commercial product or commercial service developed exclusively at private expense. The license depends on whether the item is commercial and who paid for development.",
+      "clauses": [
+        {
+          "number": "252.227-7013",
+          "title": "252.227-7013 Rights in Technical Data\u2014Other Than Commercial Products and Commercial Services.",
+          "system": "dfars",
+          "quote": "(1) Except as provided in paragraph (b)(2) of this clause\u2014 (i) This clause governs all technical data pertaining to other than commercial products or commercial services or to any portion of a commercial product or commercial service that was developed in any part at Government expense; and (ii) The clause at Defense Federal Acquisition Regulation Supplement (DFARS) 252.227-7015, Technical Data\u2014Commercial Products an",
+          "quote_verified": true
+        },
+        {
+          "number": "252.227-7014",
+          "title": "252.227-7014 Rights in Other Than Commercial Computer Software and Other Than Commercial Computer Software Documentation.",
+          "system": "dfars",
+          "quote": "This clause governs all other than commercial computer software or other than commercial computer software documentation, except that the clause at DFARS 252.227-7018, Rights in Other Than Commercial Technical Data and Computer Software\u2014Small Business Innovation Research Program and Small Business Technology Transfer Program, governs any computer software or computer software documentation that is SBIR/STTR data.",
+          "quote_verified": true
+        },
+        {
+          "number": "252.227-7015",
+          "title": "252.227-7015 Technical Data\u2014Commercial Products and Commercial Services.",
+          "system": "dfars",
+          "quote": "This clause governs the technical data pertaining to any portion of a commercial product or commercial service that was developed exclusively at private expense. If the commercial product or commercial service was developed in any part at Government expense\u2014 (1) The clause at Defense Federal Acquisition Regulation Supplement (DFARS) 252.227-7018, Rights in Other Than Commercial Technical Data and Computer Software\u2014Sm",
+          "quote_verified": true
+        }
+      ],
+      "flowdown": null,
+      "deviation": null
+    },
+    {
+      "id": "deviation-252.299-9001",
+      "kind": "class_deviation",
+      "severity": "high",
+      "title": "252.299-9001 is marked as a class deviation",
+      "summary": "252.299-9001 is labeled CLASS DEVIATION EXHIBIT-DEV-001. That number is not a section in the loaded eCFR Title 48 baseline.",
+      "clauses": [
+        {
+          "number": "252.299-9001",
+          "title": "252.299-9001 (CLASS DEVIATION EXHIBIT-DEV-001) Invoice submission under this exhibit.",
+          "system": "other",
+          "quote": "252.299-9001 (CLASS DEVIATION EXHIBIT-DEV-001) Invoice submission under this exhibit.",
+          "quote_verified": true
+        }
+      ],
+      "flowdown": null,
+      "deviation": {
+        "clause_number": "252.299-9001",
+        "authority": "EXHIBIT-DEV-001",
+        "baseline": "not_in_ecfr",
+        "mark": "marked"
+      }
+    },
+    {
+      "id": "deviation-52.299-99",
+      "kind": "class_deviation",
+      "severity": "medium",
+      "title": "52.299-99 is not in the eCFR baseline and is not marked as a class deviation",
+      "summary": "The solicitation cites 52.299-99. The loaded eCFR Title 48 baseline has no section with that number. The solicitation text has no class-deviation marker on it.",
+      "clauses": [
+        {
+          "number": "52.299-99",
+          "title": "52.299-99  Exhibit citation with no class-deviation marker.",
+          "system": "other",
+          "quote": "52.299-99  Exhibit citation with no class-deviation marker.",
+          "quote_verified": true
+        }
+      ],
+      "flowdown": null,
+      "deviation": {
+        "clause_number": "52.299-99",
+        "authority": null,
+        "baseline": "not_in_ecfr",
+        "mark": "unmarked"
+      }
+    },
+    {
+      "id": "flowdown-252.204-7012",
+      "kind": "flowdown",
+      "severity": "high",
+      "title": "Covered defense information safeguarding flows to certain subcontracts",
+      "summary": "DFARS 252.204-7012(m) requires the clause in subcontracts for operationally critical support, or for which subcontract performance will involve covered defense information, including subcontracts for commercial products or commercial services.",
+      "clauses": [
+        {
+          "number": "252.204-7012",
+          "title": "252.204-7012 Safeguarding Covered Defense Information and Cyber Incident Reporting.",
+          "system": "dfars",
+          "quote": "The Contractor shall\u2014 (1) Include this clause, including this paragraph (m), in subcontracts, or similar contractual instruments, for operationally critical support, or for which subcontract performance will involve covered defense information, including subcontracts for commercial products or commercial services, without alteration, except to identify the parties.",
+          "quote_verified": true
+        }
+      ],
+      "flowdown": {
+        "obligation": "conditional",
+        "trigger": "The subcontract is for operationally critical support, or subcontract performance will involve covered defense information.",
+        "threshold_usd": null,
+        "prescription": "252.204-7012(m)"
+      },
+      "deviation": null
+    },
+    {
+      "id": "flowdown-252.204-7021",
+      "kind": "flowdown",
+      "severity": "high",
+      "title": "CMMC level flows to subcontracts",
+      "summary": "DFARS 252.204-7021 requires the contractor to consult 32 CFR 170.23 and flow down the CMMC level to subcontracts and other contractual instruments.",
+      "clauses": [
+        {
+          "number": "252.204-7021",
+          "title": "252.204-7021 Contractor Compliance With the Cybersecurity Maturity Model Certification Level Requirements.",
+          "system": "dfars",
+          "quote": "flow down the correct CMMC level to subcontracts and other contractual instruments; (2) Only process, store, or transmit FCI or CUI on contractor information systems that have a CMMC status at the CMMC level required in paragraph (d)(1) of this clause, or higher; (3) Complete on an annual basis, and maintain as current, an affirmation, by the affirming official (see 32 CFR 170.4), of continuous compliance with the re",
+          "quote_verified": true
+        }
+      ],
+      "flowdown": {
+        "obligation": "conditional",
+        "trigger": "A subcontract or other contractual instrument will involve FCI or CUI at the CMMC level required by the clause.",
+        "threshold_usd": null,
+        "prescription": "252.204-7021 and 32 CFR 170.23"
+      },
+      "deviation": null
+    },
+    {
+      "id": "flowdown-52.203-13",
+      "kind": "flowdown",
+      "severity": "medium",
+      "title": "Ethics code flows down above the FAR 3.1004 threshold",
+      "summary": "FAR 3.1004(a), as of the 19 November 2026 eCFR, inserts FAR 52.203-13 when the contract is expected to exceed $7.5 million and the performance period is 120 days or more. The clause then flows down to subcontracts above the threshold in FAR 3.1004(a) with a performance period of more than 120 days.",
+      "clauses": [
+        {
+          "number": "3.1004",
+          "title": "3.1004 Contract clauses.",
+          "system": "far",
+          "quote": "(a) Insert the clause at FAR 52.203-13, Contractor Code of Business Ethics and Conduct, in solicitations and contracts if the value of the contract is expected to exceed $7.5 million and the performance period is 120 days or more.",
+          "quote_verified": true
+        },
+        {
+          "number": "52.203-13",
+          "title": "52.203-13 Contractor Code of Business Ethics and Conduct.",
+          "system": "far",
+          "quote": "(1) The Contractor shall include the substance of this clause, including this paragraph (d), in subcontracts that exceed the threshold specified in FAR 3.1004(a) on the date of subcontract award and a performance period of more than 120 days. (2) In altering this clause to identify the appropriate parties, all disclosures of violation of the civil False Claims Act or of Federal criminal law shall be directed to the a",
+          "quote_verified": true
+        }
+      ],
+      "flowdown": {
+        "obligation": "conditional",
+        "trigger": "The subcontract exceeds the threshold in FAR 3.1004(a) and the performance period is more than 120 days.",
+        "threshold_usd": 7500000,
+        "prescription": "FAR 3.1004(a)"
+      },
+      "deviation": null
+    },
+    {
+      "id": "flowdown-52.204-21",
+      "kind": "flowdown",
+      "severity": "medium",
+      "title": "Basic safeguarding flows down when the subcontractor holds Federal contract information",
+      "summary": "FAR 52.204-21(c) requires the substance of the clause in subcontracts, including commercial subcontracts other than commercially available off-the-shelf items, when the subcontractor may have Federal contract information on its information system.",
+      "clauses": [
+        {
+          "number": "52.204-21",
+          "title": "52.204-21 Basic Safeguarding of Covered Contractor Information Systems.",
+          "system": "far",
+          "quote": "The Contractor shall include the substance of this clause, including this paragraph (c), in subcontracts under this contract (including subcontracts for the acquisition of commercial products or commercial services, other than commercially available off-the-shelf items), in which the subcontractor may have Federal contract information residing in or transiting through its information system.",
+          "quote_verified": true
+        }
+      ],
+      "flowdown": {
+        "obligation": "conditional",
+        "trigger": "The subcontract may place Federal contract information on the subcontractor's information system, and the subcontract is not for commercially available off-the-shelf items.",
+        "threshold_usd": null,
+        "prescription": "52.204-21(c)"
+      },
+      "deviation": null
+    },
+    {
+      "id": "flowdown-52.222-50",
+      "kind": "flowdown",
+      "severity": "high",
+      "title": "Trafficking clause substance goes into every subcontract",
+      "summary": "FAR 52.222-50(i) requires the substance of the clause in all subcontracts and in all contracts with agents. Paragraph (h) of that clause applies only to the portion of a subcontract for non-COTS supplies acquired outside the United States, or services performed outside the United States, with an estimated value above $700,000.",
+      "clauses": [
+        {
+          "number": "52.222-50",
+          "title": "52.222-50 Combating Trafficking in Persons.",
+          "system": "far",
+          "quote": "(1) The Contractor shall include the substance of this clause, including this paragraph (i), in all subcontracts and in all contracts with agents. The requirements in paragraph (h) of this clause apply only to any portion of the subcontract that\u2014 (i) Is for supplies, other than commercially available off-the-shelf items, acquired outside the United States, or services to be performed outside the United States; and (i",
+          "quote_verified": true
+        },
+        {
+          "number": "52.222-50",
+          "title": "52.222-50 Combating Trafficking in Persons.",
+          "system": "far",
+          "quote": "(1) This paragraph (h) applies to any portion of the contract that\u2014 (i) Is for supplies, other than commercially available off-the-shelf items, acquired outside the United States, or services to be performed outside the United States; and (ii) Has an estimated value that exceeds $700,000. (2) The Contractor shall maintain a compliance plan during the performance of the contract that is appropriate\u2014 (i) To the size an",
+          "quote_verified": true
+        }
+      ],
+      "flowdown": {
+        "obligation": "mandatory",
+        "trigger": "Every subcontract and every contract with an agent. Paragraph (h) is limited to the $700,000 offshore portion described in the clause.",
+        "threshold_usd": null,
+        "prescription": "52.222-50(i)"
+      },
+      "deviation": null
+    },
+    {
+      "id": "silent-52.215-2",
+      "kind": "silent_ibr",
+      "severity": "medium",
+      "title": "Negotiation audit rights are not in the clause title",
+      "summary": "FAR 52.215-2 is incorporated by reference under the title Audit and Records, Negotiation. The clause gives the Comptroller General access to directly pertinent records and permission to interview current employees about transactions under the contract.",
+      "clauses": [
+        {
+          "number": "52.215-2",
+          "title": "52.215-2 Audit and Records\u2014Negotiation.",
+          "system": "far",
+          "quote": "(1) The Comptroller General of the United States, or an authorized representative, shall have access to and the right to examine any of the Contractor's directly pertinent records involving transactions related to this contract or a subcontract hereunder and to interview any current employee regarding such transactions.",
+          "quote_verified": true
+        }
+      ],
+      "flowdown": null,
+      "deviation": null
+    },
+    {
+      "id": "silent-7012-72-hours",
+      "kind": "silent_ibr",
+      "severity": "high",
+      "title": "The 72-hour cyber incident report is not in the clause title",
+      "summary": "DFARS 252.204-7012 is incorporated by reference. The title names safeguarding and cyber incident reporting. The definition of rapidly report sets the deadline at 72 hours after discovery.",
+      "clauses": [
+        {
+          "number": "252.204-7012",
+          "title": "252.204-7012 Safeguarding Covered Defense Information and Cyber Incident Reporting.",
+          "system": "dfars",
+          "quote": "Rapidly report means within 72 hours of discovery of any cyber incident. Technical information means technical data or computer software, as those terms are defined in the clause at DFARS 252.227-7013, Rights in Technical Data\u2014Other Than Commercial Products and Commercial Services, regardless of whether or not the clause is incorporated in this solicitation or contract.",
+          "quote_verified": true
+        }
+      ],
+      "flowdown": null,
+      "deviation": null
+    },
+    {
+      "id": "silent-7020-scores",
+      "kind": "silent_ibr",
+      "severity": "medium",
+      "title": "NIST assessment score submission is not in the clause title",
+      "summary": "DFARS 252.204-7020 is incorporated by reference. The title names NIST SP 800-171 DoD assessment requirements. The clause posts summary level scores in the Supplier Performance Risk System.",
+      "clauses": [
+        {
+          "number": "252.204-7020",
+          "title": "252.204-7020 NIST SP 800-171 DoD Assessment Requirements.",
+          "system": "dfars",
+          "quote": "Summary level scores for all assessments will be posted in the Supplier Performance Risk System (SPRS) (https://www.sprs.csd.disa.mil/) to provide DoD Components visibility into the summary level scores of strategic assessments.",
+          "quote_verified": true
+        }
+      ],
+      "flowdown": null,
+      "deviation": null
+    },
+    {
+      "id": "silent-7021-affirmation",
+      "kind": "silent_ibr",
+      "severity": "high",
+      "title": "The annual CMMC affirmation is not in the clause title",
+      "summary": "DFARS 252.204-7021 is incorporated by reference. The title names CMMC level compliance. The clause also requires an annual affirmation of continuous compliance by the affirming official.",
+      "clauses": [
+        {
+          "number": "252.204-7021",
+          "title": "252.204-7021 Contractor Compliance With the Cybersecurity Maturity Model Certification Level Requirements.",
+          "system": "dfars",
+          "quote": "Complete on an annual basis, and maintain as current, an affirmation, by the affirming official (see 32 CFR 170.4), of continuous compliance with the requirements associated with the CMMC level required in paragraph (d)(1) of this clause in the Supplier Performance Risk System (SPRS) (https://piee.eb.mil) for each CMMC UID applicable to each of the contractor information systems that process, store, or transmit FCI o",
+          "quote_verified": true
+        }
+      ],
+      "flowdown": null,
+      "deviation": null
+    }
+  ],
+  "benchmark": {
+    "encoding": "o200k_base",
+    "primary_k": 8,
+    "repeats": 5,
+    "tasks": [
+      {
+        "id": "commercial-inspection",
+        "question": "What inspection and acceptance duties does the commercial products terms clause impose?",
+        "expected": [
+          "conflict-commercial-data-rights"
+        ]
+      },
+      {
+        "id": "basic-safeguarding",
+        "question": "What basic safeguarding duty applies when federal contract information resides on a contractor information system?",
+        "expected": [
+          "conflict-cyber-stack"
+        ]
+      },
+      {
+        "id": "domestic-end-products",
+        "question": "Must the contractor deliver only domestic end products?",
+        "expected": [
+          "conflict-buy-american-taa"
+        ]
+      },
+      {
+        "id": "data-rights-split",
+        "question": "Which clause governs technical data for a commercial product developed exclusively at private expense?",
+        "expected": [
+          "conflict-data-rights"
+        ]
+      },
+      {
+        "id": "marked-deviation",
+        "question": "Which invoice clause in this solicitation is marked as a class deviation?",
+        "expected": [
+          "deviation-252.299-9001"
+        ]
+      }
+    ],
+    "by_k": {
+      "5": {
+        "k": 5,
+        "recall": 0.2,
+        "conflict_recall": 0.0,
+        "class_deviation_handling": 1.0,
+        "misses": [
+          {
+            "task": "commercial-inspection",
+            "finding": "conflict-commercial-data-rights",
+            "retrieved": [
+              "52.212-4",
+              "52.213-4",
+              "52.232-29",
+              "52.212-5",
+              "252.227-7015"
+            ],
+            "reason": "BM25 top 5 did not include every clause the finding quotes"
+          },
+          {
+            "task": "basic-safeguarding",
+            "finding": "conflict-cyber-stack",
+            "retrieved": [
+              "52.204-21",
+              "252.204-7008",
+              "52.209-9",
+              "252.204-7012",
+              "252.204-7009"
+            ],
+            "reason": "BM25 top 5 did not include every clause the finding quotes"
+          },
+          {
+            "task": "domestic-end-products",
+            "finding": "conflict-buy-american-taa",
+            "retrieved": [
+              "252.225-7012",
+              "52.225-2",
+              "52.222-18",
+              "52.225-4",
+              "252.206-7000"
+            ],
+            "reason": "BM25 top 5 did not include every clause the finding quotes"
+          },
+          {
+            "task": "data-rights-split",
+            "finding": "conflict-data-rights",
+            "retrieved": [
+              "252.227-7015",
+              "252.227-7013",
+              "252.227-7037",
+              "252.227-7018",
+              "252.227-7027"
+            ],
+            "reason": "BM25 top 5 did not include every clause the finding quotes"
+          }
+        ]
+      },
+      "8": {
+        "k": 8,
+        "recall": 0.2,
+        "conflict_recall": 0.0,
+        "class_deviation_handling": 1.0,
+        "misses": [
+          {
+            "task": "commercial-inspection",
+            "finding": "conflict-commercial-data-rights",
+            "retrieved": [
+              "52.212-4",
+              "52.213-4",
+              "52.232-29",
+              "52.212-5",
+              "252.227-7015",
+              "252.244-7000",
+              "52.244-6",
+              "52.232-30"
+            ],
+            "reason": "BM25 top 8 did not include every clause the finding quotes"
+          },
+          {
+            "task": "basic-safeguarding",
+            "finding": "conflict-cyber-stack",
+            "retrieved": [
+              "52.204-21",
+              "252.204-7008",
+              "52.209-9",
+              "252.204-7012",
+              "252.204-7009",
+              "52.211-2",
+              "252.239-7001",
+              "252.204-7000"
+            ],
+            "reason": "BM25 top 8 did not include every clause the finding quotes"
+          },
+          {
+            "task": "domestic-end-products",
+            "finding": "conflict-buy-american-taa",
+            "retrieved": [
+              "252.225-7012",
+              "52.225-2",
+              "52.222-18",
+              "52.225-4",
+              "252.206-7000",
+              "52.212-4",
+              "52.212-3",
+              "252.225-7000"
+            ],
+            "reason": "BM25 top 8 did not include every clause the finding quotes"
+          },
+          {
+            "task": "data-rights-split",
+            "finding": "conflict-data-rights",
+            "retrieved": [
+              "252.227-7015",
+              "252.227-7013",
+              "252.227-7037",
+              "252.227-7018",
+              "252.227-7027",
+              "252.215-7003",
+              "252.227-7026",
+              "252.227-7030"
+            ],
+            "reason": "BM25 top 8 did not include every clause the finding quotes"
+          }
+        ]
+      },
+      "20": {
+        "k": 20,
+        "recall": 0.4,
+        "conflict_recall": 0.25,
+        "class_deviation_handling": 1.0,
+        "misses": [
+          {
+            "task": "basic-safeguarding",
+            "finding": "conflict-cyber-stack",
+            "retrieved": [
+              "52.204-21",
+              "252.204-7008",
+              "52.209-9",
+              "252.204-7012",
+              "252.204-7009",
+              "52.211-2",
+              "252.239-7001",
+              "252.204-7000",
+              "52.215-3",
+              "52.227-6",
+              "52.204-2",
+              "252.204-7014",
+              "252.244-7001",
+              "252.204-7019",
+              "52.232-35",
+              "52.229-3",
+              "52.224-3",
+              "52.223-5",
+              "252.227-7025",
+              "52.232-38"
+            ],
+            "reason": "BM25 top 20 did not include every clause the finding quotes"
+          },
+          {
+            "task": "domestic-end-products",
+            "finding": "conflict-buy-american-taa",
+            "retrieved": [
+              "252.225-7012",
+              "52.225-2",
+              "52.222-18",
+              "52.225-4",
+              "252.206-7000",
+              "52.212-4",
+              "52.212-3",
+              "252.225-7000",
+              "52.209-10",
+              "52.219-33",
+              "52.209-2",
+              "52.246-2",
+              "52.213-2",
+              "52.232-30",
+              "52.222-19",
+              "52.232-29",
+              "52.219-2",
+              "252.244-7000",
+              "252.225-7025",
+              "52.213-4"
+            ],
+            "reason": "BM25 top 20 did not include every clause the finding quotes"
+          },
+          {
+            "task": "data-rights-split",
+            "finding": "conflict-data-rights",
+            "retrieved": [
+              "252.227-7015",
+              "252.227-7013",
+              "252.227-7037",
+              "252.227-7018",
+              "252.227-7027",
+              "252.215-7003",
+              "252.227-7026",
+              "252.227-7030",
+              "252.215-7004",
+              "52.227-23",
+              "252.246-7001",
+              "252.227-7032",
+              "52.227-21",
+              "52.227-22",
+              "52.227-17",
+              "252.227-7028",
+              "52.244-6",
+              "52.222-54",
+              "52.225-1",
+              "252.227-7023"
+            ],
+            "reason": "BM25 top 20 did not include every clause the finding quotes"
+          }
+        ]
+      }
+    },
+    "methods": [
+      {
+        "id": "full_context",
+        "label": "Full context",
+        "reader": "local clause engine over every loaded section",
+        "recall": 1.0,
+        "conflict_recall": 1.0,
+        "citation_accuracy": 1.0,
+        "class_deviation_handling": 1.0,
+        "context_tokens": 153754,
+        "window_fraction": 0.038439,
+        "latency": {
+          "runs": 5,
+          "median_ms": 0.671,
+          "min_ms": 0.587,
+          "max_ms": 0.755
+        },
+        "errors": 0
+      },
+      {
+        "id": "rag_bm25",
+        "label": "Top-k BM25",
+        "reader": "the same engine over BM25 hits only",
+        "k": 8,
+        "recall": 0.2,
+        "conflict_recall": 0.0,
+        "citation_accuracy": 1.0,
+        "class_deviation_handling": 1.0,
+        "context_tokens": 23814,
+        "window_fraction": 0.005953,
+        "latency": {
+          "runs": 5,
+          "median_ms": 102.302,
+          "min_ms": 101.338,
+          "max_ms": 103.279
+        },
+        "errors": 0
+      }
+    ],
+    "full_context_ids": [
+      "conflict-buy-american-taa",
+      "conflict-commercial-data-rights",
+      "conflict-cyber-stack",
+      "conflict-data-rights",
+      "deviation-252.299-9001",
+      "deviation-52.299-99",
+      "flowdown-252.204-7012",
+      "flowdown-252.204-7021",
+      "flowdown-52.203-13",
+      "flowdown-52.204-21",
+      "flowdown-52.222-50",
+      "silent-52.215-2",
+      "silent-7012-72-hours",
+      "silent-7020-scores",
+      "silent-7021-affirmation"
+    ],
+    "limiter": "BM25 over the loaded Title 48 section index, scored on title plus the first 400 characters. Local latency is that scorer plus the engine, not a model call.",
+    "savant": {
+      "provenance": "fixture",
+      "path": "benchmark/cached/savant-1.4.sample.json",
+      "metrics": null,
+      "note": "No cached SubQ Savant 1.4 completion is stored. Latency and recall for that model are unmeasured."
+    }
+  }
+}
